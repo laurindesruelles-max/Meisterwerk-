@@ -1,0 +1,238 @@
+[
+ {
+  "id": "h1",
+  "text": "Diese Stahlplatte ist tausend Grad heiß. In ein paar Tagen ist sie eine Blattfeder und trägt einen Lkw."
+ },
+ {
+  "id": "h2",
+  "text": "Einen Baustellen-Kipper. Voll beladen bis zu zweiunddreißig Tonnen. Bei jedem Schlagloch, jeder Bordsteinkante, jeder Bodenwelle biegt sie sich durch. Und springt zurück."
+ },
+ {
+  "id": "h3",
+  "text": "Tausende Male am Tag. Jahr für Jahr. Und im Prüfstand eine Million Mal."
+ },
+ {
+  "id": "h4",
+  "text": "Normaler Stahl würde dabei irgendwann brechen. Wie also baut man ein Stück Metall, das sich eine Million Mal verbiegen lässt?"
+ },
+ {
+  "id": "h5",
+  "text": "Die Antwort ist seltsam. Man baut es absichtlich krumm. Und kurz bevor es fertig ist, wird es beschossen. Mit einem Hagel aus winzigen Stahlkugeln."
+ },
+ {
+  "id": "h6",
+  "text": "Wir folgen einer Blattfeder vom rohen Stahlstab bis unter den Lkw. Und am Ende weißt du, warum dieser Kugelhagel sie um ein Vielfaches länger leben lässt."
+ },
+ {
+  "id": "101",
+  "text": "Eine Blattfeder ist eigentlich nur ein Stapel aus gebogenen Stahlblättern. Aber warum ein Stapel? Warum nicht eine einzige, dicke Platte?"
+ },
+ {
+  "id": "102",
+  "text": "Die Antwort steckt in einer einfachen Regel. Wie steif eine Platte ist, hängt von ihrer Dicke hoch drei ab."
+ },
+ {
+  "id": "103",
+  "text": "Eine Platte, dreimal so dick, ist also siebenundzwanzigmal so steif. Drei dünne Blätter übereinander sind dagegen nur dreimal so steif wie eines. Neunmal weicher als der massive Block. Der Stapel trägt viel und bleibt trotzdem nachgiebig."
+ },
+ {
+  "id": "105",
+  "text": "Und die Blätter reiben beim Einfedern aneinander. Diese Reibung schluckt einen Teil der Stöße. Bevor es Stoßdämpfer gab, war sie der Stoßdämpfer. Manche legten sogar Holz zwischen die Blätter."
+ },
+ {
+  "id": "106",
+  "text": "Die Idee ist alt. Schon Mitte des siebzehnten Jahrhunderts rollten französische Kutschen auf Blattfedern."
+ },
+ {
+  "id": "107",
+  "text": "Achtzehnhundertvier ließ sich der Londoner Kutschenbauer Obadiah Elliott einen Wagen patentieren, dessen Kasten direkt auf elliptischen Federn saß. Ohne den schweren Holzbalken darunter. Die Kutschen wurden leichter, und das Prinzip setzte sich durch."
+ },
+ {
+  "id": "108",
+  "text": "Gut zweihundert Jahre später hängt fast dasselbe Bauteil unter einem Baustellen-Lkw. Nur muss es heute ein Vielfaches tragen. Und das schafft nur ein ganz besonderer Stahl."
+ },
+ {
+  "id": "201",
+  "text": "Der Rohstoff ist Federstahl. Zum Beispiel einer mit dem Kürzel zweiundfünfzig C R Mo V vier."
+ },
+ {
+  "id": "202",
+  "text": "Dahinter steckt das Rezept: rund ein halbes Prozent Kohlenstoff, etwa ein Prozent Chrom, dazu kleine Zugaben von Molybdän und Vanadium."
+ },
+ {
+  "id": "203",
+  "text": "Fertig vergütet hält dieser Stahl vierzehnhundert bis siebzehnhundert Newton pro Quadratmillimeter aus. Ein Stäbchen mit nur einem Quadratzentimeter Querschnitt könnte rund fünfzehn Tonnen halten, bevor es reißt. So viel wie ein leerer Reisebus."
+ },
+ {
+  "id": "204",
+  "text": "Im Federnwerk kommt er als dicker Flachstahl an. Eine Säge trennt ihn in Stücke, je nach Feder sechzig Zentimeter bis einen Meter lang."
+ },
+ {
+  "id": "205",
+  "text": "Dann geht jedes Stück in den Ofen. Bei rund tausend Grad leuchtet der Stahl orange. Jetzt ist er weich genug, um ihn zu formen."
+ },
+ {
+  "id": "206",
+  "text": "Und jetzt passiert etwas Ungewöhnliches. Der glühende Stab läuft durch eine Walze, die ihn an beiden Enden dünner walzt. Nicht gleichmäßig. Sondern nach einer ganz bestimmten Kurve."
+ },
+ {
+  "id": "207",
+  "text": "Die Mitte bleibt dick, die Enden werden immer dünner. Wie bei einem Baum, der am Stamm dick ist und an den Zweigen dünn."
+ },
+ {
+  "id": "208",
+  "text": "Diese Kurve hat einen Namen, und sie gibt der Feder ihren Namen: eine Parabel. Warum ausgerechnet diese Form? Das klären wir gleich."
+ },
+ {
+  "id": "301",
+  "text": "Zuerst bekommt die Feder ihre Anschlüsse. Eine Stanze schlägt ein Loch in die Mitte, für den Herzbolzen, der später alle Blätter zusammenhält."
+ },
+ {
+  "id": "302",
+  "text": "Dann wird das glühende Ende um einen Dorn gerollt. Es entsteht das Federauge. Damit wird die Feder später am Rahmen des Lkw aufgehängt."
+ },
+ {
+  "id": "303",
+  "text": "Und jetzt zur Parabel. Wenn ein Lkw auf die Feder drückt, biegt sich die Mitte am stärksten. Dort entsteht die größte Spannung im Stahl, nach außen wird sie immer kleiner."
+ },
+ {
+  "id": "304",
+  "text": "Eine Platte mit gleicher Dicke wäre also in der Mitte bis an die Grenze belastet und an den Enden fast unbeschäftigt. Verschwendetes Material."
+ },
+ {
+  "id": "305",
+  "text": "Die Mathematik sagt: Soll die Spannung überall nahezu gleich groß sein, muss die Dicke nach außen genau einer Parabel folgen. Dann arbeitet jeder Zentimeter Stahl gleich hart. Nichts ist zu viel, nichts zu wenig."
+ },
+ {
+  "id": "306",
+  "text": "Das Ergebnis: Eine Parabelfeder kommt mit wenigen Blättern aus. Laut einem deutschen Federnhersteller ist sie rund dreißig Prozent leichter als eine herkömmliche Trapezfeder aus vielen Lagen."
+ },
+ {
+  "id": "307",
+  "text": "Und die Blätter berühren sich nur noch in der Mitte und an den Enden. Dazwischen ist Luft. Weniger Reibung, weniger Verschleiß."
+ },
+ {
+  "id": "308",
+  "text": "Jetzt kommt der Schritt, der aus weichem Stahl eine Feder macht. Sie wird auf über achthundertdreißig Grad gebracht, eine gute halbe Stunde lang."
+ },
+ {
+  "id": "309",
+  "text": "Dann greift eine Maschine das glühende Blatt und biegt es in einen Bogen. Mit voller Absicht. Die Feder wird krumm gebaut, damit sie unter dem Gewicht des Lkw flacher wird."
+ },
+ {
+  "id": "310",
+  "text": "Noch in dieser Form taucht sie in ein Ölbad. Das Öl zischt und raucht. Dabei wird aus dem glühenden Stahl ein extrem harter."
+ },
+ {
+  "id": "311",
+  "text": "Doch so hart, wie er jetzt ist, wäre er nutzlos. Er ist sehr spröde. Ein Schlagloch, und er würde zerspringen."
+ },
+ {
+  "id": "401",
+  "text": "Deshalb kommt die Feder noch einmal in einen Ofen. Diesmal bei vierhundertdreißig bis fünfhundert Grad, rund eine Stunde lang. Das nennt man Anlassen."
+ },
+ {
+  "id": "402",
+  "text": "Dabei verliert der Stahl ein wenig Härte, gewinnt aber Zähigkeit. Jetzt kann er sich biegen, ohne zu brechen."
+ },
+ {
+  "id": "403",
+  "text": "Die Feder ist jetzt fast fertig. Aber nur fast. Denn sie hat noch eine unsichtbare Schwachstelle: ihre Oberfläche."
+ },
+ {
+  "id": "404",
+  "text": "Wenn sich eine Feder durchbiegt, wird eine Seite auseinandergezogen, meist die Oberseite. Und genau dort, an winzigen Kratzern und Unebenheiten, beginnen Risse. Erst unsichtbar klein. Dann wachsen sie mit jedem Schlagloch ein Stück weiter."
+ },
+ {
+  "id": "405",
+  "text": "Hier kommt der Kugelhagel. In einer Strahlanlage schleudern schnell drehende Räder Millionen Stahlkugeln auf die Feder. Jede kleiner als ein Millimeter."
+ },
+ {
+  "id": "406",
+  "text": "Jede Kugel hinterlässt eine winzige Delle. Zusammen verdichten sie die oberste Schicht des Stahls. Die Oberfläche wird zusammengepresst, sie steht jetzt unter Druck."
+ },
+ {
+  "id": "407",
+  "text": "Und Druck ist das Gegenteil von Zug. Ein Riss kann sich in zusammengepresstem Stahl kaum öffnen."
+ },
+ {
+  "id": "408",
+  "text": "Der eigentliche Trick: Während des Beschusses wird die Feder mit enormer Kraft durchgebogen. So, als würde schon ein schwerer Lkw daraufstehen. Fachleute nennen das Spannungsstrahlen."
+ },
+ {
+  "id": "409",
+  "text": "Lässt man sie danach los, sitzt die Druckspannung noch stärker im Stahl. Die Schicht reicht rund einen halben Millimeter tief, oft etwas mehr."
+ },
+ {
+  "id": "410",
+  "text": "Wie viel das bringt, steht in einem Fachartikel über Blattfedern. Ungestrahlte Federn halten höchstens rund zweihundertfünfzigtausend Lastwechsel. Richtig gestrahlte über eine Million. Mehr als das Vierfache."
+ },
+ {
+  "id": "411",
+  "text": "Ein paar Kugeln aus Stahl entscheiden also darüber, ob eine Feder früh bricht oder viele Jahre hält. Und doch ist sie noch nicht bereit für den Lkw. Erst muss sie beweisen, dass sie nicht nachgibt."
+ },
+ {
+  "id": "501",
+  "text": "Jede Feder kommt jetzt in eine Presse und wird mehrmals kräftig durchgedrückt. Bei einem Hersteller dreimal hintereinander. Das nennt man Setzen."
+ },
+ {
+  "id": "502",
+  "text": "Dabei gibt der Stahl ein letztes Mal ein kleines Stück nach. So setzt sich die Feder in der Fabrik, und nicht erst später unter dem Lkw. Ihr Bogen bleibt danach stabil."
+ },
+ {
+  "id": "503",
+  "text": "Dann werden die Blätter gestapelt. Der Herzbolzen hält sie in der Mitte, Klammern führen sie an den Seiten. In die Augen werden Buchsen gepresst."
+ },
+ {
+  "id": "504",
+  "text": "Zum Schluss bekommt die Feder eine Lackschicht gegen Rost. Denn Rost frisst genau die Druckschicht, die die Kugeln erzeugt haben."
+ },
+ {
+  "id": "505",
+  "text": "Und dann wird geprüft. Wie hart ist der Stahl? Wie stark federt sie bei welcher Last? Im Labor werden Stichproben wieder und wieder gebogen. Bei der Bahn etwa sieht die Norm für neu entwickelte Blattfedern einen Dauertest mit einer Million Lastwechseln vor."
+ },
+ {
+  "id": "506",
+  "text": "Unter vielen Baustellen-Kippern sitzen solche Federn an allen Achsen. Bei einem Vierachs-Kipper ist laut Herstellerdatenblatt jede der beiden Vorderachsen für bis zu acht Tonnen ausgelegt. Getragen von nur zwei Federn pro Achse."
+ },
+ {
+  "id": "507",
+  "text": "Eine Million Mal verbiegen, ohne zu brechen. Das ist kein Zufall, sondern das Ergebnis aus Parabel, Bogen, Ölbad und Kugelhagel. Aber wie lange gibt es dieses Bauteil noch?"
+ },
+ {
+  "id": "601",
+  "text": "Bei vielen Lkw und Aufliegern hat inzwischen die Luftfederung übernommen. Sie ist komfortabler."
+ },
+ {
+  "id": "602",
+  "text": "Doch die Blattfeder verschwindet nicht. Sie bekommt eine neue Aufgabe. Viele luftgefederte Achsen hängen an einem kurzen Stück Parabelfeder, einem sogenannten Parabellenker. Er führt die Achse, den Großteil der Last trägt der Luftbalg."
+ },
+ {
+  "id": "603",
+  "text": "Allein in Europa werden laut einem Forschungsbericht jedes Jahr rund eins Komma vier Millionen solcher Parabellenker gebraucht. Jeder wiegt etwa fünfunddreißig Kilogramm."
+ },
+ {
+  "id": "605",
+  "text": "Gleichzeitig kommt eine neue Generation: Blattfedern aus Glasfaser-Kunststoff. Eine vordere Feder für einen Vierachser wiegt so nur achtzehn statt siebenundsechzig Kilo."
+ },
+ {
+  "id": "606",
+  "text": "Bei der Corvette saß so eine Kunststoff-Feder jahrzehntelang quer unter dem Auto. Und Volvo baut eine quer liegende Blattfeder aus Verbundwerkstoff in die Hinterachse des X C neunzig."
+ },
+ {
+  "id": "607",
+  "text": "Das Prinzip aus der Kutschenzeit fährt also mitten in die Zukunft. Und wenn alte Stahlfedern doch einmal ausgedient haben? Dann machen Schmiede daraus gern Messer. Der Stahl ist einfach zu gut zum Wegwerfen."
+ },
+ {
+  "id": "608",
+  "text": "Ein glühender Stab, gewalzt nach einer Parabel, absichtlich krumm gebogen, in Öl gehärtet und von Millionen Kugeln beschossen. Damit du von all dem nichts merkst, wenn der Lkw über das nächste Schlagloch rollt."
+ },
+ {
+  "id": "e1",
+  "text": "Welches Bauteil sollen wir als Nächstes auseinandernehmen? Schreib es in die Kommentare."
+ },
+ {
+  "id": "e2",
+  "text": "Abonniere Meisterwerk und aktiviere die Glocke, damit du kein Video verpasst."
+ }
+]

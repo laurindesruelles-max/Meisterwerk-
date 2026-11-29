@@ -1,0 +1,1875 @@
+[
+ {
+  "satz": "Diese Stahlplatte ist 1000 Grad heiß. In ein paar Tagen ist sie eine Blattfeder und trägt einen Lkw.",
+  "sek": 3.6,
+  "zeigt": "Funken sprühen von der glühenden Platte; dazu: Laser brennt „≈ 1.000 °C“ ins Metall, Funken an der Spitze; dazu: Glühende Stahlplatte rollt im Dunkeln über den Rollgang, Glut leuchtet",
+  "animation": "Funken",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:feder",
+  "kapitel": 0,
+  "block": "h1",
+  "szene": "funken"
+ },
+ {
+  "satz": "In ein paar Tagen ist sie eine Blattfeder und trägt einen Lkw.",
+  "sek": 3.6,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Funken sprühen von der glühenden Platte; dazu: Laser brennt „≈ 1.000 °C“ ins Metall, Funken an der Spitze; dazu: Glühende Stahlplatte rollt im Dunkeln über den Rollgang, Glut leuchtet",
+  "animation": "Funken",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h1",
+  "szene": "funken"
+ },
+ {
+  "satz": "Einen Baustellen-Kipper. Voll beladen bis zu 32 Tonnen. Bei jedem Schlagloch, jeder Bordsteinkante, jeder Bodenwelle biegt sie sich durch. Und springt zurück.",
+  "sek": 7.22,
+  "zeigt": "Metallschild klappt auf: BIS 32 t – vierachser, zulässig (stvzo); dazu: Vierachs-Kipper rollt über eine Bodenwelle, die Räder federn ein; dazu: Nahaufnahme: Blattfeder am Vorderrad biegt sich durch und springt zurück",
+  "animation": "Typenschild",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h2",
+  "szene": "plate"
+ },
+ {
+  "satz": "Und springt zurück.",
+  "sek": 4.42,
+  "zeigt": "Zoom auf die arbeitende Feder",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h2",
+  "szene": "zoom"
+ },
+ {
+  "satz": "1000e Male an dem Tag. Jahr für Jahr. Und im Prüfstand 1000000 Mal.",
+  "sek": 6.22,
+  "zeigt": "Zähler auf Stahlplatte rattert hoch bis 1.000.000 Lastwechsel",
+  "animation": "Zahl auf Stahlplatte (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h3",
+  "szene": "zyklen/mo"
+ },
+ {
+  "satz": "Normaler Stahl würde dabei irgendwann brechen. Wie also baut man ein Stück Metall, das sich 1000000 Mal verbiegen lässt?",
+  "sek": 3.35,
+  "zeigt": "Stahlblatt wird immer wieder gebogen, ein Riss glüht auf, wächst, das Blatt bricht",
+  "animation": "Fehler-Szenario",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:million",
+  "kapitel": 0,
+  "block": "h4",
+  "szene": "bruch/a"
+ },
+ {
+  "satz": "Normaler Stahl würde dabei irgendwann brechen. Wie also baut man ein Stück Metall, das sich 1000000 Mal verbiegen lässt?",
+  "sek": 5.03,
+  "zeigt": "Zoom auf den wachsenden Riss; dazu: Das Blatt bricht, die Kamera ruckt",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h4",
+  "szene": "zoom"
+ },
+ {
+  "satz": "Die Antwort ist seltsam. Man baut es absichtlich krumm. Und kurz bevor es fertig ist, wird es beschossen. Mit einem Hagel aus winzigen Stahlkugeln.",
+  "sek": 6.44,
+  "zeigt": "Linie zum Teil, Etikett „ABSICHTLICH KRUMM“ klappt auf; dazu: Feder dreht sich im Gegenlicht, ihr Bogen ist deutlich zu sehen; dazu: Im Halbdunkel prasselt ein Hagel aus Stahlkugeln auf die Feder",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:krumm",
+  "kapitel": 0,
+  "block": "h5",
+  "szene": "call"
+ },
+ {
+  "satz": "Mit einem Hagel aus winzigen Stahlkugeln.",
+  "sek": 4.29,
+  "zeigt": "Laser brennt „KUGELHAGEL?“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h5",
+  "szene": "laser"
+ },
+ {
+  "satz": "Wir folgen einer Blattfeder vom rohen Stahlstab bis unter den Lkw. Und an dem Ende weißt du, warum dieser Kugelhagel sie um ein Vielfaches länger leben lässt.",
+  "sek": 7.4,
+  "zeigt": "Fertigungsablauf: Säge, Ofen, Walze, Härten, Kugelstrahlen, Prüfen, das Teil wandert durch",
+  "animation": "Fertigungsablauf 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h6",
+  "szene": "ablauf/mo"
+ },
+ {
+  "satz": "Wir folgen einer Blattfeder vom rohen Stahlstab bis unter den Lkw. Und an dem Ende weißt du, warum dieser Kugelhagel sie um ein Vielfaches länger leben lässt.",
+  "sek": 6.06,
+  "zeigt": "Feder fliegt in Blätter, Herzbolzen, Klammern und Buchsen auseinander",
+  "animation": "Explosionsansicht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h6",
+  "szene": "explode/auf"
+ },
+ {
+  "satz": "Eine Blattfeder ist eigentlich nur ein Stapel aus gebogenen Stahlblättern. Aber warum ein Stapel?",
+  "sek": 5.23,
+  "zeigt": "Linie zum Teil, Etikett „STAPEL AUS BLÄTTERN“ klappt auf; dazu: Stapel aus Blättern: die Blätter heben sich nacheinander ab",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "101",
+  "szene": "call"
+ },
+ {
+  "satz": "Warum nicht eine einzige, dicke Platte?",
+  "sek": 4.28,
+  "zeigt": "Konstruktionszeichnungen stapeln sich, Laser graviert WARUM EIN STAPEL?",
+  "animation": "Blaupausen-Stapel (`motion` stack)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:stapel",
+  "kapitel": 1,
+  "block": "101",
+  "szene": "stack/mo"
+ },
+ {
+  "satz": "Die Antwort steckt in einer einfachen Regel.",
+  "sek": 2.47,
+  "zeigt": "Dicke Stahlplatte auf zwei Böcken, Gewicht fällt, sie biegt sich kaum; Laser graviert Dicke hoch 3",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "102",
+  "szene": "steif/dick"
+ },
+ {
+  "satz": "Wie steif eine Platte ist, hängt von ihrer Dicke hoch drei ab.",
+  "sek": 4.59,
+  "zeigt": "Laser brennt „STEIFIGKEIT ~ DICKE³“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "102",
+  "szene": "laser"
+ },
+ {
+  "satz": "Eine Platte, 3-mal so dick, ist also 27-mal so steif. 3 dünne Blätter übereinander sind dagegen nur 3-mal so steif wie eines.",
+  "sek": 5.41,
+  "zeigt": "Linie zum Teil, Etikett „1 PLATTE, 3× DICK“ klappt auf; dazu: Links massive Platte, rechts drei dünne Blätter, gleiches Gewicht: rechts biegt es sich viel stärker",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "103",
+  "szene": "call"
+ },
+ {
+  "satz": "9-mal weicher als der massive Block.",
+  "sek": 3.89,
+  "zeigt": "Linie zum Teil, Etikett „3 DÜNNE BLÄTTER“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "103",
+  "szene": "call"
+ },
+ {
+  "satz": "Der Stapel trägt viel und bleibt trotzdem nachgiebig.",
+  "sek": 7.61,
+  "zeigt": "Balken: massive Platte 27-fach, drei Blätter 3-fach steif",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:stapel",
+  "kapitel": 1,
+  "block": "103",
+  "szene": "steif/mo"
+ },
+ {
+  "satz": "Und die Blätter reiben beim Einfedern aneinander.",
+  "sek": 3.04,
+  "zeigt": "Makro: zwei Blätter gleiten beim Einfedern aneinander",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "105",
+  "szene": "reibung/a"
+ },
+ {
+  "satz": "Diese Reibung schluckt einen Teil der Stöße. Bevor es Stoßdämpfer gab, war sie der Stoßdämpfer. Manche legten sogar Holz zwischen die Blätter.",
+  "sek": 6.07,
+  "zeigt": "Zoom auf die Reibstelle; dazu: Ein Holzstreifen liegt zwischen den Blättern",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "105",
+  "szene": "zoom"
+ },
+ {
+  "satz": "Manche legten sogar Holz zwischen die Blätter.",
+  "sek": 3.04,
+  "zeigt": "Linie zum Teil, Etikett „HOLZSTREIFEN“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "105",
+  "szene": "call"
+ },
+ {
+  "satz": "Die Idee ist alt. Schon Mitte des 17. Jahrhunderts rollten französische Kutschen auf Blattfedern.",
+  "sek": 6.42,
+  "zeigt": "Laser brennt „MITTE 17. JH. · FRANKREICH“ ins Metall, Funken an der Spitze; dazu: Kutsche rollt auf Blattfedern über Kopfsteinpflaster, der Kasten wippt",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "106",
+  "szene": "laser"
+ },
+ {
+  "satz": "1804 ließ sich der Londoner Kutschenbauer Obadiah Elliott einen Wagen patentieren, dessen Kasten direkt auf elliptischen Federn saß. Ohne den schweren Holzbalken darunter.",
+  "sek": 8.19,
+  "zeigt": "Karte: Messpunkt London, Laser graviert 1804; dazu: Kutschkasten senkt sich auf elliptische Federn, der schwere Holzbalken darunter fährt weg",
+  "animation": "Laser-Karte (`motion` map)",
+  "inhalt": [
+   "geschehen",
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "107",
+  "szene": "london/mo"
+ },
+ {
+  "satz": "Die Kutschen wurden leichter, und das Prinzip setzte sich durch.",
+  "sek": 6.7,
+  "zeigt": "Linie zum Teil, Etikett „ELLIPTISCHE FEDERN“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "107",
+  "szene": "call"
+ },
+ {
+  "satz": "Gut 200 Jahre später hängt fast dasselbe Bauteil unter einem Baustellen-Lkw.",
+  "sek": 4.04,
+  "zeigt": "Nahaufnahme der Elliptikfeder an der Kutsche; dazu: Match-Cut auf die Lkw-Feder, Kamera fährt zurück, Maßstab-Figur neben dem Kipper",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "geschehen",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:stahl",
+  "kapitel": 1,
+  "block": "108",
+  "szene": "kutsche/match"
+ },
+ {
+  "satz": "Nur muss es heute ein Vielfaches tragen.",
+  "sek": 4.04,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Nahaufnahme der Elliptikfeder an der Kutsche; dazu: Match-Cut auf die Lkw-Feder, Kamera fährt zurück, Maßstab-Figur neben dem Kipper",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "geschehen",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "108",
+  "szene": "kutsche/match"
+ },
+ {
+  "satz": "Und das schafft nur ein ganz besonderer Stahl.",
+  "sek": 6.61,
+  "zeigt": "Metallschild klappt auf: 1804 → HEUTE – fast dasselbe bauteil",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "108",
+  "szene": "plate"
+ },
+ {
+  "satz": "Der Rohstoff ist Federstahl. Zum Beispiel einer mit dem Kürzel 52CrMoV4.",
+  "sek": 3.6,
+  "zeigt": "Laser brennt „52CrMoV4“ ins Metall, Funken an der Spitze; dazu: Flachstahl-Stäbe im Lager, Kamera fährt entlang, Laser graviert 52CrMoV4",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:stahl",
+  "kapitel": 2,
+  "block": "201",
+  "szene": "laser"
+ },
+ {
+  "satz": "Der Rohstoff ist Federstahl. Zum Beispiel einer mit dem Kürzel 52CrMoV4.",
+  "sek": 3.6,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „52CrMoV4“ ins Metall, Funken an der Spitze; dazu: Flachstahl-Stäbe im Lager, Kamera fährt entlang, Laser graviert 52CrMoV4",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "201",
+  "szene": "laser"
+ },
+ {
+  "satz": "Dahinter steckt das Rezept: rund 0,5 Prozent Kohlenstoff, etwa 1 Prozent Chrom, dazu kleine Zugaben von Molybdän und Vanadium.",
+  "sek": 4.67,
+  "zeigt": "Balken: Kohlenstoff 0,5 %, Chrom 1,1 %, Molybdän 0,25 %, Vanadium 0,1 %",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "202",
+  "szene": "rezept/mo"
+ },
+ {
+  "satz": "Dahinter steckt das Rezept: rund 0,5 Prozent Kohlenstoff, etwa 1 Prozent Chrom, dazu kleine Zugaben von Molybdän und Vanadium.",
+  "sek": 4.67,
+  "zeigt": "Grafik bleibt stehen, Glut-Akzent auf dem Ergebnis: Balken: Kohlenstoff 0,5 %, Chrom 1,1 %, Molybdän 0,25 %, Vanadium 0,1 %",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "202",
+  "szene": "rezept/mo"
+ },
+ {
+  "satz": "Fertig vergütet hält dieser Stahl 1400 bis 1700 Newton pro Quadratmillimeter aus. Ein Stäbchen mit nur 1 Quadratzentimeter Querschnitt könnte rund 15 Tonnen halten, bevor es reißt. So viel wie ein leerer Reisebus.",
+  "sek": 7.56,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: 10 × 10 mm; dazu: Makro: dünnes Stahlstäbchen mit 1 cm² Querschnitt, Maßlinie; dazu: Totale: das Stäbchen hält einen Reisebus am Kran, Typenschild 15 t",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung",
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "203",
+  "szene": "dim"
+ },
+ {
+  "satz": "So viel wie ein leerer Reisebus.",
+  "sek": 7.56,
+  "zeigt": "Metallschild klappt auf: ≈ 15 t – traglast bis zum bruch · 1 cm² (≈ 150 kn)",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "203",
+  "szene": "plate"
+ },
+ {
+  "satz": "Im Federnwerk kommt er als dicker Flachstahl an.",
+  "sek": 3.67,
+  "zeigt": "Säge fährt durch den Flachstahl, das Stück löst sich",
+  "animation": "Werkzeugbahn",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "204",
+  "szene": "saege/a"
+ },
+ {
+  "satz": "Eine Säge trennt ihn in Stücke, je nach Feder 60 bis 100 Zentimeter lang.",
+  "sek": 5.5,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: 60–100 cm",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "204",
+  "szene": "dim"
+ },
+ {
+  "satz": "Dann geht jedes Stück in den Ofen. Bei rund 1000 Grad leuchtet der Stahl orange. Jetzt ist er weich genug, um ihn zu formen. Jetzt ist er weich genug, um ihn zu formen.",
+  "sek": 4.07,
+  "zeigt": "Echter Clip: Glut in einem Ofen; dazu: Stab kommt orange glühend aus dem Ofen, Laser graviert 1.000 °C; dazu: Laser brennt „≈ 1.000 °C“ ins Metall, Funken an der Spitze",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "205",
+  "szene": "27916/px"
+ },
+ {
+  "satz": "Jetzt ist er weich genug, um ihn zu formen.",
+  "sek": 4.06,
+  "zeigt": "Funken beim Austritt aus dem Ofen",
+  "animation": "Funken",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "205",
+  "szene": "funken"
+ },
+ {
+  "satz": "Und jetzt passiert etwas Ungewöhnliches. Der glühende Stab läuft durch eine Walze, die ihn an beiden Enden dünner walzt.",
+  "sek": 6.49,
+  "zeigt": "Linie zum Teil, Etikett „WALZE“ klappt auf; dazu: Glühender Stab läuft zwischen zwei Walzen, die Enden werden dünner",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "206",
+  "szene": "call"
+ },
+ {
+  "satz": "Nicht gleichmäßig. Sondern nach einer ganz bestimmten Kurve.",
+  "sek": 5.31,
+  "zeigt": "Orange Laserlinie zeichnet die Oberkante des glühenden Profils nach: Mitte dick, Enden dünn",
+  "animation": "Werkzeugbahn",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:kurve",
+  "kapitel": 2,
+  "block": "206",
+  "szene": "walze/teaser"
+ },
+ {
+  "satz": "Die Mitte bleibt dick, die Enden werden immer dünner. Wie bei einem Baum, der an dem Stamm dick ist und an den Zweigen dünn.",
+  "sek": 4.31,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: MITTE DICK; dazu: Seitenansicht: Mitte dick, Enden dünn, Maßlinien zeichnen sich",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:kurve",
+  "kapitel": 2,
+  "block": "207",
+  "szene": "dim"
+ },
+ {
+  "satz": "Wie bei einem Baum, der an dem Stamm dick ist und an den Zweigen dünn.",
+  "sek": 3.52,
+  "zeigt": "Linie zum Teil, Etikett „ENDEN DÜNN“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "207",
+  "szene": "call"
+ },
+ {
+  "satz": "Diese Kurve hat einen Namen, und sie gibt der Feder ihren Namen:",
+  "sek": 5.57,
+  "zeigt": "Orange Kurve leuchtet auf dem Profil, Laser graviert PARABEL",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:parabel",
+  "kapitel": 2,
+  "block": "208",
+  "szene": "profil/kurve"
+ },
+ {
+  "satz": "eine Parabel. Warum ausgerechnet diese Form? Das klären wir gleich.",
+  "sek": 6.81,
+  "zeigt": "Laser brennt „PARABEL“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "208",
+  "szene": "laser"
+ },
+ {
+  "satz": "Zuerst bekommt die Feder ihre Anschlüsse. Eine Stanze schlägt ein Loch in die Mitte, für den Herzbolzen, der später alle Blätter zusammenhält.",
+  "sek": 5.27,
+  "zeigt": "Stanze schlägt das Loch für den Herzbolzen, Butzen fällt; dazu: Stanze schlägt zu, die Kamera ruckt",
+  "animation": "Schlag-Ruck",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "301",
+  "szene": "stanze/a"
+ },
+ {
+  "satz": "Zuerst bekommt die Feder ihre Anschlüsse. Eine Stanze schlägt ein Loch in die Mitte, für den Herzbolzen, der später alle Blätter zusammenhält.",
+  "sek": 3.52,
+  "zeigt": "Linie zum Teil, Etikett „LOCH FÜR DEN HERZBOLZEN“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "301",
+  "szene": "call"
+ },
+ {
+  "satz": "Dann wird das glühende Ende um einen Dorn gerollt.",
+  "sek": 2.76,
+  "zeigt": "Echter Clip: Schmiedefeuer, Stahl wird glühend gemacht",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "302",
+  "szene": "14276/px"
+ },
+ {
+  "satz": "Es entsteht das Federauge. Damit wird die Feder später an dem Rahmen des Lkw aufgehängt.",
+  "sek": 2.76,
+  "zeigt": "Glühendes Ende rollt sich um einen Dorn zum Federauge",
+  "animation": "Physik-Simulation",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "302",
+  "szene": "auge/a"
+ },
+ {
+  "satz": "Es entsteht das Federauge. Damit wird die Feder später an dem Rahmen des Lkw aufgehängt.",
+  "sek": 3.68,
+  "zeigt": "Linie zum Teil, Etikett „FEDERAUGE“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "302",
+  "szene": "call"
+ },
+ {
+  "satz": "Und jetzt zur Parabel. Wenn ein Lkw auf die Feder drückt, biegt sich die Mitte an dem stärksten.",
+  "sek": 3.8,
+  "zeigt": "Linie zum Teil, Etikett „HÖCHSTE SPANNUNG“ klappt auf; dazu: Platte gleicher Dicke unter Last: Mitte glüht orange, Enden bleiben blau",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "303",
+  "szene": "call"
+ },
+ {
+  "satz": "Dort entsteht die größte Spannung im Stahl, nach außen wird sie immer kleiner.",
+  "sek": 3.8,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „HÖCHSTE SPANNUNG“ klappt auf; dazu: Platte gleicher Dicke unter Last: Mitte glüht orange, Enden bleiben blau",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "303",
+  "szene": "call"
+ },
+ {
+  "satz": "Dort entsteht die größte Spannung im Stahl, nach außen wird sie immer kleiner.",
+  "sek": 3.8,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „HÖCHSTE SPANNUNG“ klappt auf; dazu: Platte gleicher Dicke unter Last: Mitte glüht orange, Enden bleiben blau",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "303",
+  "szene": "call"
+ },
+ {
+  "satz": "Eine Platte mit gleicher Dicke wäre also in der Mitte bis an die Grenze belastet und an den Enden fast unbeschäftigt.",
+  "sek": 4.6,
+  "zeigt": "Linie zum Teil, Etikett „KAUM BELASTET“ klappt auf; dazu: Nahaufnahme des blauen Endes, Callout: kaum belastet",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "304",
+  "szene": "call"
+ },
+ {
+  "satz": "Verschwendetes Material.",
+  "sek": 4.6,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „KAUM BELASTET“ klappt auf; dazu: Nahaufnahme des blauen Endes, Callout: kaum belastet",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "304",
+  "szene": "call"
+ },
+ {
+  "satz": "Die Mathematik sagt: Soll die Spannung überall nahezu gleich groß sein, muss die Dicke nach außen genau einer Parabel folgen.",
+  "sek": 4.38,
+  "zeigt": "Parabelblatt unter Last: überall gleichmäßig orange",
+  "animation": "Kraftfluss",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "305",
+  "szene": "spannung/parabel"
+ },
+ {
+  "satz": "Dann arbeitet jeder Zentimeter Stahl gleich hart.",
+  "sek": 4.38,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Parabelblatt unter Last: überall gleichmäßig orange",
+  "animation": "Kraftfluss",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "305",
+  "szene": "spannung/parabel"
+ },
+ {
+  "satz": "Nichts ist zu viel, nichts zu wenig.",
+  "sek": 5.85,
+  "zeigt": "Typenschild PARABEL? dreht sich: GLEICHE SPANNUNG",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:parabel",
+  "kapitel": 3,
+  "block": "305",
+  "szene": "flip/mo"
+ },
+ {
+  "satz": "Das Ergebnis: Eine Parabelfeder kommt mit wenigen Blättern aus. Laut einem deutschen Federnhersteller ist sie rund 30 Prozent leichter als eine herkömmliche Trapezfeder aus vielen Lagen.",
+  "sek": 5.89,
+  "zeigt": "Links Trapezfeder mit vielen Blättern, rechts Parabelfeder mit zwei Blättern",
+  "animation": "Größenvergleich",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "306",
+  "szene": "stapel/vergleich"
+ },
+ {
+  "satz": "Das Ergebnis: Eine Parabelfeder kommt mit wenigen Blättern aus. Laut einem deutschen Federnhersteller ist sie rund 30 Prozent leichter als eine herkömmliche Trapezfeder aus vielen Lagen.",
+  "sek": 5.89,
+  "zeigt": "Balken: Trapezfeder 100 Prozent, Parabelfeder rund 70 Prozent",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "306",
+  "szene": "gewicht/mo"
+ },
+ {
+  "satz": "Und die Blätter berühren sich nur noch in der Mitte und an den Enden.",
+  "sek": 3.98,
+  "zeigt": "Linie zum Teil, Etikett „LUFT“ klappt auf; dazu: Gegenlicht scheint durch den Spalt zwischen zwei Parabelblättern",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "307",
+  "szene": "call"
+ },
+ {
+  "satz": "Dazwischen ist Luft. Weniger Reibung, weniger Verschleiß.",
+  "sek": 3.98,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „LUFT“ klappt auf; dazu: Gegenlicht scheint durch den Spalt zwischen zwei Parabelblättern",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "307",
+  "szene": "call"
+ },
+ {
+  "satz": "Jetzt kommt der Schritt, der aus weichem Stahl eine Feder macht. Sie wird auf über 830 Grad gebracht, gut 30 Minuten lang.",
+  "sek": 4.84,
+  "zeigt": "Laser brennt „830–860 °C“ ins Metall, Funken an der Spitze; dazu: Feder fährt in den Härteofen und glüht auf, Laser 830 °C, Uhr 30 Minuten",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "308",
+  "szene": "laser"
+ },
+ {
+  "satz": "Sie wird auf über 830 Grad gebracht, gut 30 Minuten lang.",
+  "sek": 3.96,
+  "zeigt": "Zähler rattert hoch bis 30 MIN im ofen (etwa)",
+  "animation": "Taktuhr",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "308",
+  "szene": "count"
+ },
+ {
+  "satz": "Dann greift eine Maschine das glühende Blatt und biegt es in einen Bogen. Mit voller Absicht.",
+  "sek": 3.69,
+  "zeigt": "Biegemaschine drückt das glühende Blatt in den Bogen; dazu: Oberwerkzeug drückt zu, Kamera ruckt",
+  "animation": "Physik-Simulation",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:krumm",
+  "kapitel": 3,
+  "block": "309",
+  "szene": "biege/a"
+ },
+ {
+  "satz": "Die Feder wird krumm gebaut, damit sie unter dem Gewicht des Lkw flacher wird.",
+  "sek": 3.69,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Biegemaschine drückt das glühende Blatt in den Bogen; dazu: Oberwerkzeug drückt zu, Kamera ruckt",
+  "animation": "Physik-Simulation",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "309",
+  "szene": "biege/a"
+ },
+ {
+  "satz": "Die Feder wird krumm gebaut, damit sie unter dem Gewicht des Lkw flacher wird.",
+  "sek": 3.17,
+  "zeigt": "Laser brennt „ABSICHTLICH KRUMM“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "309",
+  "szene": "laser"
+ },
+ {
+  "satz": "Noch in dieser Form taucht sie in ein Ölbad. Das Öl zischt und raucht.",
+  "sek": 3.96,
+  "zeigt": "Feder taucht ins Ölbad, Flammen schlagen hoch, Rauch steigt; dazu: Rauch steigt aus dem Ölbad",
+  "animation": "Glühen und Abkühlen",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "310",
+  "szene": "oel/a"
+ },
+ {
+  "satz": "Dabei wird aus dem glühenden Stahl ein extrem harter.",
+  "sek": 4.84,
+  "zeigt": "Metallschild klappt auf: ÖLBAD – härten",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "310",
+  "szene": "plate"
+ },
+ {
+  "satz": "Doch so hart, wie er jetzt ist, wäre er nutzlos.",
+  "sek": 4.59,
+  "zeigt": "Gehärtetes Blatt fällt auf den Boden und zerspringt",
+  "animation": "Fehler-Szenario",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:sproede",
+  "kapitel": 3,
+  "block": "311",
+  "szene": "bruch/glas"
+ },
+ {
+  "satz": "Er ist sehr spröde. Ein Schlagloch, und er würde zerspringen.",
+  "sek": 6.34,
+  "zeigt": "Blatt schlägt auf und zerspringt",
+  "animation": "Schlag-Ruck",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "311",
+  "szene": "ruck"
+ },
+ {
+  "satz": "Deshalb kommt die Feder noch einmal in einen Ofen. Diesmal bei 430 bis 500 Grad, rund 60 Minuten lang.",
+  "sek": 5.34,
+  "zeigt": "Laser brennt „430–500 °C“ ins Metall, Funken an der Spitze; dazu: Federn fahren durch den langen Anlassofen, Laser 430–500 °C, Uhr 1 Stunde",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "401",
+  "szene": "laser"
+ },
+ {
+  "satz": "Das nennt man Anlassen.",
+  "sek": 4.37,
+  "zeigt": "Zähler rattert hoch bis 60 MIN anlassen (ein hersteller)",
+  "animation": "Taktuhr",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "401",
+  "szene": "count"
+ },
+ {
+  "satz": "Dabei verliert der Stahl ein wenig Härte, gewinnt aber Zähigkeit.",
+  "sek": 3.56,
+  "zeigt": "Linie zum Teil, Etikett „ZÄH STATT SPRÖDE“ klappt auf; dazu: Angelassenes Blatt wird weit gebogen und federt zurück",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:sproede",
+  "kapitel": 4,
+  "block": "402",
+  "szene": "call"
+ },
+ {
+  "satz": "Jetzt kann er sich biegen, ohne zu brechen.",
+  "sek": 3.56,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „ZÄH STATT SPRÖDE“ klappt auf; dazu: Angelassenes Blatt wird weit gebogen und federt zurück",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "402",
+  "szene": "call"
+ },
+ {
+  "satz": "Die Feder ist jetzt fast fertig. Aber nur fast. Denn sie hat noch eine unsichtbare Schwachstelle:",
+  "sek": 5.03,
+  "zeigt": "Kamera taucht auf die Oberfläche, feine Kratzer werden sichtbar",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:schwachstelle",
+  "kapitel": 4,
+  "block": "403",
+  "szene": "makro/oberflaeche"
+ },
+ {
+  "satz": "ihre Oberfläche.",
+  "sek": 3.35,
+  "zeigt": "Laser brennt „SCHWACHSTELLE?“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "403",
+  "szene": "laser"
+ },
+ {
+  "satz": "Wenn sich eine Feder durchbiegt, wird eine Seite auseinandergezogen, meist die Oberseite.",
+  "sek": 3.6,
+  "zeigt": "Linie zum Teil, Etikett „ZUG“ klappt auf; dazu: Feder biegt sich, orange Pfeile zeigen Zug auf der Oberseite",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "404",
+  "szene": "call"
+ },
+ {
+  "satz": "Und genau dort, an winzigen Kratzern und Unebenheiten, beginnen Risse.",
+  "sek": 3.6,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „ZUG“ klappt auf; dazu: Feder biegt sich, orange Pfeile zeigen Zug auf der Oberseite",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "404",
+  "szene": "call"
+ },
+ {
+  "satz": "Erst unsichtbar klein. Dann wachsen sie mit jedem Schlagloch ein Stück weiter.",
+  "sek": 4.41,
+  "zeigt": "Ein Riss wächst bei jedem Einfedern ein Stück tiefer",
+  "animation": "Fehler-Szenario",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "404",
+  "szene": "riss/wachsen"
+ },
+ {
+  "satz": "Erst unsichtbar klein. Dann wachsen sie mit jedem Schlagloch ein Stück weiter.",
+  "sek": 4.41,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Ein Riss wächst bei jedem Einfedern ein Stück tiefer",
+  "animation": "Fehler-Szenario",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "404",
+  "szene": "riss/wachsen"
+ },
+ {
+  "satz": "Hier kommt der Kugelhagel. In einer Strahlanlage schleudern schnell drehende Räder Millionen Stahlkugeln auf die Feder. Jede kleiner als 1 Millimeter.",
+  "sek": 7.86,
+  "zeigt": "Schleuderrad dreht, ein Strahl aus Stahlkugeln prasselt auf die Feder; dazu: Makro: Kugeln unter 1 mm fliegen auf die Oberfläche, Maßlinie",
+  "animation": "Physik-Simulation",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:kugeln",
+  "kapitel": 4,
+  "block": "405",
+  "szene": "strahl/anlage"
+ },
+ {
+  "satz": "Jede kleiner als 1 Millimeter.",
+  "sek": 2.62,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: < 1 mm",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "405",
+  "szene": "dim"
+ },
+ {
+  "satz": "Jede Kugel hinterlässt eine winzige Delle. Zusammen verdichten sie die oberste Schicht des Stahls.",
+  "sek": 5.92,
+  "zeigt": "Kugeln treffen, Dellen entstehen, eine blaue Druckschicht bildet sich",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "406",
+  "szene": "makro/dellen"
+ },
+ {
+  "satz": "Die Oberfläche wird zusammengepresst, sie steht jetzt unter Druck.",
+  "sek": 3.95,
+  "zeigt": "Linie zum Teil, Etikett „DRUCKSCHICHT“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "406",
+  "szene": "call"
+ },
+ {
+  "satz": "Und Druck ist das Gegenteil von Zug. Ein Riss kann sich in zusammengepresstem Stahl kaum öffnen.",
+  "sek": 3.58,
+  "zeigt": "Der Riss will sich öffnen, die blaue Druckschicht presst ihn zu",
+  "animation": "Kraftfluss",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:schwachstelle",
+  "kapitel": 4,
+  "block": "407",
+  "szene": "riss/stopp"
+ },
+ {
+  "satz": "Und Druck ist das Gegenteil von Zug. Ein Riss kann sich in zusammengepresstem Stahl kaum öffnen.",
+  "sek": 3.58,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Der Riss will sich öffnen, die blaue Druckschicht presst ihn zu",
+  "animation": "Kraftfluss",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "407",
+  "szene": "riss/stopp"
+ },
+ {
+  "satz": "Der eigentliche Trick: Während des Beschusses wird die Feder mit enormer Kraft durchgebogen.",
+  "sek": 5.54,
+  "zeigt": "Feder ist in der Vorrichtung stark durchgebogen, der Kugelhagel prasselt",
+  "animation": "Physik-Simulation",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "408",
+  "szene": "strahl/spannung"
+ },
+ {
+  "satz": "So, als würde schon ein schwerer Lkw daraufstehen. Fachleute nennen das Spannungsstrahlen.",
+  "sek": 6.77,
+  "zeigt": "Laser brennt „SPANNUNGSSTRAHLEN“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "408",
+  "szene": "laser"
+ },
+ {
+  "satz": "Lässt man sie danach los, sitzt die Druckspannung noch stärker im Stahl. Die Schicht reicht rund 0,5 Millimeter tief, oft etwas mehr.",
+  "sek": 8.43,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: ≈ 0,6 mm; dazu: Kante der Feder: blaue Druckschicht, Maßlinie rund 0,5 mm",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "409",
+  "szene": "dim"
+ },
+ {
+  "satz": "Wie viel das bringt, steht in einem Fachartikel über Blattfedern. Ungestrahlte Federn halten höchstens rund 250000 Lastwechsel.",
+  "sek": 7.2,
+  "zeigt": "Balken: ungestrahlt 250.000 gegen gestrahlt über 1.000.000 Lastwechsel",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "410",
+  "szene": "leben/mo"
+ },
+ {
+  "satz": "Richtig gestrahlte über 1000000.",
+  "sek": 3.6,
+  "zeigt": "Gestrahlte Feder mit matter, gehämmerter Oberfläche dreht sich ins Streiflicht",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "410",
+  "szene": "krumm/matt"
+ },
+ {
+  "satz": "Mehr als das 4-fache.",
+  "sek": 3.6,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Gestrahlte Feder mit matter, gehämmerter Oberfläche dreht sich ins Streiflicht",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "410",
+  "szene": "krumm/matt"
+ },
+ {
+  "satz": "Ein paar Kugeln aus Stahl entscheiden also darüber, ob eine Feder früh bricht oder viele Jahre hält.",
+  "sek": 4.75,
+  "zeigt": "Feder fährt im Halbdunkel unter eine Presse, der Stempel wartet oben",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "frage:nachgeben",
+  "kapitel": 4,
+  "block": "411",
+  "szene": "presse/teaser"
+ },
+ {
+  "satz": "Und doch ist sie noch nicht bereit für den Lkw.",
+  "sek": 4.75,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Feder fährt im Halbdunkel unter eine Presse, der Stempel wartet oben",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "411",
+  "szene": "presse/teaser"
+ },
+ {
+  "satz": "Erst muss sie beweisen, dass sie nicht nachgibt.",
+  "sek": 6.33,
+  "zeigt": "Laser brennt „GIBT SIE NACH?“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "411",
+  "szene": "laser"
+ },
+ {
+  "satz": "Jede Feder kommt jetzt in eine Presse und wird mehrmals kräftig durchgedrückt. Bei einem Hersteller 3-mal hintereinander.",
+  "sek": 4.74,
+  "zeigt": "Presse drückt die Feder dreimal kräftig durch; dazu: Presse drückt, Kamera ruckt",
+  "animation": "Schlag-Ruck",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:nachgeben",
+  "kapitel": 5,
+  "block": "501",
+  "szene": "presse/setzen"
+ },
+ {
+  "satz": "Das nennt man Setzen.",
+  "sek": 4.75,
+  "zeigt": "Metallschild klappt auf: 3 × – setzen (ein hersteller)",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "501",
+  "szene": "plate"
+ },
+ {
+  "satz": "Dabei gibt der Stahl ein letztes Mal ein kleines Stück nach.",
+  "sek": 3.24,
+  "zeigt": "Seitenansicht: Maßlinie der Bogenhöhe bleibt stabil",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "502",
+  "szene": "presse/bogen"
+ },
+ {
+  "satz": "So setzt sich die Feder in der Fabrik, und nicht erst später unter dem Lkw.",
+  "sek": 3.77,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: BOGEN BLEIBT",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "502",
+  "szene": "dim"
+ },
+ {
+  "satz": "Ihr Bogen bleibt danach stabil.",
+  "sek": 3.77,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Technische Maßlinie zeichnet sich ans Teil: BOGEN BLEIBT",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "502",
+  "szene": "dim"
+ },
+ {
+  "satz": "Dann werden die Blätter gestapelt. Der Herzbolzen hält sie in der Mitte, Klammern führen sie an den Seiten.",
+  "sek": 4.43,
+  "zeigt": "Blätter, Herzbolzen, Klammern und Buchsen fliegen zusammen und rasten ein; dazu: Linie zum Teil, Etikett „HERZBOLZEN“ klappt auf",
+  "animation": "Explosionsansicht",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "503",
+  "szene": "explode/zu"
+ },
+ {
+  "satz": "In die Augen werden Buchsen gepresst.",
+  "sek": 4.43,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Blätter, Herzbolzen, Klammern und Buchsen fliegen zusammen und rasten ein; dazu: Linie zum Teil, Etikett „HERZBOLZEN“ klappt auf",
+  "animation": "Explosionsansicht",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "503",
+  "szene": "explode/zu"
+ },
+ {
+  "satz": "Zum Schluss bekommt die Feder eine Lackschicht gegen Rost. Denn Rost frisst genau die Druckschicht, die die Kugeln erzeugt haben.",
+  "sek": 3.86,
+  "zeigt": "Feder fährt am Haken durch die Lackierung und wird schwarz",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "504",
+  "szene": "lack/a"
+ },
+ {
+  "satz": "Zum Schluss bekommt die Feder eine Lackschicht gegen Rost. Denn Rost frisst genau die Druckschicht, die die Kugeln erzeugt haben.",
+  "sek": 3.86,
+  "zeigt": "Linie zum Teil, Etikett „LACK GEGEN ROST“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "504",
+  "szene": "call"
+ },
+ {
+  "satz": "Und dann wird geprüft. Wie hart ist der Stahl? Wie stark federt sie bei welcher Last?",
+  "sek": 3.22,
+  "zeigt": "Hydraulikzylinder biegt die Feder im Prüfstand immer wieder, Zähler läuft",
+  "animation": "Taktuhr",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "505",
+  "szene": "pruef/a"
+ },
+ {
+  "satz": "Im Labor werden Stichproben wieder und wieder gebogen. Bei der Bahn etwa sieht die Norm für neu entwickelte Blattfedern einen Dauertest mit 1000000 Lastwechseln vor.",
+  "sek": 6.44,
+  "zeigt": "Zoom auf die arbeitende Feder im Prüfstand",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "505",
+  "szene": "zoom"
+ },
+ {
+  "satz": "Im Labor werden Stichproben wieder und wieder gebogen. Bei der Bahn etwa sieht die Norm für neu entwickelte Blattfedern einen Dauertest mit 1000000 Lastwechseln vor.",
+  "sek": 6.44,
+  "zeigt": "Zähler: 1.000.000 Lastwechsel im Dauertest der Bahn-Norm",
+  "animation": "Zahl auf Stahlplatte (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "505",
+  "szene": "million/mo"
+ },
+ {
+  "satz": "Unter vielen Baustellen-Kippern sitzen solche Federn an allen Achsen. Bei einem Vierachs-Kipper ist laut Herstellerdatenblatt jede der 2 Vorderachsen für bis zu 8 Tonnen ausgelegt.",
+  "sek": 6.28,
+  "zeigt": "Vierachs-Kipper, Kamera auf die beiden Vorderachsen, Typenschild bis 8 t; dazu: Echter Clip: Baustelle mit Baggern und Lkw",
+  "animation": "Größenvergleich",
+  "inhalt": [
+   "ort",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "506",
+  "szene": "truck/achse"
+ },
+ {
+  "satz": "Getragen von nur 2 Federn pro Achse.",
+  "sek": 7.68,
+  "zeigt": "Metallschild klappt auf: BIS 8 t – je vorderachse*",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "506",
+  "szene": "plate"
+ },
+ {
+  "satz": "Eine Million Mal verbiegen, ohne zu brechen. Das ist kein Zufall, sondern das Ergebnis aus Parabel, Bogen, Ölbad und Kugelhagel.",
+  "sek": 4.62,
+  "zeigt": "Rückkehr zum Hook: Kipper rollt über die Bodenwelle, die Federn arbeiten",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:zukunft",
+  "kapitel": 5,
+  "block": "507",
+  "szene": "truck/fahrt"
+ },
+ {
+  "satz": "Eine Million Mal verbiegen, ohne zu brechen. Das ist kein Zufall, sondern das Ergebnis aus Parabel, Bogen, Ölbad und Kugelhagel.",
+  "sek": 4.62,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Rückkehr zum Hook: Kipper rollt über die Bodenwelle, die Federn arbeiten",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "507",
+  "szene": "truck/fahrt"
+ },
+ {
+  "satz": "Aber wie lange gibt es dieses Bauteil noch?",
+  "sek": 6.17,
+  "zeigt": "Laser brennt „WIE LANGE NOCH?“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "507",
+  "szene": "laser"
+ },
+ {
+  "satz": "Bei vielen Lkw und Aufliegern hat inzwischen die Luftfederung übernommen.",
+  "sek": 2.83,
+  "zeigt": "Echter Clip: Lkw auf der Autobahn",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "601",
+  "szene": "8357/px"
+ },
+ {
+  "satz": "Sie ist komfortabler.",
+  "sek": 3.45,
+  "zeigt": "Luftbalg an der Achse pumpt auf und ab",
+  "animation": "Physik-Simulation",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "601",
+  "szene": "luft/a"
+ },
+ {
+  "satz": "Doch die Blattfeder verschwindet nicht. Sie bekommt eine neue Aufgabe. Viele luftgefederte Achsen hängen an einem kurzen Stück Parabelfeder, einem sogenannten Parabellenker.",
+  "sek": 5.16,
+  "zeigt": "Achse mit Luftbalg und kurzem Parabellenker, Callouts benennen beide",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:zukunft",
+  "kapitel": 6,
+  "block": "602",
+  "szene": "luft/lenker"
+ },
+ {
+  "satz": "Er führt die Achse, den Großteil der Last trägt der Luftbalg.",
+  "sek": 5.16,
+  "zeigt": "Linie zum Teil, Etikett „LUFTBALG“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "602",
+  "szene": "call"
+ },
+ {
+  "satz": "Er führt die Achse, den Großteil der Last trägt der Luftbalg.",
+  "sek": 4.42,
+  "zeigt": "Linie zum Teil, Etikett „PARABELLENKER“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "602",
+  "szene": "call"
+ },
+ {
+  "satz": "Allein in Europa werden laut einem Forschungsbericht jedes Jahr rund 1,4 Millionen solcher Parabellenker gebraucht.",
+  "sek": 5.73,
+  "zeigt": "Zähler: 1,4 Mio. Parabellenker pro Jahr in Europa, je 35 kg",
+  "animation": "Zahl auf Stahlplatte (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "603",
+  "szene": "lenker/mo"
+ },
+ {
+  "satz": "Jeder wiegt etwa 35 Kilogramm.",
+  "sek": 4.69,
+  "zeigt": "Kurze Parabellenker fahren in langer Reihe auf dem Band durch den Ofen",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "603",
+  "szene": "anlass/lenker"
+ },
+ {
+  "satz": "Gleichzeitig kommt eine neue Generation: Blattfedern aus Glasfaser-Kunststoff.",
+  "sek": 5.47,
+  "zeigt": "Linie zum Teil, Etikett „GLASFASER-KUNSTSTOFF“ klappt auf; dazu: Weiß-grünliche Kunststoff-Feder dreht sich ins Licht",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "605",
+  "szene": "call"
+ },
+ {
+  "satz": "Eine vordere Feder für einen Vierachser wiegt so nur 18 statt 67 Kilo.",
+  "sek": 5.47,
+  "zeigt": "Balken: Stahlfeder 67 kg gegen GFK-Feder 18 kg",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "605",
+  "szene": "gfk/mo"
+ },
+ {
+  "satz": "Bei der Corvette saß so eine Kunststoff-Feder jahrzehntelang quer unter dem Auto.",
+  "sek": 4.65,
+  "zeigt": "Schematischer Sportwagen von unten, quer liegende Feder über der Hinterachse leuchtet",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "606",
+  "szene": "quer/a"
+ },
+ {
+  "satz": "Und Volvo baut eine quer liegende Blattfeder aus Verbundwerkstoff in die Hinterachse des XC90.",
+  "sek": 6.98,
+  "zeigt": "Linie zum Teil, Etikett „QUERBLATTFEDER“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "606",
+  "szene": "call"
+ },
+ {
+  "satz": "Das Prinzip aus der Kutschenzeit fährt also mitten in die Zukunft.",
+  "sek": 3.21,
+  "zeigt": "Echter Clip: Schmied hämmert auf dem Amboss",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "607",
+  "szene": "143326/px"
+ },
+ {
+  "satz": "Und wenn alte Stahlfedern doch einmal ausgedient haben? Dann machen Schmiede daraus gern Messer.",
+  "sek": 4.5,
+  "zeigt": "Glühendes Federstück auf dem Amboss wird zur Messerklinge",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "607",
+  "szene": "messer/a"
+ },
+ {
+  "satz": "Der Stahl ist einfach zu gut zum Wegwerfen.",
+  "sek": 5.14,
+  "zeigt": "Funken auf dem Amboss",
+  "animation": "Funken",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "607",
+  "szene": "funken"
+ },
+ {
+  "satz": "Ein glühender Stab, gewalzt nach einer Parabel, absichtlich krumm gebogen, in Öl gehärtet und von Millionen Kugeln beschossen.",
+  "sek": 5.72,
+  "zeigt": "Rahmen: wo am Anfang die glühende Platte lag, liegt jetzt die fertige schwarze Feder",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "608",
+  "szene": "glut/finale"
+ },
+ {
+  "satz": "Damit du von all dem nichts merkst, wenn der Lkw über das nächste Schlagloch rollt.",
+  "sek": 4.29,
+  "zeigt": "Kipper rollt über das Schlagloch, Kamera fährt weit zurück",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:million",
+  "kapitel": 6,
+  "block": "608",
+  "szene": "truck/finale"
+ },
+ {
+  "satz": "Damit du von all dem nichts merkst, wenn der Lkw über das nächste Schlagloch rollt.",
+  "sek": 4.29,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Kipper rollt über das Schlagloch, Kamera fährt weit zurück",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "608",
+  "szene": "truck/finale"
+ },
+ {
+  "satz": "Welches Bauteil sollen wir als Nächstes auseinandernehmen? Schreib es in die Kommentare.",
+  "sek": 4.92,
+  "zeigt": "Endkarte: Kommentar-Feld schreibt sich, Feder im Hintergrund",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "e1",
+  "szene": "endkarte/a"
+ },
+ {
+  "satz": "Abonniere Meisterwerk und aktiviere die Glocke, damit du kein Video verpasst.",
+  "sek": 4.05,
+  "zeigt": "Abonnieren-Knopf und wackelnde Glocke",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "e2",
+  "szene": "endkarte/b"
+ },
+ {
+  "satz": "Abonniere Meisterwerk und aktiviere die Glocke, damit du kein Video verpasst.",
+  "sek": 4.05,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Abonnieren-Knopf und wackelnde Glocke",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "e2",
+  "szene": "endkarte/b"
+ }
+]

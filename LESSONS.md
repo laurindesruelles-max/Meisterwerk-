@@ -44,6 +44,7 @@ Nische: „Wie die Dinge wirklich gebaut werden“ – Fertigung, Maschinen, Meg
 | 001 | Ohne diese deutsche Erfindung würde die Welt stillstehen (Kugellager) | 15.11.2026 (f3e_nM6sLgk) | (offen) | Pilot. Sounds mehrfach getauscht (Kamera-Klick), Stimme auf elevenlabs_v4 gewechselt, Thumbnail-Stil auf dunkel/dramatisch geändert, Endkarte mit Kommentar + Glocke ergänzt. |
 | 002 | Warum Europa für 11,7 Milliarden ein Loch durch die Alpen bohrt (Brenner-Basistunnel) | geplant 18.11.2026 18:00 (BugCEN8HKO0) | (offen) | Megaprojekt-Format, 11:05. Laurin wählte Titel 4 (vidIQ 76, nicht den Top-Score 82) und Thumbnail 3 „11,7 MRD. € / FÜR EIN LOCH?!“ – Geld-Schockzahl + Frage schlägt Längenangabe. |
 | 004 | Warum ist ein Kolben nicht rund? (Titel-Vorschlag, Laurin wählt) | Entwurf für 24.11.2026 18:00 | (offen) | „So entsteht“, 10:04, Thema 1 ohne Antwort von Laurin (Fallback nach 2 h). Mischform: 72 Blender-Shots exakt in Shot-Länge (12 fps → 24 fps), Overlays Typenschild/Laser-Gravur/Bemaßung/Callout/Taktuhr, Zahnrad-Kapitelmarken, 2D-Stahlträger-Diagramme. earshot 23/23 launch-grade, Gemini Ton PREMIUM. |
+| 005 | Warum man diese Lkw-Feder mit Millionen Stahlkugeln beschießt (Titel-Vorschlag, Laurin wählt) | Entwurf für 30.11.2026 18:00 | (offen) | „So entsteht“, 10:37, Thema 1 ohne Antwort (Fallback nach 2 h). 64 Blender-Shots (6.264 Bilder, ≈ 8 h), 12 Motion-Clips, 5 Pixabay-Clips. earshot 23/23 launch-grade; Gemini Vorschau PREMIUM, Vollvideo OK. |
 - Musik (Laurin 17.11.2026): KEINE neuen Tracks pro Video erzeugen – nur die feste Bibliothek in assets/music nutzen. Neue Tracks nur auf ausdrücklichen Wunsch (kostet Credits).
 - music_tension aus der Bibliothek gelöscht (Laurin 17.11.2026: zu anstrengend) – nicht mehr verwenden.
 - BEWEGUNG statt Standbild (Laurin 17.11.2026): In Video 001 waren am Anfang die Flugzeuge nur Standbilder. Ab jetzt muss sich alles,
@@ -103,3 +104,15 @@ Referenz: Wissenswert „Wie eine Spionin den größten CEO der Welt ruinierte�
 
 ## Lesbarkeit vor Tempo (Laurin 23.11.2026, gilt für alle Kanäle)
 Laurin (Feedback zu Unterbau 004): „Manchmal kamen zu viele Animationen hintereinander bzw. zu kurz, man konnte nicht hinterherkommen mit dem, was da stand.“ Regel steht in HANDWERK.md („Lesbarkeit vor Tempo“): Text/Zahl/Datum/Grafik mindestens 4 s, jede andere Einstellung mindestens 2,5 s, höchstens eine Einblendung gleichzeitig; kurze Sätze teilen sich eine Einstellung. engine/bilddrehbuch.py prüft das jetzt (Fehler unter 4 s bzw. 2,5 s).
+
+## Produktion (Erfahrungswerte 28./29.11.2026, Video 005 Blattfeder)
+- Ablauf ab Themenwahl bis Entwurf ≈ 12 h: Recherche-Agent + Skript (1 h) → Faktencheck-Agent → Stimme (59 Blöcke, 10 min) → shots/beats/Bild-Drehbuch → 66 Render-Jobs (≈ 8 h bei ≈ 12 Bildern/Min auf 2 Kernen) → Compositor in 2 parallelen Teilen (≈ 15 min) → Mix/QA/Upload.
+- Vor jedem Renderlauf alle Szenen einmal als Testbild rendern (testframes.sh, ~20 min) – fand hier 10 echte Fehler (Boden über Block, Feder hinter dem Rad, Kamera in der Wand).
+- lib3d.box(): Größe jetzt ins Mesh gebacken. Vorher setzte box() die Größe über scale – jeder Skalierungs-Keyframe (K(..., s=…)) machte aus Quadern Würfel.
+- strip(): Mittellinie als 2-Tupel (x, z) übergeben, der Winkel wird numerisch berechnet. 3-Tupel (x, 0, z) wurde als (x, z, Winkel) gelesen.
+- Lkw-Feder sitzt innen hinter dem Rad: für Nahaufnahmen Cutaway (Räder auf Kameraseite ausblenden). Dunkle Fahrzeug-Szenen im Compositor per Gamma (EXPO) aufhellen.
+- Motion-Clips (Remotion/Chrome) brauchen ≈ 4 min je Clip und bremsen Blender stark – vor oder nach dem Rendern bauen, nicht parallel.
+- Zweiter Faktencheck nach dem Schnitt fand wieder 13 Punkte nur in Einblendungen (Scheinpräzision „UM 1650“, t statt kN, Bedarf statt Produktion, 0,5 statt 0,6 mm). Einblendungen immer separat prüfen.
+- YouTube-Beschreibung: auch „> 1 Mio.“ wird als „<>“ abgelehnt → „über“ schreiben.
+- sound-bibliothek sk.py: Freesound-Lizenz-URLs (creativecommons.org/publicdomain/zero …) wurden nicht erkannt → norm_license lokal ergänzt (im sound-bibliothek-Repo noch nicht committet). Direkte Freesound-Suche mit einfachen Ein-Wort-Begriffen liefert bessere Kandidaten als die Satzsuche.
+- Gemini schwankt: dieselbe Fassung bekam für 0–2:30 PREMIUM und für das ganze Video OK. Konkrete Fundstellen umsetzen, Gesamtnote nicht überbewerten.
