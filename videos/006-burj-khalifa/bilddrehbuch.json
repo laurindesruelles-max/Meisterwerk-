@@ -1,0 +1,1780 @@
+[
+ {
+  "satz": "Das ist der Burj Khalifa in Dubai. 828 Meter hoch.",
+  "sek": 3.34,
+  "zeigt": "Echter Clip: Skyline von Dubai in der Abenddämmerung, der Turm ragt heraus; dazu: Match-Cut in 3D: Kamera steigt am Turm in der Dämmerung von unten bis zur Spitze",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:turm",
+  "kapitel": 0,
+  "block": "h1",
+  "szene": "31956/px"
+ },
+ {
+  "satz": "Das höchste Gebäude der Welt.",
+  "sek": 4.08,
+  "zeigt": "Metallschild klappt auf: 828 m – höchstes gebäude der welt",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h1",
+  "szene": "plate"
+ },
+ {
+  "satz": "2,5-mal so hoch wie der Eiffelturm. Und er steht nicht auf Fels.",
+  "sek": 5.29,
+  "zeigt": "Linie zum Teil, Etikett „EIFFELTURM ≈ 330 m“ klappt auf; dazu: Neben dem Turm wächst ein Eiffelturm-Umriss, er reicht nicht mal bis zur Hälfte",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h2",
+  "szene": "call"
+ },
+ {
+  "satz": "Unter ihm liegt weiches, brüchiges Gestein. Darin steht Grundwasser, aggressiver als Meerwasser.",
+  "sek": 5.49,
+  "zeigt": "Linie zum Teil, Etikett „BRÜCHIGER SANDSTEIN“ klappt auf; dazu: Der Boden unter dem Turm hebt sich in Schichten ab: brüchiger Sandstein, dazwischen glitzerndes Salzwasser",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:boden",
+  "kapitel": 0,
+  "block": "h3",
+  "szene": "call"
+ },
+ {
+  "satz": "Es greift Beton und Stahl an.",
+  "sek": 3.66,
+  "zeigt": "Laser brennt „AGGRESSIVER ALS MEERWASSER“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h3",
+  "szene": "laser"
+ },
+ {
+  "satz": "Wie also baut man 828 Meter in die Wüste? Ohne dass der Turm einsinkt, kippt oder so stark schwingt, dass oben niemand wohnen will?",
+  "sek": 5.5,
+  "zeigt": "Laser brennt „WIE BAUT MAN DAS?“ ins Metall, Funken an der Spitze; dazu: Nachts, Windlinien jagen am Turm vorbei, er schwankt leicht",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:wie",
+  "kapitel": 0,
+  "block": "h5",
+  "szene": "laser"
+ },
+ {
+  "satz": "Ohne dass der Turm einsinkt, kippt oder so stark schwingt, dass oben niemand wohnen will?",
+  "sek": 4.5,
+  "zeigt": "Geister-Turm sinkt ein und kippt – so darf es nicht kommen",
+  "animation": "Fehler-Szenario",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h5",
+  "szene": "turm/sink"
+ },
+ {
+  "satz": "Die Antwort ist eine Wüstenblume, Eis im Beton und ein Trick, bei dem die Spitze im Inneren des Turms gebaut wurde. Und an dem Ende weißt du, wie eine 450 Tonnen schwere Stahlnadel aus dem Turm herauswuchs.",
+  "sek": 6.23,
+  "zeigt": "Eine dreiblättrige Wüstenblume dreht sich im Dunkeln; dazu: Im Halbdunkel schiebt sich eine Stahlnadel aus der Turmspitze, 450 t",
+  "animation": "Bauplan wird Stahl",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:blume",
+  "kapitel": 0,
+  "block": "h6",
+  "szene": "blume/teaser"
+ },
+ {
+  "satz": "Und an dem Ende weißt du, wie eine 450 Tonnen schwere Stahlnadel aus dem Turm herauswuchs.",
+  "sek": 3.37,
+  "zeigt": "Zoom auf die ausfahrende Nadel; dazu: Ablauf: Pfähle, Platte, Kern, Kletterschalung, Spitze – ein Zahnrad wandert durch",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h6",
+  "szene": "zoom"
+ },
+ {
+  "satz": "Und an dem Ende weißt du, wie eine 450 Tonnen schwere Stahlnadel aus dem Turm herauswuchs.",
+  "sek": 3.37,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Zoom auf die ausfahrende Nadel; dazu: Ablauf: Pfähle, Platte, Kern, Kletterschalung, Spitze – ein Zahnrad wandert durch",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h6",
+  "szene": "zoom"
+ },
+ {
+  "satz": "Und an dem Ende weißt du, wie eine 450 Tonnen schwere Stahlnadel aus dem Turm herauswuchs.",
+  "sek": 4.32,
+  "zeigt": "Metallschild klappt auf: 450 t – die stahlnadel",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h6",
+  "szene": "plate"
+ },
+ {
+  "satz": "Dubai, Januar 2004. Auf einer flachen Baustelle beginnt der Aushub.",
+  "sek": 2.84,
+  "zeigt": "Echter Clip: Bagger heben eine große Baugrube aus",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "101",
+  "szene": "3741/px"
+ },
+ {
+  "satz": "Der Bauherr Emaar will hier das höchste Gebäude der Welt errichten.",
+  "sek": 5.69,
+  "zeigt": "Karte: Messpunkt Dubai, Laser graviert JANUAR 2004",
+  "animation": "Laser-Karte (`motion` map)",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "101",
+  "szene": "dubai/mo"
+ },
+ {
+  "satz": "Entworfen vom Architekturbüro SOM aus Chicago.",
+  "sek": 5.69,
+  "zeigt": "Flache Baustelle in der Wüste, Bagger graben, Kamera schwebt heran",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "101",
+  "szene": "site/aushub"
+ },
+ {
+  "satz": "Das erste Problem liegt unter den Füßen. Statt hartem Fels gibt es hier schwachen Sandstein und Konglomerat.",
+  "sek": 3.64,
+  "zeigt": "Linie zum Teil, Etikett „SANDSTEIN + KONGLOMERAT“ klappt auf; dazu: Ein Block Sandstein bröckelt unter einer Last auseinander",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "103",
+  "szene": "call"
+ },
+ {
+  "satz": "Brüchig, an manchen Stellen fast wie zusammengebackener Sand.",
+  "sek": 3.64,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „SANDSTEIN + KONGLOMERAT“ klappt auf; dazu: Ein Block Sandstein bröckelt unter einer Last auseinander",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "103",
+  "szene": "call"
+ },
+ {
+  "satz": "Brüchig, an manchen Stellen fast wie zusammengebackener Sand.",
+  "sek": 3.64,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „SANDSTEIN + KONGLOMERAT“ klappt auf; dazu: Ein Block Sandstein bröckelt unter einer Last auseinander",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "103",
+  "szene": "call"
+ },
+ {
+  "satz": "Darauf kann man einen solchen Turm nicht einfach stellen. Er würde einsinken. Also wird er tief im Boden verankert.",
+  "sek": 5.28,
+  "zeigt": "Zoom auf den sinkenden Turm; dazu: Ein Turm-Modell auf weichem Boden sinkt ein; dazu: Der Boden wird durchsichtig, darunter Pfähle wie Wurzeln",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:boden",
+  "kapitel": 1,
+  "block": "104",
+  "szene": "zoom"
+ },
+ {
+  "satz": "Mit Pfählen.",
+  "sek": 3.52,
+  "zeigt": "Linie zum Teil, Etikett „PFÄHLE“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "104",
+  "szene": "call"
+ },
+ {
+  "satz": "Spezialmaschinen bohren fast 200 Löcher. Jedes 1,5 Meter breit und über 40 Meter tief.",
+  "sek": 3.47,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: Ø 1,5 m; dazu: Bohrgerät dreht die Bohrstange in den Boden, Erde wirbelt; dazu: Bohrloch neben einem 13-stöckigen Haus, gleich tief wie das Haus hoch",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "105",
+  "szene": "dim"
+ },
+ {
+  "satz": "Ein Hochhaus mit 13 Stockwerken, nur nach unten.",
+  "sek": 3.47,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Technische Maßlinie zeichnet sich ans Teil: Ø 1,5 m; dazu: Bohrgerät dreht die Bohrstange in den Boden, Erde wirbelt; dazu: Bohrloch neben einem 13-stöckigen Haus, gleich tief wie das Haus hoch",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "105",
+  "szene": "dim"
+ },
+ {
+  "satz": "Ein Hochhaus mit 13 Stockwerken, nur nach unten.",
+  "sek": 4.62,
+  "zeigt": "Metallschild klappt auf: > 40 m – tief · wie 13 stockwerke",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "105",
+  "szene": "plate"
+ },
+ {
+  "satz": "Doch ein Loch in so brüchigem Gestein fällt schnell wieder zusammen. Deshalb wird es beim Bohren mit einer zähen Polymer-Flüssigkeit gefüllt.",
+  "sek": 3.3,
+  "zeigt": "Zoom auf die bröckelnde Wand; dazu: Ohne Stütze bröckelt die Wand des Bohrlochs ein; dazu: Zähe grüne Flüssigkeit füllt das Loch, Pfeile drücken gegen die Wand",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "106",
+  "szene": "zoom"
+ },
+ {
+  "satz": "Sie drückt von innen gegen die Wand und hält das Loch offen.",
+  "sek": 3.3,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Zoom auf die bröckelnde Wand; dazu: Ohne Stütze bröckelt die Wand des Bohrlochs ein; dazu: Zähe grüne Flüssigkeit füllt das Loch, Pfeile drücken gegen die Wand",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "106",
+  "szene": "zoom"
+ },
+ {
+  "satz": "Sie drückt von innen gegen die Wand und hält das Loch offen.",
+  "sek": 5.4,
+  "zeigt": "Linie zum Teil, Etikett „POLYMER-FLÜSSIGKEIT“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "106",
+  "szene": "call"
+ },
+ {
+  "satz": "Dann sinkt ein Korb aus Bewehrungsstahl hinab, Beton wird von unten eingefüllt und verdrängt die Flüssigkeit nach oben.",
+  "sek": 2.74,
+  "zeigt": "Stahlkorb sinkt ins Loch, grauer Beton steigt von unten und schiebt die grüne Flüssigkeit nach oben",
+  "animation": "Physik-Simulation",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "107",
+  "szene": "bohr/korb"
+ },
+ {
+  "satz": "An dem Ende steckt in jedem Loch eine Säule aus Beton.",
+  "sek": 4.11,
+  "zeigt": "Linie zum Teil, Etikett „BEWEHRUNGSKORB“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "107",
+  "szene": "call"
+ },
+ {
+  "satz": "An dem Ende steckt in jedem Loch eine Säule aus Beton.",
+  "sek": 4.11,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „BEWEHRUNGSKORB“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "107",
+  "szene": "call"
+ },
+ {
+  "satz": "Jeder Pfahl ist für 3000 Tonnen ausgelegt, ein Probepfahl trug im Test über 6000. Und er hält vor allem durch Reibung an dem Gestein.",
+  "sek": 7.83,
+  "zeigt": "Balken: ausgelegt 3000 t, Probepfahl über 6000 t; dazu: Pfahl im Gestein, orange Pfeile entlang der ganzen Mantelfläche",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "erklaerung",
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "108",
+  "szene": "pfahl/mo"
+ },
+ {
+  "satz": "Wie ein Nagel im Holz.",
+  "sek": 4.21,
+  "zeigt": "Laser brennt „REIBUNG“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "108",
+  "szene": "laser"
+ },
+ {
+  "satz": "Darauf kommt eine Betonplatte, 3,7 Meter dick. Rund 12500 Kubikmeter.",
+  "sek": 5.35,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: 3,7 m DICK; dazu: Über dem Pfahlfeld füllt sich die Fundamentplatte mit Beton",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "109",
+  "szene": "dim"
+ },
+ {
+  "satz": "Genug für 5 olympische Schwimmbecken.",
+  "sek": 4.37,
+  "zeigt": "Zähler: 12500 Kubikmeter, 5 olympische Becken",
+  "animation": "Zahl auf Stahlplatte (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "109",
+  "szene": "platte/mo"
+ },
+ {
+  "satz": "Bleibt das salzige Grundwasser. Dagegen bekommt das Fundament besonders dichten Beton, eine Dichtungshaut und ein Gitter aus Titan, durch das ein schwacher Strom fließt.",
+  "sek": 3.92,
+  "zeigt": "Zoom auf das Gitter; dazu: Unter der Platte leuchtet ein Gitter, Stromimpulse laufen hindurch, Salzwasser perlt ab",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "110",
+  "szene": "zoom"
+ },
+ {
+  "satz": "Er schützt den Stahl vor Rost.",
+  "sek": 4.58,
+  "zeigt": "Linie zum Teil, Etikett „TITAN-GITTER + STROM“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "110",
+  "szene": "call"
+ },
+ {
+  "satz": "Er schützt den Stahl vor Rost.",
+  "sek": 4.58,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „TITAN-GITTER + STROM“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "110",
+  "szene": "call"
+ },
+ {
+  "satz": "Im Februar 2005 ist das Fundament fertig. Und jetzt kommt die eigentliche Frage:",
+  "sek": 4.36,
+  "zeigt": "Laser brennt „FEBRUAR 2005“ ins Metall, Funken an der Spitze; dazu: Fertiges Fundament in der Wüste, Februar 2005, Sand weht darüber; dazu: Über dem Fundament erscheint der Turm als Geisterbild, Wind zerrt an ihm",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:wind",
+  "kapitel": 1,
+  "block": "111",
+  "szene": "laser"
+ },
+ {
+  "satz": "Wie bleibt ein Turm 800 Meter hoch stehen, wenn der Wind an ihm zerrt?",
+  "sek": 4.36,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „FEBRUAR 2005“ ins Metall, Funken an der Spitze; dazu: Fertiges Fundament in der Wüste, Februar 2005, Sand weht darüber; dazu: Über dem Fundament erscheint der Turm als Geisterbild, Wind zerrt an ihm",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "111",
+  "szene": "laser"
+ },
+ {
+  "satz": "Wie bleibt ein Turm 800 Meter hoch stehen, wenn der Wind an ihm zerrt?",
+  "sek": 5.34,
+  "zeigt": "Laser brennt „UND DER WIND?“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "111",
+  "szene": "laser"
+ },
+ {
+  "satz": "In dieser Höhe ist der Wind der größte Gegner. Strömt er an einem Turm vorbei, lösen sich dahinter Wirbel ab.",
+  "sek": 3.63,
+  "zeigt": "Echter Clip: Wind treibt Sand über eine Düne; dazu: Von oben: Wind strömt an einem runden Turm vorbei, Wirbel lösen sich links, rechts, links ab",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "202",
+  "szene": "37/px"
+ },
+ {
+  "satz": "Abwechselnd links und rechts.",
+  "sek": 4.83,
+  "zeigt": "Laser brennt „LINKS – RECHTS – LINKS“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "202",
+  "szene": "laser"
+ },
+ {
+  "satz": "Jeder zieht den Turm ein Stück zur Seite.",
+  "sek": 3.62,
+  "zeigt": "Linie zum Teil, Etikett „WIRBEL“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "202",
+  "szene": "call"
+ },
+ {
+  "satz": "Passt dieser Takt zur Eigenschwingung des Turms, schaukelt er sich auf. Wie eine Schaukel, die man immer im richtigen Moment anstößt. Beim Burj Khalifa dauert eine Schwingung rund 11 Sekunden.",
+  "sek": 7.57,
+  "zeigt": "Zoom auf den schaukelnden Turm; dazu: Der runde Turm schaukelt sich im Takt der Wirbel immer stärker auf; dazu: Turm schwingt hin und her, Uhr zeigt 11 Sekunden pro Schwingung",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "203",
+  "szene": "zoom"
+ },
+ {
+  "satz": "Beim Burj Khalifa dauert eine Schwingung rund 11 Sekunden.",
+  "sek": 5.05,
+  "zeigt": "Zähler rattert hoch bis 11 s eine schwingung (rund)",
+  "animation": "Taktuhr",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "203",
+  "szene": "count"
+ },
+ {
+  "satz": "Die Lösung beginnt mit einer Wüstenblume. Ihr Bauplan stand Pate für den Grundriss:",
+  "sek": 3.73,
+  "zeigt": "Laser brennt „HYMENOCALLIS“ ins Metall, Funken an der Spitze; dazu: Die Wüstenblume von oben, ihre drei Blätter werden zum Y-Grundriss des Turms",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:blume",
+  "kapitel": 2,
+  "block": "205",
+  "szene": "laser"
+ },
+ {
+  "satz": "3 Flügel um eine Mitte.",
+  "sek": 3.73,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „HYMENOCALLIS“ ins Metall, Funken an der Spitze; dazu: Die Wüstenblume von oben, ihre drei Blätter werden zum Y-Grundriss des Turms",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "205",
+  "szene": "laser"
+ },
+ {
+  "satz": "Von oben sieht der Turm aus wie ein Y.",
+  "sek": 3.2,
+  "zeigt": "Linie zum Teil, Etikett „Y-GRUNDRISS“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "205",
+  "szene": "call"
+ },
+ {
+  "satz": "In der Mitte steht ein sechseckiger Kern aus Beton. Die 3 Flügel stützen ihn wie die Beine eines Dreibeins.",
+  "sek": 5.37,
+  "zeigt": "Linie zum Teil, Etikett „SECHSECKIGER KERN“ klappt auf; dazu: Kern und drei Flügel fliegen auseinander und setzen sich wieder zusammen",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "206",
+  "szene": "call"
+ },
+ {
+  "satz": "Ein gestützter Kern.",
+  "sek": 3.59,
+  "zeigt": "Linie zum Teil, Etikett „3 FLÜGEL STÜTZEN“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "206",
+  "szene": "call"
+ },
+ {
+  "satz": "Nach oben werden die Flügel kürzer. Stufe für Stufe, und die Stufen winden sich im Uhrzeigersinn um den Turm.",
+  "sek": 5.2,
+  "zeigt": "Kamera kreist um den Turm, die Rücksprünge leuchten nacheinander orange auf, im Uhrzeigersinn",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "207",
+  "szene": "turm/stufen"
+ },
+ {
+  "satz": "Wie eine riesige Wendeltreppe.",
+  "sek": 5.2,
+  "zeigt": "Linie zum Teil, Etikett „RÜCKSPRÜNGE IM UHRZEIGERSINN“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "207",
+  "szene": "call"
+ },
+ {
+  "satz": "So hat der Turm auf jeder Höhe eine andere Form. Die Wirbel lösen sich überall in einem anderen Takt ab und können sich nicht zu einem großen Stoß verbünden.",
+  "sek": 4.03,
+  "zeigt": "Von oben: Wind am Y-Turm, die Wirbel zerfallen in kleine, ungleiche Wirbel",
+  "animation": "Physik-Simulation",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:wind",
+  "kapitel": 2,
+  "block": "208",
+  "szene": "wirbel/burj"
+ },
+ {
+  "satz": "So hat der Turm auf jeder Höhe eine andere Form. Die Wirbel lösen sich überall in einem anderen Takt ab und können sich nicht zu einem großen Stoß verbünden.",
+  "sek": 4.03,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Von oben: Wind am Y-Turm, die Wirbel zerfallen in kleine, ungleiche Wirbel",
+  "animation": "Physik-Simulation",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "208",
+  "szene": "wirbel/burj"
+ },
+ {
+  "satz": "Die Ingenieure sagen: Wir verwirren den Wind.",
+  "sek": 5.37,
+  "zeigt": "Typenschild WIND? dreht sich: VERWIRRT",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "208",
+  "szene": "flip/mo"
+ },
+ {
+  "satz": "Geprüft wurde das im Windkanal, laut Betreiber in über 40 Tests. Mit Modellen meist im Maßstab 1 zu 500.",
+  "sek": 4.55,
+  "zeigt": "Metallschild klappt auf: > 40 – windkanaltests (laut betreiber); dazu: Windkanal: Turm-Modell auf Drehteller, daneben eine Menschfigur gleich groß, Rauchlinien",
+  "animation": "Typenschild",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "209",
+  "szene": "plate"
+ },
+ {
+  "satz": "Der ganze Turm, so groß wie ein Mensch.",
+  "sek": 2.5,
+  "zeigt": "Linie zum Teil, Etikett „MODELL ≈ MENSCH“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "209",
+  "szene": "call"
+ },
+ {
+  "satz": "Der ganze Turm, so groß wie ein Mensch.",
+  "sek": 4.32,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: 1 : 500 ≈ 1,7 m",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "209",
+  "szene": "dim"
+ },
+ {
+  "satz": "Die Form steht. Aber wie baut man sie Stockwerk für Stockwerk in den Himmel?",
+  "sek": 3.41,
+  "zeigt": "Laser brennt „ÜBER 40 °C“ ins Metall, Funken an der Spitze; dazu: Mittagssonne, Hitze flimmert über der leeren Baustelle",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "gefuehl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:bauen",
+  "kapitel": 2,
+  "block": "210",
+  "szene": "laser"
+ },
+ {
+  "satz": "Bei über 40 Grad?",
+  "sek": 3.41,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „ÜBER 40 °C“ ins Metall, Funken an der Spitze; dazu: Mittagssonne, Hitze flimmert über der leeren Baustelle",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "gefuehl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "210",
+  "szene": "laser"
+ },
+ {
+  "satz": "Bei über 40 Grad?",
+  "sek": 3.41,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „ÜBER 40 °C“ ins Metall, Funken an der Spitze; dazu: Mittagssonne, Hitze flimmert über der leeren Baustelle",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "gefuehl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "210",
+  "szene": "laser"
+ },
+ {
+  "satz": "Ab dem Frühjahr 2005 wächst der Turm. Im Idealfall in einem festen Takt: ein Stockwerk alle 3 Tage. ein Stockwerk alle 3 Tage.",
+  "sek": 8.0,
+  "zeigt": "Echter Clip: Baukran über einer Baustelle von oben; dazu: Zeitraffer: der Turm wächst Stockwerk für Stockwerk, Tag und Nacht wechseln; dazu: Laser brennt „FRÜHJAHR 2005“ ins Metall, Funken an der Spitze; dazu: Zähler rattert hoch bis 3 TAGE pro stockwerk (ziel)",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:bauen",
+  "kapitel": 3,
+  "block": "301",
+  "szene": "199375/px"
+ },
+ {
+  "satz": "Möglich macht das eine Schalung, die sich selbst nach oben hebt. Hydraulik drückt die Wandformen ein Stockwerk höher, Beton hinein, wieder hoch.",
+  "sek": 3.28,
+  "zeigt": "Linie zum Teil, Etikett „KLETTERSCHALUNG“ klappt auf; dazu: Zoom auf die Schalung; dazu: Kletterschalung hebt sich hydraulisch ein Stockwerk höher, Beton fließt hinein",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "302",
+  "szene": "call"
+ },
+ {
+  "satz": "Der Turm klettert an sich selbst nach oben.",
+  "sek": 3.28,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „KLETTERSCHALUNG“ klappt auf; dazu: Zoom auf die Schalung; dazu: Kletterschalung hebt sich hydraulisch ein Stockwerk höher, Beton fließt hinein",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "302",
+  "szene": "call"
+ },
+ {
+  "satz": "Der Turm klettert an sich selbst nach oben.",
+  "sek": 5.37,
+  "zeigt": "Takt: Schalung hoch, Bewehrung, Beton, aushärten – 3 Tage",
+  "animation": "Fertigungsablauf 2D (`motion` flow)",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "302",
+  "szene": "takt/mo"
+ },
+ {
+  "satz": "Darüber drehen sich 3 Kräne, die mitklettern. Jeder hebt bis zu 25 Tonnen. Jeder hebt bis zu 25 Tonnen.",
+  "sek": 6.46,
+  "zeigt": "Metallschild klappt auf: BIS 25 t – je kran; dazu: Zoom auf die Kräne; dazu: Drei Kräne auf der Turmspitze drehen sich und heben Lasten",
+  "animation": "Typenschild",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "303",
+  "szene": "plate"
+ },
+ {
+  "satz": "Doch im Sommer wird es in Dubai über 40 Grad heiß.",
+  "sek": 3.61,
+  "zeigt": "Laser brennt „> 40 °C“ ins Metall, Funken an der Spitze; dazu: Grelle Mittagssonne auf der Baustelle, Beton glüht in Wärmefarben",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "304",
+  "szene": "laser"
+ },
+ {
+  "satz": "Dann bindet Beton zu schnell ab und kann reißen.",
+  "sek": 3.61,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „> 40 °C“ ins Metall, Funken an der Spitze; dazu: Grelle Mittagssonne auf der Baustelle, Beton glüht in Wärmefarben",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "304",
+  "szene": "laser"
+ },
+ {
+  "satz": "Also wird nachts betoniert. Und ins Anmachwasser kommt Eis. Ein Teil des Wassers wandert als Eis in den Mischer, damit der Beton kühl bleibt. Und ins Anmachwasser kommt Eis. Ein Teil des Wassers wandert als Eis in den Mischer, damit der Beton kühl bleibt.",
+  "sek": 5.92,
+  "zeigt": "Laser brennt „NACHTSCHICHT“ ins Metall, Funken an der Spitze; dazu: Nachtschicht: Scheinwerfer auf der Turmspitze, Beton fließt; dazu: Eisstücke fallen in die drehende Trommel des Mischers",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "305",
+  "szene": "laser"
+ },
+ {
+  "satz": "Und ins Anmachwasser kommt Eis. Ein Teil des Wassers wandert als Eis in den Mischer, damit der Beton kühl bleibt.",
+  "sek": 3.94,
+  "zeigt": "Linie zum Teil, Etikett „EIS STATT WASSER“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "305",
+  "szene": "call"
+ },
+ {
+  "satz": "Nach oben kommt der Beton nicht mit dem Kran, sondern durch ein Rohr. Hochdruckpumpen eines deutschen Herstellers drücken ihn durch eine Leitung, nur 15 Zentimeter dick.",
+  "sek": 5.89,
+  "zeigt": "Pumpe am Fuß des Turms, ein oranger Puls jagt durch die Leitung nach oben",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "306",
+  "szene": "pumpe/rohr"
+ },
+ {
+  "satz": "Nach oben kommt der Beton nicht mit dem Kran, sondern durch ein Rohr. Hochdruckpumpen eines deutschen Herstellers drücken ihn durch eine Leitung, nur 15 Zentimeter dick.",
+  "sek": 4.82,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: Ø 15 cm",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "306",
+  "szene": "dim"
+ },
+ {
+  "satz": "Im November 2007 erreicht der Beton so über 600 Meter Höhe. Weltrekord. Weltrekord.",
+  "sek": 6.74,
+  "zeigt": "Laser brennt „NOVEMBER 2007“ ins Metall, Funken an der Spitze; dazu: Kamera folgt dem Beton bis zur Marke 601 m, darunter eine Linie Taipei 101; dazu: Metallschild klappt auf: 601 m – weltrekord betonpumpen",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "307",
+  "szene": "laser"
+ },
+ {
+  "satz": "Der Druck in der Leitung steigt auf rund 200 bar. Etwa 100-mal so viel wie in einem Autoreifen.",
+  "sek": 5.26,
+  "zeigt": "Balken: Autoreifen 2 bar, Betonleitung rund 200 bar",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "308",
+  "szene": "druck/mo"
+ },
+ {
+  "satz": "Bis ganz nach oben braucht der Beton rund 40 Minuten.",
+  "sek": 5.26,
+  "zeigt": "Grafik bleibt stehen, Glut-Akzent auf dem Ergebnis: Balken: Autoreifen 2 bar, Betonleitung rund 200 bar",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "308",
+  "szene": "druck/mo"
+ },
+ {
+  "satz": "Insgesamt stecken im Turm rund 330000 Kubikmeter Beton und 39000 Tonnen Stahl. Aber je höher er wird, desto mehr bewegt er sich.",
+  "sek": 7.77,
+  "zeigt": "Zähler: 330000 Kubikmeter Beton",
+  "animation": "Zahl auf Stahlplatte (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "309",
+  "szene": "beton/mo"
+ },
+ {
+  "satz": "Wie baut man auf etwas, das niemals stillsteht?",
+  "sek": 5.18,
+  "zeigt": "Der halbfertige Turm schwankt leicht, Spuren seiner Bewegung bleiben stehen",
+  "animation": "Physik-Simulation",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:bewegung",
+  "kapitel": 3,
+  "block": "309",
+  "szene": "bau/schwank"
+ },
+ {
+  "satz": "Wie baut man auf etwas, das niemals stillsteht?",
+  "sek": 4.32,
+  "zeigt": "Laser brennt „ER BEWEGT SICH“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "309",
+  "szene": "laser"
+ },
+ {
+  "satz": "Wind schiebt den Turm zur Seite, die Sonne heizt eine Seite auf. Allein die Temperatur ändert seine Höhe innerhalb weniger Stunden um mehr als 15 Zentimeter.",
+  "sek": 5.95,
+  "zeigt": "Sonne heizt eine Turmseite auf (orange), der Turm wächst und schrumpft, Maßlinie 15 cm",
+  "animation": "Kraftfluss",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "402",
+  "szene": "mess/waerme"
+ },
+ {
+  "satz": "Wind schiebt den Turm zur Seite, die Sonne heizt eine Seite auf. Allein die Temperatur ändert seine Höhe innerhalb weniger Stunden um mehr als 15 Zentimeter.",
+  "sek": 4.87,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: > 15 cm",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "402",
+  "szene": "dim"
+ },
+ {
+  "satz": "Mit einem Lot kommt man da nicht weit. Also sitzen oben auf der Schalung 3 GPS Antennen, dazu Sensoren, die messen, wie schräg der Turm gerade steht.",
+  "sek": 3.48,
+  "zeigt": "Spitze mit Schalung, drei Antennen senden Signalringe in den Himmel",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "403",
+  "szene": "mess/gps"
+ },
+ {
+  "satz": "Mit einem Lot kommt man da nicht weit. Also sitzen oben auf der Schalung 3 GPS Antennen, dazu Sensoren, die messen, wie schräg der Turm gerade steht.",
+  "sek": 3.23,
+  "zeigt": "Linie zum Teil, Etikett „GPS-ANTENNEN“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "403",
+  "szene": "call"
+ },
+ {
+  "satz": "Mit einem Lot kommt man da nicht weit. Also sitzen oben auf der Schalung 3 GPS Antennen, dazu Sensoren, die messen, wie schräg der Turm gerade steht.",
+  "sek": 3.23,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „GPS-ANTENNEN“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "403",
+  "szene": "call"
+ },
+ {
+  "satz": "Daraus berechnen die Vermesser, wo die Mitte des Turms wäre, stünde er gerade senkrecht.",
+  "sek": 3.82,
+  "zeigt": "Linie zum Teil, Etikett „GEDACHTE MITTE“ klappt auf; dazu: Schwankender Turm, eine orange Linie zeigt die gedachte senkrechte Mitte, Maßlinie 15 mm",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:bewegung",
+  "kapitel": 4,
+  "block": "404",
+  "szene": "call"
+ },
+ {
+  "satz": "Gebaut wird immer auf diese gedachte Mitte.",
+  "sek": 3.82,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „GEDACHTE MITTE“ klappt auf; dazu: Schwankender Turm, eine orange Linie zeigt die gedachte senkrechte Mitte, Maßlinie 15 mm",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "404",
+  "szene": "call"
+ },
+ {
+  "satz": "Erlaubt sind nur 15 Millimeter Abweichung.",
+  "sek": 4.11,
+  "zeigt": "Metallschild klappt auf: MAX. 15 mm – erlaubte abweichung",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "404",
+  "szene": "plate"
+ },
+ {
+  "satz": "Zeitweise arbeiten über 12000 Menschen an dem Tag auf der Baustelle, aus über 100 Ländern.",
+  "sek": 6.43,
+  "zeigt": "Zähler: über 12000 Menschen am Tag, über 100 Länder; dazu: Laser brennt „ÜBER 100 LÄNDER“ ins Metall, Funken an der Spitze",
+  "animation": "Zahl auf Stahlplatte (`motion` counter)",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "406",
+  "szene": "leute/mo"
+ },
+ {
+  "satz": "Und der Turm überholt einen Rekord nach dem anderen. Im Juli 2007 ist er höher als Taipei 101, bis dahin das höchste Gebäude der Welt.",
+  "sek": 5.74,
+  "zeigt": "Linie zum Teil, Etikett „TAIPEI 101 · 508 m“ klappt auf; dazu: Ein Kran setzt Stahlträger: Taipei 101, daneben wächst der Burj-Träger höher, Juli 2007",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "vergleich",
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "407",
+  "szene": "call"
+ },
+ {
+  "satz": "Im Juli 2007 ist er höher als Taipei 101, bis dahin das höchste Gebäude der Welt.",
+  "sek": 4.7,
+  "zeigt": "Metallschild klappt auf: JULI 2007 – höher als taipei 101",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "407",
+  "szene": "plate"
+ },
+ {
+  "satz": "Spätestens im September 2008 ist er sogar höher als der Sendemast von Warschau. Der war bis zu seinem Einsturz das höchste Bauwerk der Welt.",
+  "sek": 5.7,
+  "zeigt": "Laser brennt „SEPTEMBER 2008“ ins Metall, Funken an der Spitze; dazu: Weitere Träger: CN Tower, Sendemast Warschau, der Burj-Träger überholt beide; dazu: Technische Maßlinie zeichnet sich ans Teil: SPITZE > 200 m",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "vergleich",
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "408",
+  "szene": "laser"
+ },
+ {
+  "satz": "Doch die Spitze ist noch nicht fertig.",
+  "sek": 5.7,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „SEPTEMBER 2008“ ins Metall, Funken an der Spitze; dazu: Weitere Träger: CN Tower, Sendemast Warschau, der Burj-Träger überholt beide; dazu: Technische Maßlinie zeichnet sich ans Teil: SPITZE > 200 m",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "vergleich",
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "408",
+  "szene": "laser"
+ },
+ {
+  "satz": "Und für ihr oberstes Stück haben die Ingenieure einen Plan, der fast unmöglich klingt.",
+  "sek": 5.18,
+  "zeigt": "Turm ohne Spitze im Abendlicht, oben eine leere Lücke, Maßlinie über 200 m",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:spitze",
+  "kapitel": 4,
+  "block": "408",
+  "szene": "bau/luecke"
+ },
+ {
+  "satz": "Und für ihr oberstes Stück haben die Ingenieure einen Plan, der fast unmöglich klingt.",
+  "sek": 4.14,
+  "zeigt": "Laser brennt „WIE KOMMT DIE SPITZE HOCH?“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "408",
+  "szene": "laser"
+ },
+ {
+  "satz": "Über dem Beton folgt eine Spitze aus Stahl, über 200 Meter hoch.",
+  "sek": 5.38,
+  "zeigt": "Metallschild klappt auf: > 200 m – stahlspitze; dazu: Zoom auf die wachsende Spitze; dazu: Stahlgerüst der Spitze wächst Segment für Segment über dem Beton",
+  "animation": "Typenschild",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "501",
+  "szene": "plate"
+ },
+ {
+  "satz": "Ihr oberstes Stück ist ein Mast, 143 Meter lang und rund 450 Tonnen schwer. Statt ihn mit Kränen von außen hinaufzuhieven, im Wüstenwind auf über 600 Metern, wählen die Ingenieure einen anderen Weg.",
+  "sek": 7.81,
+  "zeigt": "Metallschild klappt auf: 143 m · 450 t – der mast; dazu: Der Mast schwebt neben dem Turm, Maßstab: 143 m, 450 t",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "502",
+  "szene": "plate"
+ },
+ {
+  "satz": "Statt ihn mit Kränen von außen hinaufzuhieven, im Wüstenwind auf über 600 Metern, wählen die Ingenieure einen anderen Weg.",
+  "sek": 7.81,
+  "zeigt": "Pläne stapeln sich, Laser graviert WIE KOMMT DIE NADEL NACH OBEN?",
+  "animation": "Blaupausen-Stapel (`motion` stack)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "502",
+  "szene": "stack/mo"
+ },
+ {
+  "satz": "Sie bauen ihn innen. Auf Stockwerk 156, in über 585 Metern Höhe, setzen sie den Mast im Inneren des Turms zusammen.",
+  "sek": 3.79,
+  "zeigt": "Laser brennt „STOCKWERK 156 · > 585 m“ ins Metall, Funken an der Spitze; dazu: Turmspitze wird durchsichtig: innen werden Mast-Stücke übereinander gesetzt",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:spitze",
+  "kapitel": 5,
+  "block": "503",
+  "szene": "laser"
+ },
+ {
+  "satz": "Stück für Stück.",
+  "sek": 3.79,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „STOCKWERK 156 · > 585 m“ ins Metall, Funken an der Spitze; dazu: Turmspitze wird durchsichtig: innen werden Mast-Stücke übereinander gesetzt",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "503",
+  "szene": "laser"
+ },
+ {
+  "satz": "Stück für Stück.",
+  "sek": 3.79,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „STOCKWERK 156 · > 585 m“ ins Metall, Funken an der Spitze; dazu: Turmspitze wird durchsichtig: innen werden Mast-Stücke übereinander gesetzt",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "503",
+  "szene": "laser"
+ },
+ {
+  "satz": "Dann wird er nach oben gehoben. Wie die Antenne eines alten Radios fährt er aus dem Turm heraus.",
+  "sek": 4.82,
+  "zeigt": "Zoom auf den ausfahrenden Mast; dazu: Der Mast fährt in drei Schüben aus dem Turm heraus wie eine Radioantenne; dazu: Metallschild klappt auf: + 89 m – in 3 schritten",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:nadel",
+  "kapitel": 5,
+  "block": "504",
+  "szene": "zoom"
+ },
+ {
+  "satz": "In 3 Schritten, insgesamt 89 Meter.",
+  "sek": 4.82,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Zoom auf den ausfahrenden Mast; dazu: Der Mast fährt in drei Schüben aus dem Turm heraus wie eine Radioantenne; dazu: Metallschild klappt auf: + 89 m – in 3 schritten",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "504",
+  "szene": "zoom"
+ },
+ {
+  "satz": "Im Januar 2009 ist es geschafft. Die Spitze sitzt. 828 Meter.",
+  "sek": 7.58,
+  "zeigt": "Laser brennt „JANUAR 2009“ ins Metall, Funken an der Spitze; dazu: Januar 2009: die Spitze sitzt, Kamera fliegt um die Nadel, 828 m; dazu: Metallschild klappt auf: 828 m – die spitze sitzt",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "505",
+  "szene": "laser"
+ },
+ {
+  "satz": "Gleichzeitig bekommt der Turm seine Haut. Rund 24000 Fassadenelemente aus Glas und Aluminium.",
+  "sek": 3.46,
+  "zeigt": "Echter Clip: Glasfassade spiegelt Wolken; dazu: Glaspaneele klappen Reihe für Reihe an den Turm",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "506",
+  "szene": "272519/px"
+ },
+ {
+  "satz": "In der Spitze montieren die Arbeiter 175 an dem Tag.",
+  "sek": 8.07,
+  "zeigt": "Linie zum Teil, Etikett „GLAS + ALUMINIUM“ klappt auf; dazu: Zähler: rund 24000 Fassadenelemente",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "506",
+  "szene": "call"
+ },
+ {
+  "satz": "Das Glas wirft einen großen Teil der Wüstensonne zurück. Und kaum ist der Turm fertig, tut er Dinge, die kein normales Haus kann.",
+  "sek": 3.52,
+  "zeigt": "Sonne trifft die Fassade, ein Großteil der Strahlen prallt ab",
+  "animation": "Glühen und Abkühlen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:kann",
+  "kapitel": 5,
+  "block": "507",
+  "szene": "fassade/sonne"
+ },
+ {
+  "satz": "Das Glas wirft einen großen Teil der Wüstensonne zurück. Und kaum ist der Turm fertig, tut er Dinge, die kein normales Haus kann.",
+  "sek": 3.52,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Sonne trifft die Fassade, ein Großteil der Strahlen prallt ab",
+  "animation": "Glühen und Abkühlen",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "507",
+  "szene": "fassade/sonne"
+ },
+ {
+  "satz": "Das Glas wirft einen großen Teil der Wüstensonne zurück. Und kaum ist der Turm fertig, tut er Dinge, die kein normales Haus kann.",
+  "sek": 4.7,
+  "zeigt": "Laser brennt „WAS KANN ER NOCH?“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "507",
+  "szene": "laser"
+ },
+ {
+  "satz": "An dem 4. Januar 2010 wird der Turm eröffnet. Und bekommt dabei überraschend einen neuen Namen. Und bekommt dabei überraschend einen neuen Namen. Und bekommt dabei überraschend einen neuen Namen.",
+  "sek": 7.2,
+  "zeigt": "Zoom auf die Skyline; dazu: Echter Clip: Downtown Dubai bei Nacht mit dem Turm; dazu: Der Turm bei Nacht, Lichter gehen Stockwerk für Stockwerk an, 4. Januar 2010; dazu: Laser brennt „4. JANUAR 2010“ ins Metall, Funken an der Spitze",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung",
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "601",
+  "szene": "zoom"
+ },
+ {
+  "satz": "Jahrelang hieß er Burj Dubai. Bei der Eröffnung wird er nach Scheich Khalifa benannt, dem Präsidenten der Emirate und Herrscher von Abu Dhabi.",
+  "sek": 5.9,
+  "zeigt": "Typenschild BURJ DUBAI dreht sich: BURJ KHALIFA",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "602",
+  "szene": "name/mo"
+ },
+ {
+  "satz": "Kurz zuvor hatte Abu Dhabi dem hoch verschuldeten Dubai mit Milliarden geholfen.",
+  "sek": 5.9,
+  "zeigt": "Grafik bleibt stehen, Glut-Akzent auf dem Ergebnis: Typenschild BURJ DUBAI dreht sich: BURJ KHALIFA",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "602",
+  "szene": "name/mo"
+ },
+ {
+  "satz": "Jahrelang hieß er Burj Dubai. Bei der Eröffnung wird er nach Scheich Khalifa benannt, dem Präsidenten der Emirate und Herrscher von Abu Dhabi. Kurz zuvor hatte Abu Dhabi dem hoch verschuldeten Dubai mit Milliarden geholfen.",
+  "sek": 2.95,
+  "zeigt": "Laser brennt „SCHEICH KHALIFA“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "602",
+  "szene": "laser"
+ },
+ {
+  "satz": "Hinauf geht es mit einem von 57 Aufzügen. Die schnellsten fahren 10 Meter pro Sekunde. Die schnellsten fahren 10 Meter pro Sekunde.",
+  "sek": 6.7,
+  "zeigt": "Linie zum Teil, Etikett „AUFZUGSKABINE“ klappt auf; dazu: Durchsichtiger Turm, eine Aufzugskabine rast im Schacht nach oben, 10 m/s; dazu: Metallschild klappt auf: 10 m/s – 57 aufzüge",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:kann",
+  "kapitel": 6,
+  "block": "603",
+  "szene": "call"
+ },
+ {
+  "satz": "Ganz oben geht die Sonne später unter als unten. Ein religiöses Gutachten legte deshalb fest:",
+  "sek": 6.66,
+  "zeigt": "Zoom auf die leuchtende Spitze; dazu: Sonnenuntergang: unten ist es schon Schatten, die Spitze leuchtet noch orange",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "604",
+  "szene": "zoom"
+ },
+ {
+  "satz": "Oberhalb des 80. Stockwerks wird das Fasten im Ramadan 2 Minuten später gebrochen, ab dem 150. 3 Minuten.",
+  "sek": 8.15,
+  "zeigt": "Metallschild klappt auf: + 2 / + 3 MIN – fastenbrechen oberhalb stock 80 / ab 150",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "604",
+  "szene": "plate"
+ },
+ {
+  "satz": "Und die Klimaanlage holt aus der feuchten Luft jedes Jahr Wasser für rund 20 olympische Schwimmbecken. Es wird gesammelt und zum Bewässern genutzt.",
+  "sek": 5.07,
+  "zeigt": "Linie zum Teil, Etikett „KONDENSWASSER“ klappt auf; dazu: Tropfen sammeln sich an Rohren, laufen in einen Tank und in die Grünanlagen",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "605",
+  "szene": "call"
+ },
+ {
+  "satz": "Es wird gesammelt und zum Bewässern genutzt.",
+  "sek": 4.15,
+  "zeigt": "Metallschild klappt auf: ≈ 20 – olympiabecken pro jahr (laut betreiber)",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "605",
+  "szene": "plate"
+ },
+ {
+  "satz": "Vor gut 20 Jahren war hier ein Loch im Sand. Heute steht darauf ein Turm, verankert mit fast 200 Pfählen, geformt wie eine Wüstenblume, gekühlt mit Eis und gekrönt von einer Nadel, die aus seinem Inneren wuchs. Heute steht darauf ein Turm, verankert mit fast 200 Pfählen, geformt wie eine Wüstenblume, gekühlt mit Eis und gekrönt von einer Nadel, die aus seinem Inneren wuchs.",
+  "sek": 6.92,
+  "zeigt": "Laser brennt „2004“ ins Metall, Funken an der Spitze; dazu: Rahmen: wieder die leere Wüstenbaustelle von 2004; dazu: Match-Cut auf den fertigen Turm an derselben Stelle, Kamera fährt weit zurück",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:nadel",
+  "kapitel": 6,
+  "block": "607",
+  "szene": "laser"
+ },
+ {
+  "satz": "Heute steht darauf ein Turm, verankert mit fast 200 Pfählen, geformt wie eine Wüstenblume, gekühlt mit Eis und gekrönt von einer Nadel, die aus seinem Inneren wuchs.",
+  "sek": 4.22,
+  "zeigt": "Laser brennt „HEUTE“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "607",
+  "szene": "laser"
+ },
+ {
+  "satz": "Heute steht darauf ein Turm, verankert mit fast 200 Pfählen, geformt wie eine Wüstenblume, gekühlt mit Eis und gekrönt von einer Nadel, die aus seinem Inneren wuchs.",
+  "sek": 4.22,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „HEUTE“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "607",
+  "szene": "laser"
+ },
+ {
+  "satz": "Er ist bis heute das höchste Gebäude der Welt. Doch in Dschidda in Saudi-Arabien wird schon an einem Turm gebaut, der über 1000 Meter hoch werden soll.",
+  "sek": 5.06,
+  "zeigt": "Balken: Burj Khalifa 828 m, Turm in Dschidda geplant über 1000 m",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:jeddah",
+  "kapitel": 6,
+  "block": "608",
+  "szene": "jeddah/mo"
+ },
+ {
+  "satz": "Er ist bis heute das höchste Gebäude der Welt. Doch in Dschidda in Saudi-Arabien wird schon an einem Turm gebaut, der über 1000 Meter hoch werden soll.",
+  "sek": 5.06,
+  "zeigt": "Grafik bleibt stehen, Glut-Akzent auf dem Ergebnis: Balken: Burj Khalifa 828 m, Turm in Dschidda geplant über 1000 m",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "608",
+  "szene": "jeddah/mo"
+ },
+ {
+  "satz": "Welches Megaprojekt sollen wir als Nächstes auseinandernehmen? Schreib es in die Kommentare.",
+  "sek": 5.19,
+  "zeigt": "Endkarte: Kommentar-Feld schreibt sich, Turm im Hintergrund",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "e1",
+  "szene": "endkarte/a"
+ },
+ {
+  "satz": "Abonniere Meisterwerk und aktiviere die Glocke, damit du kein Video verpasst.",
+  "sek": 4.04,
+  "zeigt": "Abonnieren-Knopf und wackelnde Glocke",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "e2",
+  "szene": "endkarte/b"
+ },
+ {
+  "satz": "Abonniere Meisterwerk und aktiviere die Glocke, damit du kein Video verpasst.",
+  "sek": 4.04,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Abonnieren-Knopf und wackelnde Glocke",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "e2",
+  "szene": "endkarte/b"
+ }
+]
