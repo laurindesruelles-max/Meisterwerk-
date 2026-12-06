@@ -1,0 +1,1931 @@
+[
+ {
+  "satz": "Das ist ein Stück Tunnel.",
+  "sek": 2.58,
+  "zeigt": "Dämmerung auf der Ostsee: ein riesiger Betonquader treibt tief im Wasser, Kamera gleitet knapp über die Wellen heran",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:schwimmt",
+  "kapitel": 0,
+  "block": "h1",
+  "szene": "meer/hook"
+ },
+ {
+  "satz": "217 Meter lang, 73000 Tonnen schwer. Und es schwimmt.",
+  "sek": 6.01,
+  "zeigt": "Metallschild klappt auf: 217 m · 73.000 t – ein tunnelelement",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h1",
+  "szene": "plate"
+ },
+ {
+  "satz": "Schlepper ziehen es hinaus auf die Ostsee. Zwischen Dänemark und Deutschland, mitten in den Fehmarnbelt.",
+  "sek": 3.33,
+  "zeigt": "Laser brennt „FEHMARNBELT“ ins Metall, Funken an der Spitze; dazu: Von oben: fünf Schlepper ziehen das Element an Leinen hinaus, Kielwasser schäumt",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h2",
+  "szene": "laser"
+ },
+ {
+  "satz": "Schlepper ziehen es hinaus auf die Ostsee. Zwischen Dänemark und Deutschland, mitten in den Fehmarnbelt.",
+  "sek": 3.33,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „FEHMARNBELT“ ins Metall, Funken an der Spitze; dazu: Von oben: fünf Schlepper ziehen das Element an Leinen hinaus, Kielwasser schäumt",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h2",
+  "szene": "laser"
+ },
+ {
+  "satz": "Dort soll es versinken. Bis zu 40 Meter tief. Und unten auf einen halben Zentimeter genau an das letzte Stück andocken. Ohne dass ein Tropfen Wasser hineinläuft.",
+  "sek": 6.79,
+  "zeigt": "Metallschild klappt auf: BIS 40 m – unter der oberfläche; dazu: Unter Wasser: das Element sinkt an Seilen in grünliches Dämmerlicht; dazu: Das Element schwebt Zentimeter vor dem Ende des liegenden Tunnelstücks, Gummidichtung dazwischen",
+  "animation": "Typenschild",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:andocken",
+  "kapitel": 0,
+  "block": "h3",
+  "szene": "plate"
+ },
+ {
+  "satz": "Ohne dass ein Tropfen Wasser hineinläuft.",
+  "sek": 5.55,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: AUF 0,5 cm GENAU",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h3",
+  "szene": "dim"
+ },
+ {
+  "satz": "89 solcher Riesen braucht es. Zusammen ergeben sie den längsten Absenktunnel der Welt.",
+  "sek": 4.63,
+  "zeigt": "Metallschild klappt auf: 18 km – längster absenktunnel der welt; dazu: Von oben auf den Belt: Element um Element legt sich zu einer 18 km langen Linie zwischen zwei Küsten; dazu: Raster füllt sich Reihe für Reihe: 89 Elemente; dazu: Zähler erreicht 89 Elemente",
+  "animation": "Typenschild",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h4",
+  "szene": "plate"
+ },
+ {
+  "satz": "18 Kilometer, unter dem Meer. 18 Kilometer, unter dem Meer.",
+  "sek": 4.63,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Metallschild klappt auf: 18 km – längster absenktunnel der welt; dazu: Von oben auf den Belt: Element um Element legt sich zu einer 18 km langen Linie zwischen zwei Küsten; dazu: Raster füllt sich Reihe für Reihe: 89 Elemente; dazu: Zähler erreicht 89 Elemente",
+  "animation": "Typenschild",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h4",
+  "szene": "plate"
+ },
+ {
+  "satz": "Wie bringt man einen Betonklotz, schwerer als 7 Eiffeltürme, zum Schwimmen? Wie lässt man ihn zielgenau sinken? Und warum liegt nach Jahren Bauzeit erst ein Bruchteil davon an dem Meeresgrund?",
+  "sek": 7.27,
+  "zeigt": "Balken: Eiffelturm rund 10.100 t, ein Element über 73.000 t; dazu: Glut-Balken Tunnelelement wächst siebenmal so lang; dazu: Blick vom Meeresgrund nach oben: das Element schwebt als dunkler Schatten unter der Oberfläche",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "geschehen",
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:schwimmen",
+  "kapitel": 0,
+  "block": "h5",
+  "szene": "eiffel/mo"
+ },
+ {
+  "satz": "Und warum liegt nach Jahren Bauzeit erst ein Bruchteil davon an dem Meeresgrund?",
+  "sek": 5.33,
+  "zeigt": "Laser brennt „WIE SINKT ER ZIELGENAU?“ ins Metall, Funken an der Spitze; dazu: Die 18-km-Linie als Geisterbild, nur ein winziges Stück am Rand ist fest und orange",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:bruchteil",
+  "kapitel": 0,
+  "block": "h5",
+  "szene": "laser"
+ },
+ {
+  "satz": "Und warum liegt nach Jahren Bauzeit erst ein Bruchteil davon an dem Meeresgrund?",
+  "sek": 3.55,
+  "zeigt": "Linie zum Teil, Etikett „NUR EIN BRUCHTEIL“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h5",
+  "szene": "call"
+ },
+ {
+  "satz": "Puttgarden auf Fehmarn. Wer heute nach Dänemark will, rollt hier auf eine Fähre. Die Überfahrt nach Rødby dauert 45 Minuten.",
+  "sek": 3.56,
+  "zeigt": "Echter Clip: Fähre auf der Ostsee im Sonnenuntergang; dazu: Match-Cut in 3D: eine Fähre pflügt durch den Belt, Kamera fliegt seitlich mit",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "101",
+  "szene": "34509/px"
+ },
+ {
+  "satz": "Warten und Verladen nicht mitgerechnet.",
+  "sek": 8.29,
+  "zeigt": "Laser brennt „PUTTGARDEN · FEHMARN“ ins Metall, Funken an der Spitze; dazu: Karte: Puttgarden und Rødby, Laserlinie dazwischen, 45 Minuten; dazu: Laserlinie über den Belt, 45 Minuten",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "101",
+  "szene": "laser"
+ },
+ {
+  "satz": "2008 unterschreiben Deutschland und Dänemark einen Staatsvertrag: Eine feste Verbindung soll her.",
+  "sek": 5.6,
+  "zeigt": "Pläne stapeln sich: Staatsvertrag 2008, feste Verbindung, Dänemark baut und zahlt; dazu: Über dem Belt erscheint eine Geister-Brücke mit Pylonen",
+  "animation": "Blaupausen-Stapel (`motion` stack)",
+  "inhalt": [
+   "erklaerung",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "102",
+  "szene": "vertrag/mo"
+ },
+ {
+  "satz": "Dänemark baut und bezahlt sie. Geplant ist zuerst eine Brücke. 2 Jahre später fällt die Wahl auf einen Tunnel.",
+  "sek": 4.57,
+  "zeigt": "Linie zum Teil, Etikett „ERSTER PLAN: BRÜCKE“ klappt auf; dazu: Typenschild BRÜCKE dreht sich: TUNNEL; dazu: Schild dreht sich, Rückseite TUNNEL glüht",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "102",
+  "szene": "call"
+ },
+ {
+  "satz": "2 Jahre später fällt die Wahl auf einen Tunnel.",
+  "sek": 4.57,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „ERSTER PLAN: BRÜCKE“ klappt auf; dazu: Typenschild BRÜCKE dreht sich: TUNNEL; dazu: Schild dreht sich, Rückseite TUNNEL glüht",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "102",
+  "szene": "call"
+ },
+ {
+  "satz": "Aber nicht gebohrt wie im Gebirge. Er wird in Teilen an Land gebaut, hinausgeschwommen und in einen Graben im Meeresboden gelegt.",
+  "sek": 3.1,
+  "zeigt": "Linie zum Teil, Etikett „AN LAND GEBAUT“ klappt auf; dazu: Schema: Element an Land, Bogen über das Wasser, es senkt sich in einen Graben am Grund",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "103",
+  "szene": "call"
+ },
+ {
+  "satz": "Aber nicht gebohrt wie im Gebirge. Er wird in Teilen an Land gebaut, hinausgeschwommen und in einen Graben im Meeresboden gelegt.",
+  "sek": 3.1,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „AN LAND GEBAUT“ klappt auf; dazu: Schema: Element an Land, Bogen über das Wasser, es senkt sich in einen Graben am Grund",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "103",
+  "szene": "call"
+ },
+ {
+  "satz": "Ein Absenktunnel.",
+  "sek": 4.14,
+  "zeigt": "Laser brennt „ABSENKTUNNEL“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "103",
+  "szene": "laser"
+ },
+ {
+  "satz": "Also muss zuerst der Graben her. 18 Kilometer lang, im Mittel rund 100 Meter breit und 12 Meter tief in den Meeresboden gegraben. 18 Kilometer lang, im Mittel rund 100 Meter breit und 12 Meter tief in den Meeresboden gegraben.",
+  "sek": 4.93,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: ≈ 100 m BREIT · 12 m TIEF; dazu: Unter Wasser: ein breiter Graben zieht sich in den Meeresboden, Kamera fliegt hinein; dazu: Draufsicht: der Graben als dunkles Band quer durch den Belt; dazu: Metallschild klappt auf: 18 km – graben im meeresboden",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "104",
+  "szene": "dim"
+ },
+ {
+  "satz": "18 Kilometer lang, im Mittel rund 100 Meter breit und 12 Meter tief in den Meeresboden gegraben.",
+  "sek": 4.93,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Technische Maßlinie zeichnet sich ans Teil: ≈ 100 m BREIT · 12 m TIEF; dazu: Unter Wasser: ein breiter Graben zieht sich in den Meeresboden, Kamera fliegt hinein; dazu: Draufsicht: der Graben als dunkles Band quer durch den Belt; dazu: Metallschild klappt auf: 18 km – graben im meeresboden",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "104",
+  "szene": "dim"
+ },
+ {
+  "satz": "Bis zu 70 Schiffe arbeiten gleichzeitig daran. Saugbagger, Greifer und ein Löffelbagger namens Magnor. In seine Schaufel würde ein ganzer Schiffscontainer passen.",
+  "sek": 6.97,
+  "zeigt": "Metallschild klappt auf: BIS 70 – schiffe gleichzeitig; dazu: Von oben: viele Arbeitsschiffe über der Grabenlinie, Saugbagger ziehen Spuren; dazu: Löffelbagger auf einem Ponton reißt eine Schaufel aus dem Grund, daneben ein Container im Maßstab",
+  "animation": "Typenschild",
+  "inhalt": [
+   "geschehen",
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "105",
+  "szene": "plate"
+ },
+ {
+  "satz": "In seine Schaufel würde ein ganzer Schiffscontainer passen.",
+  "sek": 4.65,
+  "zeigt": "Linie zum Teil, Etikett „20-FUSS-CONTAINER“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "105",
+  "szene": "call"
+ },
+ {
+  "satz": "Rund 15 Millionen Kubikmeter Boden holen sie heraus. So viel wie 6 Cheops-Pyramiden. Darunter auch ein Findling aus Granit, 70 Tonnen schwer.",
+  "sek": 6.25,
+  "zeigt": "Zähler: 15 Millionen Kubikmeter, wie 6 Cheops-Pyramiden; dazu: Zahl zählt hoch bis 15 Millionen Kubikmeter; dazu: Ein Greifer hebt einen grauen Granitblock tropfend aus dem Wasser",
+  "animation": "Zahl auf Stahlplatte (`motion` counter)",
+  "inhalt": [
+   "geschehen",
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "106",
+  "szene": "aushub/mo"
+ },
+ {
+  "satz": "Darunter auch ein Findling aus Granit, 70 Tonnen schwer.",
+  "sek": 5.12,
+  "zeigt": "Metallschild klappt auf: 70 t – findling aus granit",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "106",
+  "szene": "plate"
+ },
+ {
+  "satz": "Und der Aushub wird nicht weggekippt. Vor der Küste von Lolland entsteht daraus neues Land:",
+  "sek": 4.0,
+  "zeigt": "Echter Clip: Wellen laufen an einen Ostseestrand; dazu: Zeitraffer von oben: vor der Küste wächst neues Land mit Strand und Lagune aus dem Wasser",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "107",
+  "szene": "219437/px"
+ },
+ {
+  "satz": "rund 300 Hektar Natur, mit Stränden und Lagunen.",
+  "sek": 6.0,
+  "zeigt": "Metallschild klappt auf: ≈ 300 ha – neues land vor lolland",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "107",
+  "szene": "plate"
+ },
+ {
+  "satz": "Beim Graben an Land stoßen Archäologen sogar auf Fischzäune aus der Steinzeit.",
+  "sek": 4.21,
+  "zeigt": "Laser brennt „4700 – 900 v. CHR.“ ins Metall, Funken an der Spitze; dazu: Im Schlick ragen alte Holzpfähle und ein Flechtzaun, Kamera fährt langsam vorbei",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "108",
+  "szene": "laser"
+ },
+ {
+  "satz": "Bis zu 6700 Jahre alt.",
+  "sek": 4.21,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „4700 – 900 v. CHR.“ ins Metall, Funken an der Spitze; dazu: Im Schlick ragen alte Holzpfähle und ein Flechtzaun, Kamera fährt langsam vorbei",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "108",
+  "szene": "laser"
+ },
+ {
+  "satz": "Im April 2024 ist der Graben fertig. Jetzt fehlt nur noch, was hineinsoll.",
+  "sek": 6.57,
+  "zeigt": "Laser brennt „APRIL 2024“ ins Metall, Funken an der Spitze; dazu: Der fertige, leere Graben am Meeresgrund, Kamera fliegt hindurch",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:fabrik",
+  "kapitel": 1,
+  "block": "109",
+  "szene": "laser"
+ },
+ {
+  "satz": "Und das wird in einer Fabrik gebaut, die es so noch nie gab.",
+  "sek": 3.29,
+  "zeigt": "Match-Cut: Luftbild über drei riesige Hallen an der Küste in der Dämmerung",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "109",
+  "szene": "fabrik/hallen"
+ },
+ {
+  "satz": "Und das wird in einer Fabrik gebaut, die es so noch nie gab.",
+  "sek": 3.29,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Match-Cut: Luftbild über drei riesige Hallen an der Küste in der Dämmerung",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "109",
+  "szene": "fabrik/hallen"
+ },
+ {
+  "satz": "Rødbyhavn auf Lolland. Hier steht die Tunnelfabrik. 3 riesige Hallen, 6 Produktionslinien. Zeitweise arbeiten auf der Baustelle über 2000 Menschen aus mehr als 40 Ländern.",
+  "sek": 6.06,
+  "zeigt": "Karte: Rødbyhavn auf Lolland, Laser graviert TUNNELFABRIK; dazu: Messpunkt Rødbyhavn, Laser graviert TUNNELFABRIK; dazu: Kamera fliegt in eine Halle: sechs Produktionslinien nebeneinander, kleine Menschen dazwischen",
+  "animation": "Laser-Karte (`motion` map)",
+  "inhalt": [
+   "geschehen",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "201",
+  "szene": "roedby/mo"
+ },
+ {
+  "satz": "Zeitweise arbeiten auf der Baustelle über 2000 Menschen aus mehr als 40 Ländern.",
+  "sek": 7.4,
+  "zeigt": "Metallschild klappt auf: 3 HALLEN · 6 LINIEN – zeitweise 2.000+ menschen aus 40+ ländern",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "201",
+  "szene": "plate"
+ },
+ {
+  "satz": "Jedes Element ist 217 Meter lang. Länger als 2 Fußballfelder.",
+  "sek": 5.16,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: 217 m; dazu: Ein fertiges Element neben zwei Fußballfeldern und einer Maßstab-Figur, Maßlinie 217 m",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung",
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "202",
+  "szene": "dim"
+ },
+ {
+  "satz": "Zweiund40 Meter breit, 9 Meter hoch.",
+  "sek": 4.22,
+  "zeigt": "Metallschild klappt auf: 42 × 9 m – breite × höhe",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "202",
+  "szene": "plate"
+ },
+ {
+  "satz": "Im Querschnitt liegen 5 Röhren nebeneinander. Zwei für die Autobahn, zwei für die Bahn, und in der Mitte ein schmaler Gang für Technik und Notfälle.",
+  "sek": 3.46,
+  "zeigt": "Explosionsansicht: Decke hebt ab, Wände rücken auseinander – fünf Röhren werden sichtbar; dazu: Blick in die offene Stirnseite: fünf Röhren, die Röhren leuchten nacheinander auf; dazu: Linie zum Teil, Etikett „2× STRASSE“ klappt auf; dazu: Linie zum Teil, Etikett „2× BAHN + MITTELGANG“ klappt auf",
+  "animation": "Explosionsansicht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "203",
+  "szene": "fabrik/explode"
+ },
+ {
+  "satz": "Im Querschnitt liegen 5 Röhren nebeneinander. Zwei für die Autobahn, zwei für die Bahn, und in der Mitte ein schmaler Gang für Technik und Notfälle.",
+  "sek": 3.46,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Explosionsansicht: Decke hebt ab, Wände rücken auseinander – fünf Röhren werden sichtbar; dazu: Blick in die offene Stirnseite: fünf Röhren, die Röhren leuchten nacheinander auf; dazu: Linie zum Teil, Etikett „2× STRASSE“ klappt auf; dazu: Linie zum Teil, Etikett „2× BAHN + MITTELGANG“ klappt auf",
+  "animation": "Explosionsansicht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "203",
+  "szene": "fabrik/explode"
+ },
+ {
+  "satz": "Im Querschnitt liegen 5 Röhren nebeneinander. Zwei für die Autobahn, zwei für die Bahn, und in der Mitte ein schmaler Gang für Technik und Notfälle.",
+  "sek": 3.46,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Explosionsansicht: Decke hebt ab, Wände rücken auseinander – fünf Röhren werden sichtbar; dazu: Blick in die offene Stirnseite: fünf Röhren, die Röhren leuchten nacheinander auf; dazu: Linie zum Teil, Etikett „2× STRASSE“ klappt auf; dazu: Linie zum Teil, Etikett „2× BAHN + MITTELGANG“ klappt auf",
+  "animation": "Explosionsansicht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "203",
+  "szene": "fabrik/explode"
+ },
+ {
+  "satz": "Gegossen wird ein Element nicht an dem Stück, sondern in 9 Abschnitten. Jeder rund 24 Meter lang.",
+  "sek": 7.1,
+  "zeigt": "Ablauf: Stahl, Schalung, Beton, Schieben – neunmal; dazu: Zahnrad wandert, Fortschrittsbalken",
+  "animation": "Fertigungsablauf 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "204",
+  "szene": "ablauf/mo"
+ },
+ {
+  "satz": "Zuerst kommt der Stahl. In einer eigenen Halle werden Bewehrungsgitter vorgefertigt und zu einem Käfig verbunden. Dann schließt sich die Schalung.",
+  "sek": 3.89,
+  "zeigt": "Echter Clip: Funken beim Schweißen von Stahl; dazu: Ein Bewehrungskäfig wächst Stab für Stab, dann schließen sich gelbe Schalungswände",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "205",
+  "szene": "12543/px"
+ },
+ {
+  "satz": "Dann schließt sich die Schalung.",
+  "sek": 5.83,
+  "zeigt": "Linie zum Teil, Etikett „BEWEHRUNGSKORB“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "205",
+  "szene": "call"
+ },
+ {
+  "satz": "Allein die stählerne Schalung dafür wiegt über 10000 Tonnen. Geliefert mit 12 Schiffen und über 250 Lastwagen.",
+  "sek": 5.51,
+  "zeigt": "Metallschild klappt auf: > 10.000 t – stahlschalung; dazu: Riesige gelbe Stahlschalung fährt hydraulisch zusammen, winzige Figur davor",
+  "animation": "Typenschild",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "205b",
+  "szene": "plate"
+ },
+ {
+  "satz": "Geliefert mit 12 Schiffen und über 250 Lastwagen.",
+  "sek": 3.67,
+  "zeigt": "Laser brennt „12 SCHIFFE · 250+ LKW“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "205b",
+  "szene": "laser"
+ },
+ {
+  "satz": "Rund 3000 Kubikmeter Beton fließen in einen einzigen Abschnitt. Über 8000 Tonnen.",
+  "sek": 3.54,
+  "zeigt": "Echter Clip: Betonpumpe und Lkw auf einer Baustelle; dazu: Grauer Beton steigt in der Schalung, Pumpenarm schwenkt",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "206",
+  "szene": "41826/px"
+ },
+ {
+  "satz": "2 Betonwerke liefern dafür über 600 Kubikmeter pro Stunde.",
+  "sek": 8.28,
+  "zeigt": "Linie zum Teil, Etikett „BETON STEIGT“ klappt auf; dazu: Zähler: 3000 Kubikmeter Beton je Abschnitt; dazu: Zahl zählt hoch bis 3000 Kubikmeter",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "206",
+  "szene": "call"
+ },
+ {
+  "satz": "Ist der Beton hart, passiert der eigentliche Trick: Der fertige Abschnitt wird ein Stück nach vorne geschoben.",
+  "sek": 5.29,
+  "zeigt": "Zoom auf den gleitenden Abschnitt; dazu: Der fertige Abschnitt gleitet nach vorne, dahinter schließt sich die Schalung für den nächsten",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "207",
+  "szene": "zoom"
+ },
+ {
+  "satz": "Direkt dahinter wird der nächste gegossen, angeschlossen über eine abgedichtete Fuge.",
+  "sek": 3.23,
+  "zeigt": "Linie zum Teil, Etikett „ABGEDICHTETE FUGE“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "207",
+  "szene": "call"
+ },
+ {
+  "satz": "Direkt dahinter wird der nächste gegossen, angeschlossen über eine abgedichtete Fuge.",
+  "sek": 3.23,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „ABGEDICHTETE FUGE“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "207",
+  "szene": "call"
+ },
+ {
+  "satz": "Abschnitt für Abschnitt wandert das Element so durch die Halle. Wie eine riesige Zahnpasta aus Beton.",
+  "sek": 4.86,
+  "zeigt": "Laser brennt „TAKTSCHIEBEN“ ins Metall, Funken an der Spitze; dazu: Zeitraffer von oben: das Element schiebt sich Abschnitt für Abschnitt aus der Halle; dazu: Zähler rattert hoch bis 9 / 9 abschnitte",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "208",
+  "szene": "laser"
+ },
+ {
+  "satz": "Nach 9 Abschnitten ist es fertig.",
+  "sek": 4.86,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „TAKTSCHIEBEN“ ins Metall, Funken an der Spitze; dazu: Zeitraffer von oben: das Element schiebt sich Abschnitt für Abschnitt aus der Halle; dazu: Zähler rattert hoch bis 9 / 9 abschnitte",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "208",
+  "szene": "laser"
+ },
+ {
+  "satz": "Und dann liegt da ein Klotz von 73000 Tonnen. Und den will man jetzt aufs Meer bringen.",
+  "sek": 5.26,
+  "zeigt": "Metallschild klappt auf: 73.000 t – fertiges element; dazu: Das fertige Element im Dämmerlicht, Kamera fährt langsam an der Längsseite entlang",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:meer",
+  "kapitel": 2,
+  "block": "209",
+  "szene": "plate"
+ },
+ {
+  "satz": "Aber wie?",
+  "sek": 5.26,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Metallschild klappt auf: 73.000 t – fertiges element; dazu: Das fertige Element im Dämmerlicht, Kamera fährt langsam an der Längsseite entlang",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "209",
+  "szene": "plate"
+ },
+ {
+  "satz": "Die Antwort ist 2000 Jahre alt. Archimedes. Ein Körper schwimmt, wenn er mehr Wasser verdrängt, als er selbst wiegt. Archimedes. Ein Körper schwimmt, wenn er mehr Wasser verdrängt, als er selbst wiegt.",
+  "sek": 5.15,
+  "zeigt": "Typenschild WIE? dreht sich: ARCHIMEDES; dazu: Schild dreht sich, Rückseite ARCHIMEDES glüht; dazu: Element durchsichtig, innen hohle Röhren voller Luft, Pfeile: Gewicht nach unten, Auftrieb nach oben",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:schwimmen",
+  "kapitel": 3,
+  "block": "301",
+  "szene": "archimedes/mo"
+ },
+ {
+  "satz": "Archimedes. Ein Körper schwimmt, wenn er mehr Wasser verdrängt, als er selbst wiegt.",
+  "sek": 4.22,
+  "zeigt": "Laser brennt „AUFTRIEB > GEWICHT“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "301",
+  "szene": "laser"
+ },
+ {
+  "satz": "Ein Tunnelelement ist innen fast leer. 5 hohle Röhren, voller Luft. Werden die Enden mit Stahlwänden verschlossen, verdrängt der Klotz mehr Wasser, als er wiegt.",
+  "sek": 3.45,
+  "zeigt": "Linie zum Teil, Etikett „HOHL – VOLLER LUFT“ klappt auf; dazu: Die Röhren leuchten hohl auf – innen nur Luft; dazu: Stahlwände schieben sich vor die offenen Enden und werden verschraubt",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "302",
+  "szene": "call"
+ },
+ {
+  "satz": "5 hohle Röhren, voller Luft. Werden die Enden mit Stahlwänden verschlossen, verdrängt der Klotz mehr Wasser, als er wiegt.",
+  "sek": 3.45,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „HOHL – VOLLER LUFT“ klappt auf; dazu: Die Röhren leuchten hohl auf – innen nur Luft; dazu: Stahlwände schieben sich vor die offenen Enden und werden verschraubt",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "302",
+  "szene": "call"
+ },
+ {
+  "satz": "5 hohle Röhren, voller Luft. Werden die Enden mit Stahlwänden verschlossen, verdrängt der Klotz mehr Wasser, als er wiegt.",
+  "sek": 4.23,
+  "zeigt": "Linie zum Teil, Etikett „STAHLWAND (SCHOTT)“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "302",
+  "szene": "call"
+ },
+ {
+  "satz": "Also wird das Becken vor der Halle geflutet. Und über 70000 Tonnen Beton heben sich langsam vom Boden.",
+  "sek": 3.59,
+  "zeigt": "Linie zum Teil, Etikett „BECKEN WIRD GEFLUTET“ klappt auf; dazu: Das Becken läuft voll, Wasser steigt an den Wänden, das Element hebt sich vom Boden",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:schwimmen",
+  "kapitel": 3,
+  "block": "303",
+  "szene": "call"
+ },
+ {
+  "satz": "Also wird das Becken vor der Halle geflutet. Und über 70000 Tonnen Beton heben sich langsam vom Boden.",
+  "sek": 3.59,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „BECKEN WIRD GEFLUTET“ klappt auf; dazu: Das Becken läuft voll, Wasser steigt an den Wänden, das Element hebt sich vom Boden",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "303",
+  "szene": "call"
+ },
+ {
+  "satz": "Das Element schwimmt.",
+  "sek": 3.08,
+  "zeigt": "Zoom auf das abhebende Element",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "303",
+  "szene": "zoom"
+ },
+ {
+  "satz": "Ein Gedanke, der seltsam klingt: Dieser Klotz aus Beton ist, gemessen an seinem Volumen, leichter als das Meer.",
+  "sek": 4.3,
+  "zeigt": "Typenschild SCHWERER ALS WASSER? dreht sich: LEICHTER",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "303b",
+  "szene": "leicht/mo"
+ },
+ {
+  "satz": "Ein Gedanke, der seltsam klingt: Dieser Klotz aus Beton ist, gemessen an seinem Volumen, leichter als das Meer.",
+  "sek": 4.3,
+  "zeigt": "Schild dreht sich, Rückseite LEICHTER glüht",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "303b",
+  "szene": "2d"
+ },
+ {
+  "satz": "Es liegt tief im Wasser, nur ein schmaler Streifen schaut noch heraus.",
+  "sek": 2.61,
+  "zeigt": "Flach über dem Wasser: vom Element schaut nur ein schmaler Betonstreifen heraus, wie ein Häuserblock",
+  "animation": "Größenvergleich",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "304",
+  "szene": "becken/streifen"
+ },
+ {
+  "satz": "Ein schwimmender Häuserblock ohne Fenster.",
+  "sek": 4.85,
+  "zeigt": "Linie zum Teil, Etikett „NUR EIN STREIFEN SCHAUT RAUS“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "304",
+  "szene": "call"
+ },
+ {
+  "satz": "Jedes Element bekommt einen Namen, nach einem Ort an der Verkehrsachse zwischen Skandinavien und Mitteleuropa. Element Nummer 2 heißt Lund. Element Nummer 2 heißt Lund.",
+  "sek": 6.03,
+  "zeigt": "Typenschild ELEMENT 2 dreht sich: LUND; dazu: Schild dreht sich, Rückseite LUND glüht; dazu: Das Element liegt im Hafenbecken vor der Fabrik, Schlepper machen fest",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "305",
+  "szene": "name/mo"
+ },
+ {
+  "satz": "Element Nummer 2 heißt Lund.",
+  "sek": 3.69,
+  "zeigt": "Laser brennt „RØDBYHAVN“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "305",
+  "szene": "laser"
+ },
+ {
+  "satz": "5 Schlepper ziehen es aus dem Hafen. Dazu kommt das wichtigste Werkzeug der ganzen Baustelle: IVY. Zwei schwimmende Plattformen, die sich über das Element setzen. Zwei schwimmende Plattformen, die sich über das Element setzen.",
+  "sek": 7.88,
+  "zeigt": "Echter Clip: Schlepper auf dem Wasser; dazu: Match-Cut in 3D: fünf Schlepper ziehen das Element aus dem Hafen; dazu: Metallschild klappt auf: 5 SCHLEPPER – + absenksystem ivy; dazu: Zwei gelbe Plattformen schwimmen heran und setzen sich über die Enden des Elements",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "306",
+  "szene": "252918/px"
+ },
+ {
+  "satz": "Zwei schwimmende Plattformen, die sich über das Element setzen.",
+  "sek": 3.06,
+  "zeigt": "Linie zum Teil, Etikett „IVY“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "306",
+  "szene": "call"
+ },
+ {
+  "satz": "Sie halten es an Seilen und Winden. Sie steuern es in Länge, Breite, Höhe und Neigung.",
+  "sek": 3.88,
+  "zeigt": "Linie zum Teil, Etikett „SEILWINDEN“ klappt auf; dazu: Nahaufnahme: Seilwinden auf der Plattform spulen, Stahlseile spannen sich; dazu: Weite Sicht: der Verband treibt auf den offenen Belt hinaus, Wind und Wellen",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:schwierig",
+  "kapitel": 3,
+  "block": "307",
+  "szene": "call"
+ },
+ {
+  "satz": "Draußen auf dem Belt beginnt der schwierigste Teil.",
+  "sek": 3.88,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „SEILWINDEN“ klappt auf; dazu: Nahaufnahme: Seilwinden auf der Plattform spulen, Stahlseile spannen sich; dazu: Weite Sicht: der Verband treibt auf den offenen Belt hinaus, Wind und Wellen",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "307",
+  "szene": "call"
+ },
+ {
+  "satz": "Draußen auf dem Belt beginnt der schwierigste Teil.",
+  "sek": 5.17,
+  "zeigt": "Laser brennt „RAUS AUF DEN BELT“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "307",
+  "szene": "laser"
+ },
+ {
+  "satz": "Jetzt muss das schwimmende Element sinken. Dafür wird es schwerer gemacht: Rund 4500 Tonnen Ballastbeton kommen in sein Inneres.",
+  "sek": 7.39,
+  "zeigt": "Echter Clip: Luftblasen steigen unter Wasser; dazu: Durchsichtiges Element: Ballastbeton füllt den Boden der Röhren, es liegt tiefer im Wasser; dazu: Metallschild klappt auf: ≈ 4.500 t – ballastbeton",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "401",
+  "szene": "37712/px"
+ },
+ {
+  "satz": "Oben halten es nur noch die Plattformen von IVY.",
+  "sek": 4.93,
+  "zeigt": "Das Element verschwindet langsam unter der Wasseroberfläche, nur die Plattformen bleiben",
+  "animation": "Physik-Simulation",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "401",
+  "szene": "meer/sinkt"
+ },
+ {
+  "satz": "Das Element wird ein klein wenig schwerer als das Wasser, das es verdrängt.",
+  "sek": 4.05,
+  "zeigt": "Linie zum Teil, Etikett „STAHLSEILE ZU IVY“ klappt auf; dazu: Unter Wasser: das Element hängt an Stahlseilen und sinkt ganz langsam",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "402",
+  "szene": "call"
+ },
+ {
+  "satz": "Und IVY lässt es an den Seilen ganz langsam hinab.",
+  "sek": 4.05,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „STAHLSEILE ZU IVY“ klappt auf; dazu: Unter Wasser: das Element hängt an Stahlseilen und sinkt ganz langsam",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "402",
+  "szene": "call"
+ },
+ {
+  "satz": "Unten wartet schon ein Bett aus Schotter, genau eingeebnet.",
+  "sek": 3.44,
+  "zeigt": "Linie zum Teil, Etikett „SCHOTTERBETT“ klappt auf; dazu: Am Grund: ein glatt gezogenes Schotterbett und das Ende des liegenden Tunnelstücks",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "403",
+  "szene": "call"
+ },
+ {
+  "satz": "Und das Ende des Tunnelstücks, das schon liegt.",
+  "sek": 3.44,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „SCHOTTERBETT“ klappt auf; dazu: Am Grund: ein glatt gezogenes Schotterbett und das Ende des liegenden Tunnelstücks",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "403",
+  "szene": "call"
+ },
+ {
+  "satz": "Laser messen ständig, wo das Element gerade hängt. Zentimeter für Zentimeter wird es herangezogen.",
+  "sek": 3.08,
+  "zeigt": "Linie zum Teil, Etikett „LASERMESSUNG“ klappt auf; dazu: Orange Laserlinien zwischen den Elementen, Abstand schrumpft; dazu: Zentimeter für Zentimeter gleitet das Element an seinen Nachbarn",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "404",
+  "szene": "call"
+ },
+ {
+  "satz": "Beim ersten Element dauert das Absenken rund 14 Stunden.",
+  "sek": 3.08,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „LASERMESSUNG“ klappt auf; dazu: Orange Laserlinien zwischen den Elementen, Abstand schrumpft; dazu: Zentimeter für Zentimeter gleitet das Element an seinen Nachbarn",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "404",
+  "szene": "call"
+ },
+ {
+  "satz": "Beim ersten Element dauert das Absenken rund 14 Stunden.",
+  "sek": 4.47,
+  "zeigt": "Zähler rattert hoch bis 14 h absenken element 1 (rund)",
+  "animation": "Taktuhr",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "404",
+  "szene": "count"
+ },
+ {
+  "satz": "Dann kommt der genialste Moment des ganzen Projekts. An dem Rand jedes Elements sitzt eine dicke Gummidichtung, die GINA-Dichtung.",
+  "sek": 4.1,
+  "zeigt": "Makro auf die Stirnseite: ein dicker schwarzer Gummiwulst läuft rund um den Rand",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:dicht",
+  "kapitel": 4,
+  "block": "405",
+  "szene": "fuge/gina"
+ },
+ {
+  "satz": "Dann kommt der genialste Moment des ganzen Projekts. An dem Rand jedes Elements sitzt eine dicke Gummidichtung, die GINA-Dichtung.",
+  "sek": 5.01,
+  "zeigt": "Linie zum Teil, Etikett „GINA-DICHTUNG“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "405",
+  "szene": "call"
+ },
+ {
+  "satz": "Sobald sie das Nachbarelement berührt, ist der Spalt zwischen den beiden Stahlwänden vom Meer abgeschlossen.",
+  "sek": 4.0,
+  "zeigt": "Linie zum Teil, Etikett „WASSER IN DER FUGE“ klappt auf; dazu: Der Gummi berührt den Nachbarn, zwischen den Stahlwänden steht ein Polster Wasser",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "406",
+  "szene": "call"
+ },
+ {
+  "satz": "Darin steht noch Wasser.",
+  "sek": 4.0,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „WASSER IN DER FUGE“ klappt auf; dazu: Der Gummi berührt den Nachbarn, zwischen den Stahlwänden steht ein Polster Wasser",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "406",
+  "szene": "call"
+ },
+ {
+  "satz": "Dieses Wasser wird abgepumpt. Und jetzt arbeitet das Meer für die Ingenieure: An dem anderen Ende des Elements drückt die ganze Ostsee.",
+  "sek": 3.55,
+  "zeigt": "Laser brennt „ABPUMPEN“ ins Metall, Funken an der Spitze; dazu: Das Wasser in der Fuge sinkt ab und verschwindet; dazu: Am anderen Ende drücken dicke orange Pfeile – auf der Fugenseite keine",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:dicht",
+  "kapitel": 4,
+  "block": "407",
+  "szene": "laser"
+ },
+ {
+  "satz": "Auf der Seite zur Fuge drückt nichts mehr.",
+  "sek": 3.55,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „ABPUMPEN“ ins Metall, Funken an der Spitze; dazu: Das Wasser in der Fuge sinkt ab und verschwindet; dazu: Am anderen Ende drücken dicke orange Pfeile – auf der Fugenseite keine",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "407",
+  "szene": "laser"
+ },
+ {
+  "satz": "Auf der Seite zur Fuge drückt nichts mehr.",
+  "sek": 4.74,
+  "zeigt": "Linie zum Teil, Etikett „DRUCK DER OSTSEE“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "407",
+  "szene": "call"
+ },
+ {
+  "satz": "Der Wasserdruck presst das Element mit gewaltiger Kraft gegen seinen Nachbarn. Die Gummidichtung wird zusammengequetscht.",
+  "sek": 4.41,
+  "zeigt": "Kamera ruckt beim Anpressen; dazu: Das Element ruckt an den Nachbarn, der Gummi wird zusammengequetscht",
+  "animation": "Schlag-Ruck",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "408",
+  "szene": "ruck"
+ },
+ {
+  "satz": "Dicht.",
+  "sek": 4.41,
+  "zeigt": "Laser brennt „DICHT“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "408",
+  "szene": "laser"
+ },
+ {
+  "satz": "Danach kommt innen eine zweite Dichtung dazu. Die Stahlwände werden entfernt, und plötzlich kann man trockenen Fußes von einem Element ins nächste gehen.",
+  "sek": 3.27,
+  "zeigt": "Linie zum Teil, Etikett „2. DICHTUNG (OMEGA)“ klappt auf; dazu: Innen: zweite Dichtung, die Stahlwände klappen weg",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "409",
+  "szene": "call"
+ },
+ {
+  "satz": "Danach kommt innen eine zweite Dichtung dazu. Die Stahlwände werden entfernt, und plötzlich kann man trockenen Fußes von einem Element ins nächste gehen.",
+  "sek": 3.27,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „2. DICHTUNG (OMEGA)“ klappt auf; dazu: Innen: zweite Dichtung, die Stahlwände klappen weg",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "409",
+  "szene": "call"
+ },
+ {
+  "satz": "Bis zu 40 Meter unter dem Meer.",
+  "sek": 3.27,
+  "zeigt": "Eine Figur geht trockenen Fußes durch die Röhre von einem Element ins nächste",
+  "animation": "Größenvergleich",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "409",
+  "szene": "innen/durch"
+ },
+ {
+  "satz": "Bis zu 40 Meter unter dem Meer.",
+  "sek": 3.27,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Eine Figur geht trockenen Fußes durch die Röhre von einem Element ins nächste",
+  "animation": "Größenvergleich",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "409",
+  "szene": "innen/durch"
+ },
+ {
+  "satz": "Zum Schluss wird das Element seitlich mit Kies und Sand gesichert und mit einer Schicht aus Steinen abgedeckt. Gegen Anker und Strömung.",
+  "sek": 6.21,
+  "zeigt": "Linie zum Teil, Etikett „KIES + SAND“ klappt auf; dazu: Kies rieselt seitlich an das Element, dann deckt eine Steinschicht es zu; dazu: Ein Schiffsanker schleift über den Grund und bleibt an der Steinschicht hängen; dazu: Metallschild klappt auf: ≥ 120 JAHRE – geplante lebensdauer",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "410",
+  "szene": "call"
+ },
+ {
+  "satz": "So soll der Tunnel mindestens 120 Jahre halten. So soll der Tunnel mindestens 120 Jahre halten.",
+  "sek": 6.21,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „KIES + SAND“ klappt auf; dazu: Kies rieselt seitlich an das Element, dann deckt eine Steinschicht es zu; dazu: Ein Schiffsanker schleift über den Grund und bleibt an der Steinschicht hängen; dazu: Metallschild klappt auf: ≥ 120 JAHRE – geplante lebensdauer",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "410",
+  "szene": "call"
+ },
+ {
+  "satz": "So weit der Plan. Doch auf dem Meer läuft es nicht so glatt wie in der Fabrik.",
+  "sek": 2.51,
+  "zeigt": "Grauer Himmel, raue See, die Plattformen schaukeln",
+  "animation": "Glühen und Abkühlen",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "frage:probleme",
+  "kapitel": 4,
+  "block": "411",
+  "szene": "meer/sturm"
+ },
+ {
+  "satz": "So weit der Plan. Doch auf dem Meer läuft es nicht so glatt wie in der Fabrik.",
+  "sek": 5.86,
+  "zeigt": "Laser brennt „SO WEIT DER PLAN“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "411",
+  "szene": "laser"
+ },
+ {
+  "satz": "An dem 7. Mai 2026 liegt das erste Element an dem Grund. Knapp 5 Jahre nach dem Beginn der Baggerarbeiten.",
+  "sek": 8.01,
+  "zeigt": "Laser brennt „7. MAI 2026“ ins Metall, Funken an der Spitze; dazu: Das erste Element liegt allein am Grund, Licht fällt von oben, 7. Mai 2026",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "501",
+  "szene": "laser"
+ },
+ {
+  "satz": "Bis Ende September folgen drei weitere. Knapp neun100 Meter Tunnel liegen nun auf dem Meeresboden.",
+  "sek": 4.54,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: ≈ 900 m; dazu: Draufsicht: vier orange Elemente am Rand, dahinter die lange Geisterlinie; dazu: Balken: knapp 900 m liegen, 18 km geplant; dazu: Glut-Balken knapp 900 m, winzig",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung",
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "502",
+  "szene": "dim"
+ },
+ {
+  "satz": "Von 18 Kilometern. Von 18 Kilometern.",
+  "sek": 4.54,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Technische Maßlinie zeichnet sich ans Teil: ≈ 900 m; dazu: Draufsicht: vier orange Elemente am Rand, dahinter die lange Geisterlinie; dazu: Balken: knapp 900 m liegen, 18 km geplant; dazu: Glut-Balken knapp 900 m, winzig",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung",
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "502",
+  "szene": "dim"
+ },
+ {
+  "satz": "Im Oktober legt ein Cyberangriff die Computer des Baukonsortiums lahm. Große Teile der Baustelle stehen tagelang still.",
+  "sek": 4.76,
+  "zeigt": "Laser brennt „OKTOBER 2026“ ins Metall, Funken an der Spitze; dazu: In der Halle gehen die Lichter reihenweise aus, die Maschinen stehen still",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "503",
+  "szene": "laser"
+ },
+ {
+  "satz": "Große Teile der Baustelle stehen tagelang still.",
+  "sek": 3.17,
+  "zeigt": "Linie zum Teil, Etikett „CYBERANGRIFF“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "503",
+  "szene": "call"
+ },
+ {
+  "satz": "Und im November sollte das erste Spezialelement sinken. Kürzer, aber breiter und höher als die anderen, mit einem Untergeschoss für die Tunneltechnik.",
+  "sek": 7.44,
+  "zeigt": "Metallschild klappt auf: 39 × 47 × 13 m – spezialelement · l × b × h; dazu: Ein Spezialelement: kürzer, breiter, höher, mit Untergeschoss, neben einem Standardelement",
+  "animation": "Typenschild",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "504",
+  "szene": "plate"
+ },
+ {
+  "satz": "Etwa so hoch wie ein vierstöckiges Haus.",
+  "sek": 4.96,
+  "zeigt": "Linie zum Teil, Etikett „UNTERGESCHOSS FÜR TECHNIK“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "504",
+  "szene": "call"
+ },
+ {
+  "satz": "Doch kurz vorher wird ein Schaden entdeckt.",
+  "sek": 2.89,
+  "zeigt": "Makro auf die Gummidichtung: eine Stelle glüht orange auf",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "505",
+  "szene": "fuge/schaden"
+ },
+ {
+  "satz": "Ausgerechnet an der GINA-Dichtung des Elements, das schon unten liegt.",
+  "sek": 4.04,
+  "zeigt": "Linie zum Teil, Etikett „SCHADEN AN DER DICHTUNG“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "505",
+  "szene": "call"
+ },
+ {
+  "satz": "Das Absenken wird verschoben.",
+  "sek": 2.7,
+  "zeigt": "Laser brennt „VERSCHOBEN“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "505",
+  "szene": "laser"
+ },
+ {
+  "satz": "Dazu kommen Auflagen auf der deutschen Seite: Lärmregeln und kein Bau rund um die Uhr. Eigentlich sollte der Tunnel 2029 öffnen.",
+  "sek": 5.62,
+  "zeigt": "Laser brennt „LÄRMSCHUTZ-AUFLAGEN“ ins Metall, Funken an der Spitze; dazu: Das Spezialelement wartet im Hafenbecken, Wolken ziehen; dazu: Typenschild ERÖFFNUNG 2029 dreht sich: STRASSE FRÜHESTENS 2032; dazu: Schild dreht sich, STRASSE FRÜHESTENS 2032",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "506",
+  "szene": "laser"
+ },
+ {
+  "satz": "Jetzt sollen Autos frühestens 2032 hindurchfahren, die Bahn noch später.",
+  "sek": 5.62,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „LÄRMSCHUTZ-AUFLAGEN“ ins Metall, Funken an der Spitze; dazu: Das Spezialelement wartet im Hafenbecken, Wolken ziehen; dazu: Typenschild ERÖFFNUNG 2029 dreht sich: STRASSE FRÜHESTENS 2032; dazu: Schild dreht sich, STRASSE FRÜHESTENS 2032",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "506",
+  "szene": "laser"
+ },
+ {
+  "satz": "Jetzt sollen Autos frühestens 2032 hindurchfahren, die Bahn noch später.",
+  "sek": 4.82,
+  "zeigt": "Die Geisterlinie im Belt, nur ein kurzes oranges Stück",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "506",
+  "szene": "modell/stand3"
+ },
+ {
+  "satz": "Und selbst wenn der Tunnel fertig ist, fehlt noch ein Stück. Hinter Fehmarn muss auch der Fehmarnsund neu gequert werden. Der Bund rechnet dort mit einem eigenen Tunnel bis 2035.",
+  "sek": 7.9,
+  "zeigt": "Karte: Fehmarnsund zwischen Fehmarn und Festland, Laser graviert TUNNEL BIS 2035; dazu: Messpunkt Fehmarnsund, Laser graviert TUNNEL BIS 2035; dazu: Kamera fliegt über Fehmarn nach Süden zum schmalen Sund",
+  "animation": "Laser-Karte (`motion` map)",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "506b",
+  "szene": "sund/mo"
+ },
+ {
+  "satz": "Der Bund rechnet dort mit einem eigenen Tunnel bis 2035.",
+  "sek": 4.25,
+  "zeigt": "Linie zum Teil, Etikett „FEHMARNSUND“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "506b",
+  "szene": "call"
+ },
+ {
+  "satz": "Die Kosten: rund 52 Milliarden dänische Kronen, zu Preisen von 2015. Gut 7 Milliarden Euro.",
+  "sek": 5.44,
+  "zeigt": "Zähler: 52,6 Milliarden Kronen, Preise 2015, gut 7 Milliarden Euro; dazu: Zahl zählt hoch bis 52,6 Milliarden Kronen",
+  "animation": "Zahl auf Stahlplatte (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "507",
+  "szene": "kosten/mo"
+ },
+ {
+  "satz": "Gut 1 Milliarde schießt die EU zu, der Rest wird über Maut und Bahngebühren zurückgezahlt.",
+  "sek": 3.22,
+  "zeigt": "Luftbild: Kamera gleitet über die Tunnelfabrik und das Hafenbecken mit einem Element; dazu: Ablauf: Kredite, Bau, Maut und Bahngebühren zahlen zurück; dazu: Stationen Kredite, Bau, Maut; dazu: Zahnrad wandert zur Maut",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "507",
+  "szene": "fabrik/hallen2"
+ },
+ {
+  "satz": "Gut 1 Milliarde schießt die EU zu, der Rest wird über Maut und Bahngebühren zurückgezahlt.",
+  "sek": 3.22,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Luftbild: Kamera gleitet über die Tunnelfabrik und das Hafenbecken mit einem Element; dazu: Ablauf: Kredite, Bau, Maut und Bahngebühren zahlen zurück; dazu: Stationen Kredite, Bau, Maut; dazu: Zahnrad wandert zur Maut",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "507",
+  "szene": "fabrik/hallen2"
+ },
+ {
+  "satz": "Gut 1 Milliarde schießt die EU zu, der Rest wird über Maut und Bahngebühren zurückgezahlt.",
+  "sek": 3.22,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Luftbild: Kamera gleitet über die Tunnelfabrik und das Hafenbecken mit einem Element; dazu: Ablauf: Kredite, Bau, Maut und Bahngebühren zahlen zurück; dazu: Stationen Kredite, Bau, Maut; dazu: Zahnrad wandert zur Maut",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "507",
+  "szene": "fabrik/hallen2"
+ },
+ {
+  "satz": "Warum also dieser ganze Aufwand? Was ändert ein Tunnel, der an dem Ende nur 10 Minuten lang ist?",
+  "sek": 4.66,
+  "zeigt": "Pläne stapeln sich, Laser graviert WARUM DER AUFWAND?",
+  "animation": "Blaupausen-Stapel (`motion` stack)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:warum",
+  "kapitel": 5,
+  "block": "508",
+  "szene": "warum/mo"
+ },
+ {
+  "satz": "Warum also dieser ganze Aufwand? Was ändert ein Tunnel, der an dem Ende nur 10 Minuten lang ist?",
+  "sek": 4.66,
+  "zeigt": "Fragezeichen fällt, Laser graviert WARUM DER AUFWAND?",
+  "animation": "Blaupausen-Stapel (`motion` stack)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "508",
+  "szene": "2d"
+ },
+ {
+  "satz": "Mit dem Auto geht es dann bei 110 Kilometern pro Stunde in rund 10 Minuten unter dem Belt hindurch.",
+  "sek": 4.88,
+  "zeigt": "Metallschild klappt auf: 10 MIN · 110 km/h – mit dem auto; dazu: Ein Auto rauscht durch die helle Straßenröhre, Lichtbänder ziehen vorbei; dazu: Echter Clip: Hochgeschwindigkeitszug rast vorbei; dazu: Laser brennt „ZUG: 7 MIN · 200 km/h“ ins Metall, Funken an der Spitze",
+  "animation": "Typenschild",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:warum",
+  "kapitel": 6,
+  "block": "601",
+  "szene": "plate"
+ },
+ {
+  "satz": "Der Zug schafft es mit 200 in 7. Der Zug schafft es mit 200 in 7. Der Zug schafft es mit 200 in 7.",
+  "sek": 4.88,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Metallschild klappt auf: 10 MIN · 110 km/h – mit dem auto; dazu: Ein Auto rauscht durch die helle Straßenröhre, Lichtbänder ziehen vorbei; dazu: Echter Clip: Hochgeschwindigkeitszug rast vorbei; dazu: Laser brennt „ZUG: 7 MIN · 200 km/h“ ins Metall, Funken an der Spitze",
+  "animation": "Typenschild",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "601",
+  "szene": "plate"
+ },
+ {
+  "satz": "Von Hamburg nach Kopenhagen soll die Bahn dann noch 2,5 Stunden brauchen. Heute sind es etwa 5.",
+  "sek": 6.96,
+  "zeigt": "Balken: Hamburg–Kopenhagen heute etwa 5 h, dann 2,5 h; dazu: Glut-Balken künftig 2,5 Stunden",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "602",
+  "szene": "bahn/mo"
+ },
+ {
+  "satz": "Für Skandinavien ist es der direkte Weg nach Mitteleuropa. Ohne Fähre und ohne den Umweg über Fünen und Jütland.",
+  "sek": 7.82,
+  "zeigt": "Karte: Laserlinie von Kopenhagen über den Belt nach Hamburg; dazu: Laserlinie Kopenhagen – Fehmarnbelt – Hamburg",
+  "animation": "Laser-Karte (`motion` map)",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "603",
+  "szene": "route/mo"
+ },
+ {
+  "satz": "Zum Vergleich: Der Absenktunnel unter dem Öresund zwischen Kopenhagen und Malmö besteht aus 20 Elementen. Hier sind es 89.",
+  "sek": 6.21,
+  "zeigt": "Linie zum Teil, Etikett „FEHMARNBELT: 89“ klappt auf; dazu: Zwei Reihen Elemente nebeneinander: 20 für den Öresund, 89 für den Fehmarnbelt",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "604",
+  "szene": "call"
+ },
+ {
+  "satz": "Hier sind es 89.",
+  "sek": 4.14,
+  "zeigt": "Linie zum Teil, Etikett „ÖRESUND: 20“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "604",
+  "szene": "call"
+ },
+ {
+  "satz": "Noch liegt nur ein kleiner Teil davon an dem Grund.",
+  "sek": 3.09,
+  "zeigt": "Element für Element wächst der Tunnel von beiden Küsten aufeinander zu",
+  "animation": "Zeitraffer-Aufbau",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "605",
+  "szene": "modell/wachsen2"
+ },
+ {
+  "satz": "Aber Element für Element wächst der Tunnel unter der Ostsee aufeinander zu.",
+  "sek": 4.64,
+  "zeigt": "Laser brennt „ELEMENT FÜR ELEMENT“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "605",
+  "szene": "laser"
+ },
+ {
+  "satz": "Und irgendwann wird hier das letzte Stück schwimmen. 73000 Tonnen Beton, die Schlepper ziehen es hinaus, IVY lässt es sinken.",
+  "sek": 7.08,
+  "zeigt": "Rahmen: wieder das schwimmende Element in der Dämmerung wie am Anfang; dazu: Metallschild klappt auf: 1 VON 89 – das letzte stück",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "606",
+  "szene": "meer/rahmen"
+ },
+ {
+  "satz": "Und das Meer selbst drückt es an seinen Platz.",
+  "sek": 5.79,
+  "zeigt": "Es sinkt, die Kamera folgt unter Wasser, wo es an seinen Platz gleitet",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "606",
+  "szene": "meer/final"
+ },
+ {
+  "satz": "Welches Megaprojekt sollen wir als Nächstes auseinandernehmen? Schreib es in die Kommentare.",
+  "sek": 5.2,
+  "zeigt": "Endkarte: Kommentar-Feld schreibt sich, Element im Hintergrund",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "e1",
+  "szene": "endkarte/a"
+ },
+ {
+  "satz": "Abonniere Meisterwerk und aktiviere die Glocke, damit du kein Video verpasst.",
+  "sek": 4.1,
+  "zeigt": "Abonnieren-Knopf und wackelnde Glocke",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "e2",
+  "szene": "endkarte/b"
+ },
+ {
+  "satz": "Abonniere Meisterwerk und aktiviere die Glocke, damit du kein Video verpasst.",
+  "sek": 4.1,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Abonnieren-Knopf und wackelnde Glocke",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "e2",
+  "szene": "endkarte/b"
+ }
+]

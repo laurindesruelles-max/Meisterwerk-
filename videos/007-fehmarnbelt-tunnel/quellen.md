@@ -1,0 +1,25 @@
+# Quellen Video 007 Fehmarnbelt-Tunnel (Recherche 05.12.2026)
+
+- Femern Faktenblatt August 2026: https://femern.com/media/slyl0hys/2608_faktenblatt_fehmarnbelt-tunnel_august2026.pdf (18 km, Graben 12 m tief/100 m breit, 73.000 t, 5 Schlepper + IVY, 10 Min/7 Min, 110/200 km/h, Hamburg–Kopenhagen 2,5 statt ~5 h, Finanzierung)
+- Femern Factsheet April 2026: https://femern.com/media/lxjaphla/2604_factsheet_fehmarnbelt-tunnel_april2026.pdf (Staatsvertrag 2008)
+- Femern Projektstatus: https://femern.com/the-tunnel/project-status/ (89 Elemente, 3 Hallen, 5+1 Linien, 2 Betonwerke >600 m³/h, über 2.000 Beschäftigte aus >40 Ländern, Panel Factory)
+- Femern, Erster Teil betoniert (07/2023): https://femern.com/de/presse/aktuelles/erster-teil-betoniert/ (217×42×9 m, 9 Segmente à ~24 m, Spezialelement, 120 Jahre)
+- Femern, Erstes Element abgesenkt (05/2026): https://femern.com/press/news/the-first-element-of-the-fehmarnbelt-tunnel-successfully-immersed/ (längster Absenktunnel der Welt, bis 40 m, 5 Röhren, ~14 h)
+- Femern, Erster Kilometer (09/2026): https://femern.com/press/news/the-fehmarnbelt-tunnel-is-approaching-its-first-kilometre/ (4 Elemente, knapp 900 m, Spezialelement „vierstöckiges Gebäude“)
+- Femern, Spezialelement verschoben (11/2026): https://femern.com/press/news/immersion-of-special-element-postponed
+- Femern, Baggerarbeiten abgeschlossen (04/2024): https://femern.com/press/news/dredging-works-on-the-fehmarnbelt-tunnel-trench-completed (15 Mio. m³, 6 Cheops-Pyramiden, bis zu 70 Schiffe, 70-t-Findling, ~300 ha)
+- Femern, Auftragnehmer: https://femern.com/the-construction/the-contractors-on-the-fehmarnbelt-tunnel
+- tunnel-online, Schalung: https://www.tunnel-online.info/en/artikel/fehmarnbelt-tunnel-10-000-tons-of-special-formwork-delivered-3973892.html (Taktschieben, 3.000 m³/>8.000 t je Abschnitt, >10.000 t Schalung, 12 Schiffe, >250 Lkw)
+- tunnel-online, Element 2 „Lund“: https://www.tunnel-online.info/en/artikel/second-element-for-the-fehmarnbelt-tunnel-successfully-immersed-4399434.html
+- ingenieur.de, Ostsee presst Tunnel zusammen: https://www.ingenieur.de/wie-die-ostsee-selbst-den-fehmarnbelt-tunnel-zusammenpresst-853dceda-3063-4b27-97d0-33141ecb5a81/ (IVY 4 Achsen, Laser, GINA/Omega, Abpumpen, Schotterbett, Steinschicht)
+- dpa/Yahoo (01/2026): https://www.yahoo.com/news/articles/major-tunnel-between-german-danish-151344342.html (halber Zentimeter, zwei Jahre hinter Plan)
+- Boskalis Magazin, Magnor: https://magazine.boskalis.com/issue04/magnificent-magnor
+- Museum Lolland-Falster: https://museumlollandfalster.dk/en/nye-resultater-fra-femern-udgravningerne/ (Fischzäune 4700–900 v. Chr.)
+- Ritzau, Cyberangriff: https://via.ritzau.dk/pressemeddelelse/15228635/entreprenor-pa-femern-baelt-projektet-genoptager-arbejdet-efter-cyberangreb?lang=da
+- dagensbyggeri (Verzögerung, Gründe): https://dagensbyggeri.dk/byggeri-og-anlaeg/femern-forbindelsen-forsinket-igen-aabner-allertidligst-i-2032/
+- Sund & Bælt, Budget: https://sundogbaelt.dk/en/about-us/finance-economics/construction-costs/finance-of-the-fehmarnbelt-link/ (52,6 Mrd. DKK, Preisstand 2015)
+- ADAC (7,1 Mrd. €): https://www.adac.de/news/fehmarnbelt-tunnel/
+- t-online, Fehmarnsundtunnel bis 2035: https://www.t-online.de/region/kiel/id_101472132/bund-rechnet-bis-2035-mit-fehmarnsundtunnel.html
+- Ramboll, Öresund (20 Elemente): https://www.ramboll.com/de-de/projekte/verkehrsinfrastruktur/feste-oresund-verbindung-verbindungen-starken
+- femern.info, Erstes Spezialelement gegossen: https://femern.info/en/news/first-special-element-fehmarn-tunnel-cast (39 × 47 × 13 m)
+- Femern, Eröffnung in zwei Etappen: https://femern.com/press/news/the-fehmarnbelt-tunnel-will-open-in-two-stages/

@@ -1,0 +1,378 @@
+"""Meisterwerk 007 – Compositor (Fehmarnbelt-Tunnel). Aufruf: python3 main.py prep | part <name> <t0> <t1> | still <t> [out.png]
+Bild: 3D-Clips (12 fps -> 24 fps interpoliert) + Overlays (Typenschild, Laser-Gravur, Bemaßung, Callout, Taktuhr, Makro-Zoom,
+Schlag-Ruck, Funken, Dampf) + Zahnrad-Kapitelmarken + 2D-Stahlträger-Diagramme. Ton: mix.py."""
+import os, sys, json, math, random, subprocess, glob
+import numpy as np, cv2
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+D = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, D)
+from beats import B as BEATS
+from shots import P
+WK = "/home/claude/mw-work/007"
+sys.path.insert(0, "/home/claude/meisterwerk-/engine")
+import motion_mw as MO
+W, H, FPS = 1920, 1080, 24
+T = json.load(open(WK + "/timeline.json")); SH = json.load(open(WK + "/shots.json"))
+BL = {b["id"]: b for b in T["blocks"]}
+FI = "/usr/share/fonts/opentype/inter/"
+ORANGE = (255, 92, 12); GLUT = (255, 110, 20); WHITE = (245, 243, 238); INK = (24, 24, 28); STEELC = (150, 152, 158)
+_f = {}
+def font(n, s):
+    k = (n, int(s))
+    if k not in _f: _f[k] = ImageFont.truetype(FI + n, int(s))
+    return _f[k]
+def ease(x): x = min(max(x, 0), 1); return x * x * (3 - 2 * x)
+def eout(x): x = min(max(x, 0), 1); return 1 - (1 - x) ** 3
+def ein(x): x = min(max(x, 0), 1); return x ** 3
+
+# ---------------- Clips ----------------
+def prep():
+    os.makedirs(WK + "/c", exist_ok=True)
+    for s in SH:
+        if s["art"] != "3d": continue
+        src = f"{WK}/r/{s['dir']}"; dst = f"{WK}/c/{s['dir']}.mp4"
+        if os.path.exists(dst) or not os.path.exists(src + "/.done"): continue
+        vf = "minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,scale=1920:1080:flags=lanczos"
+        subprocess.run(f"ffmpeg -y -v error -framerate {s.get('fps', 12)} -i {src}/f_%04d.png -vf \"{vf}\" -c:v libx264 -crf 14 -preset veryfast -pix_fmt yuv420p {dst}.tmp.mp4 && mv {dst}.tmp.mp4 {dst}", shell=True)
+        print("prep", s["dir"], flush=True)
+
+class Clip:
+    def __init__(s): s.name = None; s.cap = None; s.pos = -1; s.last = None; s.n = 0
+    def get(s, name, idx):
+        if name != s.name:
+            if s.cap: s.cap.release()
+            s.cap = cv2.VideoCapture(f"{WK}/c/{name}.mp4"); s.name = name; s.pos = -1; s.last = None
+            s.n = int(s.cap.get(cv2.CAP_PROP_FRAME_COUNT))
+        idx = max(0, min(idx, s.n - 1))
+        if idx < s.pos:
+            s.cap.set(cv2.CAP_PROP_POS_FRAMES, idx); s.pos = idx - 1
+        while s.pos < idx:
+            ok, fr = s.cap.read()
+            if not ok: break
+            s.last = fr; s.pos += 1
+        return cv2.cvtColor(s.last, cv2.COLOR_BGR2RGB) if s.last is not None else np.zeros((H, W, 3), np.uint8)
+CLIP = Clip()
+_st = {}
+def still(path):
+    if path not in _st:
+        im = cv2.cvtColor(cv2.imread(path), cv2.COLOR_BGR2RGB); _st[path] = cv2.resize(im, (W, H), interpolation=cv2.INTER_LANCZOS4)
+    return _st[path]
+def zoomed(fr, z, cx=.5, cy=.5):
+    if z <= 1.001: return fr
+    M = np.float32([[z, 0, (1 - z) * W * cx], [0, z, (1 - z) * H * cy]])
+    return cv2.warpAffine(fr, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+def bgdark():
+    if "bgd" not in _st:
+        b = still(f"{WK}/r/bg_dunkel/f_0001.png"); b = cv2.GaussianBlur(b, (0, 0), 18); _st["bgd"] = (b * 0.45).astype(np.uint8)
+    return _st["bgd"]
+def bglight():
+    if "bgl" not in _st:
+        b = still(f"{WK}/r/bg_hell/f_0001.png"); b = cv2.GaussianBlur(b, (0, 0), 14); _st["bgl"] = (b * 0.92).astype(np.uint8)
+    return _st["bgl"]
+
+# ---------------- Overlay-Bausteine ----------------
+_plate = {}
+def metal_tex(w, h, seed=1):
+    k = (w, h, seed)
+    if k not in _plate:
+        rng = np.random.default_rng(seed)
+        g = np.linspace(205, 150, h)[:, None] * np.ones((1, w))
+        lines = rng.normal(0, 6, (1, w)).repeat(h, 0) * 0 + rng.normal(0, 5, (h, 1)).repeat(w, 1)
+        a = np.clip(g + lines + rng.normal(0, 3, (h, w)), 0, 255)
+        rgb = np.stack([a * 0.97, a * 0.98, a * 1.0], -1).astype(np.uint8)
+        _plate[k] = Image.fromarray(rgb)
+    return _plate[k]
+def typenschild(im, t, t0, t1, big, sub, pos="bl"):
+    """Metallschild mit Schrauben klappt auf (Typenschild statt big_number)"""
+    if t < t0 or t > t1: return
+    a = eout((t - t0) / .35) * (1 - ein((t - (t1 - .25)) / .25))
+    fb = font("Inter-Black.otf", 92); fs = font("Inter-Bold.otf", 30)
+    d0 = ImageDraw.Draw(im)
+    wb = max(d0.textlength(big, font=fb), d0.textlength(sub, font=fs)) + 110; hb = 190
+    x0 = 90 if pos == "bl" else W - 90 - wb if pos == "br" else (W - wb) / 2; y0 = H - 110 - hb
+    sy = max(0.02, a)  # klappt vertikal auf
+    pl = metal_tex(int(wb), hb).copy().convert("RGBA")
+    pd = ImageDraw.Draw(pl)
+    pd.rectangle((0, 0, wb - 1, hb - 1), outline=(90, 92, 98, 255), width=4); pd.rectangle((6, 6, wb - 7, hb - 7), outline=(230, 230, 232, 255), width=1)
+    for sx, sy_ in ((22, 22), (wb - 22, 22), (22, hb - 22), (wb - 22, hb - 22)):
+        pd.ellipse((sx - 9, sy_ - 9, sx + 9, sy_ + 9), fill=(120, 122, 128, 255), outline=(70, 70, 76, 255), width=2)
+        pd.line((sx - 6, sy_ - 6, sx + 6, sy_ + 6), fill=(70, 70, 76, 255), width=2)
+    pd.rectangle((0, hb - 58, wb, hb - 52), fill=ORANGE + (255,))
+    # geprägte Schrift: heller Versatz + dunkle Schrift
+    pd.text((wb / 2 + 2, 78), big, font=fb, fill=(235, 235, 238, 255), anchor="mm"); pd.text((wb / 2, 76), big, font=fb, fill=(28, 28, 32, 255), anchor="mm")
+    pd.text((wb / 2, hb - 26), sub, font=fs, fill=(40, 40, 44, 255), anchor="mm")
+    h2 = max(2, int(hb * sy)); pl = pl.resize((int(wb), h2))
+    sh = Image.new("RGBA", (int(wb) + 40, h2 + 40), (0, 0, 0, 0)); ImageDraw.Draw(sh).rectangle((20, 26, wb + 20, h2 + 26), fill=(0, 0, 0, int(140 * a)))
+    sh = sh.filter(ImageFilter.GaussianBlur(10))
+    yc = y0 + hb / 2 - h2 / 2
+    im.alpha_composite(sh, (int(x0 - 20), int(yc - 20))); pl.putalpha(int(255 * min(1, a * 1.5))); im.alpha_composite(pl, (int(x0), int(yc)))
+def laser(im, t, t0, t1, text, y=None, size=86):
+    """Laser-Gravur: Text brennt sich Zeichen für Zeichen ein, Funken an der Spitze"""
+    if t < t0 or t > t1: return
+    f = font("Inter-Black.otf", size); d = ImageDraw.Draw(im)
+    u = min(1, (t - t0) / max(.5, len(text) * .055)); n = int(round(len(text) * u))
+    fade = 1 - ein((t - (t1 - .3)) / .3)
+    y = y or H - 150; tw = d.textlength(text, font=f); x0 = (W - tw) / 2
+    bx = Image.new("RGBA", (int(tw) + 120, size + 80), (0, 0, 0, 0)); bd = ImageDraw.Draw(bx)
+    bd.rounded_rectangle((0, 0, tw + 119, size + 79), 10, fill=(14, 14, 16, int(170 * fade)))
+    im.alpha_composite(bx, (int(x0 - 60), int(y - size / 2 - 40)))
+    cool = min(1, max(0, (t - t0 - len(text) * .055) / 1.2))
+    col = tuple(int(a + (b - a) * cool) for a, b in zip((255, 200, 140), (255, 140, 60)))
+    gl = Image.new("RGBA", (int(tw) + 80, size + 60), (0, 0, 0, 0)); gd = ImageDraw.Draw(gl)
+    gd.text((40, 30 + size / 2), text[:n], font=f, fill=GLUT + (int(255 * fade * (1 - .5 * cool)),), anchor="lm")
+    gl = gl.filter(ImageFilter.GaussianBlur(9)); im.alpha_composite(gl, (int(x0 - 40), int(y - size / 2 - 30)))
+    d = ImageDraw.Draw(im); d.text((x0, y), text[:n], font=f, fill=col + (int(255 * fade),), anchor="lm")
+    if u < 1:
+        tip = x0 + d.textlength(text[:n], font=f); r = random.Random(int(t * 97))
+        for _ in range(16):
+            an = r.uniform(-2.9, -0.2); L = r.uniform(12, 70)
+            d.line((tip, y, tip + L * math.cos(an), y + L * math.sin(an)), fill=(255, 210, 120, 230), width=3)
+        d.ellipse((tip - 8, y - 8, tip + 8, y + 8), fill=(255, 240, 210, 255))
+def callout(im, t, t0, t1, xy, text, side=1):
+    if t < t0 or t > t1: return
+    a = 1 - ein((t - (t1 - .25)) / .25); p = eout((t - t0) / .35); d = ImageDraw.Draw(im)
+    x, y = xy; L = 230 * p; ex = x + side * L; ey = y - 90 * p
+    d.ellipse((x - 11, y - 11, x + 11, y + 11), outline=ORANGE + (int(255 * a),), width=4); d.ellipse((x - 4, y - 4, x + 4, y + 4), fill=ORANGE + (int(255 * a),))
+    d.line((x, y, x + side * 60 * p, ey), fill=ORANGE + (int(255 * a),), width=4); d.line((x + side * 60 * p, ey, ex, ey), fill=ORANGE + (int(255 * a),), width=4)
+    if p > .6:
+        q = eout((p - .6) / .4); f = font("Inter-Bold.otf", 44); tw = d.textlength(text, font=f)
+        tx = ex + 18 if side > 0 else ex - 18 - tw * q
+        bx = Image.new("RGBA", (int(tw * q) + 36, 76), (245, 243, 238, int(235 * a)))
+        ImageDraw.Draw(bx).rectangle((0, 0, 6, 76), fill=ORANGE + (255,))
+        im.alpha_composite(bx, (int(tx - 18), int(ey - 38)))
+        cr = Image.new("RGBA", (int(tw * q) + 2, 70), (0, 0, 0, 0)); ImageDraw.Draw(cr).text((0, 35), text, font=f, fill=INK + (int(255 * a),), anchor="lm")
+        im.alpha_composite(cr, (int(tx), int(ey - 35)))
+def bemassung(im, t, t0, t1, box, label):
+    if t < t0 or t > t1: return
+    a = 1 - ein((t - (t1 - .25)) / .25); p = eout((t - t0) / .5); d = ImageDraw.Draw(im)
+    x0, y0, x1, y1 = box; xm = x0 + (x1 - x0) * p
+    c = WHITE + (int(255 * a),)
+    for xx in (x0, x1 if p > .98 else None):
+        if xx is not None: d.line((xx, y0 - 26, xx, y0 + 26), fill=c, width=4)
+    d.line((x0, y0, xm, y0), fill=c, width=4)
+    for xx, sgn in ((x0, 1), (xm, -1)):
+        d.polygon([(xx, y0), (xx + sgn * 22, y0 - 9), (xx + sgn * 22, y0 + 9)], fill=c)
+    if p > .9:
+        f = font("Inter-Bold.otf", 42); tw = d.textlength(label, font=f); cx = (x0 + x1) / 2
+        bx = Image.new("RGBA", (int(tw) + 40, 64), (20, 20, 24, int(200 * a))); im.alpha_composite(bx, (int(cx - tw / 2 - 20), int(y0 - 92)))
+        ImageDraw.Draw(im).text((cx, y0 - 60), label, font=f, fill=(255, 170, 90, int(255 * a)), anchor="mm")
+def taktuhr(im, t, t0, t1, v, fmt, label):
+    if t < t0 or t > t1: return
+    a = eout((t - t0) / .3) * (1 - ein((t - (t1 - .25)) / .25)); p = 1 - (1 - min(1, (t - t0) / 1.4)) ** 2.2
+    val = fmt.format(v * p).replace(",", ".")
+    f = font("Inter-Black.otf", 96); fl = font("Inter-Bold.otf", 30); d = ImageDraw.Draw(im)
+    tw = max(d.textlength(fmt.format(v).replace(",", "."), font=f), d.textlength(label, font=fl)) + 90
+    x0, y0 = W - 90 - tw, 90
+    bx = Image.new("RGBA", (int(tw), 190), (16, 16, 18, int(215 * a))); bd = ImageDraw.Draw(bx)
+    bd.rectangle((0, 0, tw - 1, 189), outline=(80, 82, 88, int(255 * a)), width=3); bd.rectangle((0, 182, tw * p, 189), fill=ORANGE + (int(255 * a),))
+    im.alpha_composite(bx, (int(x0), y0)); d = ImageDraw.Draw(im)
+    d.text((x0 + tw / 2, y0 + 78), val, font=f, fill=(255, 150, 70, int(255 * a)), anchor="mm")
+    d.text((x0 + tw / 2, y0 + 150), label, font=fl, fill=(200, 200, 205, int(255 * a)), anchor="mm")
+def funken(im, t, t0, t1, xy, n=70, seed=3):
+    if t < t0 or t > t1 + .6: return
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov); r = random.Random(seed)
+    for i in range(n * 3):
+        born = t0 + r.random() * (t1 - t0); age = t - born
+        if age < 0 or age > .5: continue
+        an = r.uniform(-3.0, -0.15); v = 900 * r.uniform(.4, 1.3)
+        x = xy[0] + math.cos(an) * v * age; y = xy[1] + math.sin(an) * v * age + 1600 * age * age
+        d.line((x - math.cos(an) * 20, y - math.sin(an) * 20 - 30 * age, x, y), fill=(255, 190, 80, int(255 * (1 - age / .5))), width=3)
+    g = ov.filter(ImageFilter.GaussianBlur(5)); im.alpha_composite(g); im.alpha_composite(ov)
+def dampf(im, t, t0, t1, seed=5):
+    if t < t0 or t > t1: return
+    ov = Image.new("RGBA", (W // 4, H // 4), (0, 0, 0, 0)); d = ImageDraw.Draw(ov); r = random.Random(seed)
+    for i in range(40):
+        born = t0 + r.random() * (t1 - t0) * .7; age = t - born
+        if age < 0 or age > 2.4: continue
+        x = r.uniform(.2, .8) * W / 4 + 20 * math.sin(age * 2 + i); y = H / 4 * .75 - age * 90 - r.random() * 10
+        rad = 10 + age * 26; al = int(120 * (1 - age / 2.4) * min(1, age * 4))
+        d.ellipse((x - rad, y - rad, x + rad, y + rad), fill=(235, 235, 240, al))
+    ov = ov.filter(ImageFilter.GaussianBlur(8)).resize((W, H), Image.BILINEAR); im.alpha_composite(ov)
+def hinweis(im, text):
+    d = ImageDraw.Draw(im); f = font("Inter-Bold.otf", 26)
+    d.text((40, H - 46), text, font=f, fill=(255, 255, 255, 170))
+def brand(im):
+    d = ImageDraw.Draw(im); d.text((W - 70, 52), "MEISTERWERK", font=font("Inter-Black.otf", 26), fill=(255, 255, 255, 120), anchor="rm")
+    d.rectangle((W - 70 - 46, 70, W - 70, 74), fill=ORANGE + (150,))
+
+# ---------------- Zahnrad-Kapitelmarke ----------------
+def gear(d, cx, cy, r, teeth, ang, fill):
+    pts = []
+    for i in range(teeth * 4):
+        a = ang + i * 2 * math.pi / (teeth * 4); rr = r if (i % 4) in (0, 1) else r * .82
+        pts.append((cx + rr * math.cos(a), cy + rr * math.sin(a)))
+    d.polygon(pts, fill=fill); d.ellipse((cx - r * .42, cy - r * .42, cx + r * .42, cy + r * .42), fill=(18, 18, 20, 255))
+def card(t, kind, num, title, sub=None):
+    base = Image.fromarray(bgdark()).convert("RGBA"); d = ImageDraw.Draw(base)
+    p = eout(t / .7); ang = -2.2 * (1 - p) + t * .25
+    cx = W / 2 - 520 + 0 * p; cy = H / 2
+    r = 150 * (.6 + .4 * p)
+    gear(d, cx - 300 * (1 - p), cy, r, 12, ang, ORANGE + (255,))
+    a = eout((t - .35) / .4)
+    if kind == "chapter":
+        d.text((cx + 230, cy - 95), f"KAPITEL {num}", font=font("Inter-Bold.otf", 44), fill=(200, 200, 205, int(255 * a)), anchor="lm")
+        fs_ = 110
+        while d.textlength(title.upper(), font=font("Inter-Black.otf", fs_)) > W - (cx + 230) - 90: fs_ -= 4
+        d.text((cx + 230 - 40 * (1 - a), cy + 10), title.upper(), font=font("Inter-Black.otf", fs_), fill=WHITE + (int(255 * a),), anchor="lm")
+        d.rectangle((cx + 232, cy + 92, cx + 232 + 300 * a, cy + 104), fill=ORANGE + (255,))
+    else:
+        fs_ = 104
+        while d.textlength("DER FEHMARNBELT-TUNNEL", font=font("Inter-Black.otf", fs_)) > W - (cx + 230) - 80: fs_ -= 4
+        d.text((cx + 230 - 40 * (1 - a), cy - 30), "DER FEHMARNBELT-TUNNEL", font=font("Inter-Black.otf", fs_), fill=WHITE + (int(255 * a),), anchor="lm")
+        d.text((cx + 236, cy + 85), "18 Kilometer Tunnel, im Meer versenkt", font=font("Inter-Bold.otf", 50), fill=(255, 170, 90, int(255 * eout((t - .8) / .4))), anchor="lm")
+    return base
+
+def endcard(t, T0, T1, second):
+    fr = zoomed(bgdark(), 1.05 + .04 * (t - T0) / 12)
+    im = Image.fromarray(fr).convert("RGBA"); d = ImageDraw.Draw(im)
+    a = eout((t - T0) / .5)
+    # Kommentar-Feld
+    bx, by = 260, 300
+    d.rounded_rectangle((bx - 60, by, bx + 960, by + 220), 18, fill=(245, 243, 238, int(240 * a)))
+    d.ellipse((bx + 20, by + 30, bx + 90, by + 100), fill=ORANGE + (int(255 * a),))
+    txt = "Welches Megaprojekt als Nächstes?"; n = int(len(txt) * min(1, max(0, (t - T0 - .4) / 1.6)))
+    d.text((bx + 125, by + 65), txt[:n], font=font("Inter-Bold.otf", 42), fill=INK + (int(255 * a),), anchor="lm")
+    d.text((bx + 125, by + 150), "Schreib es in die Kommentare", font=font("Inter-Bold.otf", 34), fill=(110, 110, 116, int(255 * a)), anchor="lm")
+    if second or t > T0 + 3:
+        b = eout((t - (T0 + (0 if second else 3))) / .4)
+        sx, sy = 1260, 330
+        d.rounded_rectangle((sx, sy, sx + 420, sy + 120), 60, fill=ORANGE + (int(255 * b),))
+        d.text((sx + 210, sy + 60), "ABONNIEREN", font=font("Inter-Black.otf", 48), fill=(255, 255, 255, int(255 * b)), anchor="mm")
+        # Glocke wackelt
+        gx, gy = sx + 210, sy + 250; w_ = math.sin((t - T0) * 14) * 0.35 * max(0, 1 - ((t - T0) % 2.5) / 1.2)
+        bell = Image.new("RGBA", (160, 160), (0, 0, 0, 0)); bd = ImageDraw.Draw(bell)
+        bd.pieslice((20, 10, 140, 130), 180, 360, fill=(255, 255, 255, int(255 * b))); bd.rectangle((20, 70, 140, 110), fill=(255, 255, 255, int(255 * b)))
+        bd.rectangle((10, 108, 150, 118), fill=(255, 255, 255, int(255 * b))); bd.ellipse((66, 118, 94, 146), fill=(255, 255, 255, int(255 * b)))
+        bell = bell.rotate(math.degrees(w_), resample=Image.BICUBIC, center=(80, 10)); im.alpha_composite(bell, (int(gx - 80), int(gy - 80)))
+    d.text((W / 2, 900), "MEISTERWERK", font=font("Inter-Black.otf", 54), fill=(255, 255, 255, int(200 * a)), anchor="mm")
+    d.text((W / 2, 955), "Wie die Dinge wirklich gebaut werden", font=font("Inter-Bold.otf", 32), fill=(200, 200, 205, int(200 * a)), anchor="mm")
+    return im
+
+# ---------------- Motion-Grafiken (engine/motion_mw.py) ----------------
+MOP = {
+ "elemente": ("grid", {"label": "DER TUNNEL", "n": 89, "icon": "factory", "value": 89, "suffix": "", "caption": "ELEMENTE · 79 STANDARD + 10 SPEZIAL", "hot": 4}),
+ "eiffel": ("bars", {"label": "GEWICHT", "title": "TONNEN (RUND)", "unit": " t", "bars": [["Eiffelturm, gesamt", 10100, False], ["1 Tunnelelement", 73000, True]]}),
+ "belt": ("map", {"label": "FÄHRE HEUTE · 45 MIN", "title": "FEHMARNBELT", "view": [11.29, 54.575, 140000], "pins": [{"lonlat": [11.19, 54.50], "label": "PUTTGARDEN"}, {"lonlat": [11.35, 54.65], "label": "RØDBYHAVN"}]}),
+ "vertrag": ("stack", {"label": "STAATSVERTRAG 2008", "cards": [["FESTE VERBINDUNG", "Deutschland + Dänemark"], ["BAUHERR", "Dänemark baut und zahlt"], ["ABER WIE?", "Brücke oder Tunnel"]], "symbol": "?", "question": "BRÜCKE ODER TUNNEL?"}),
+ "wahl": ("flip", {"teaser": "Zwei Jahre später …", "front": {"title": "BRÜCKE", "icon": "crane"}, "back": {"title": "TUNNEL", "sub": "ABSENKTUNNEL"}, "at": 1.6}),
+ "aushub": ("counter", {"label": "AUSHUB", "value": 15, "suffix": " MIO. m³", "caption": "SO VIEL WIE 6 CHEOPS-PYRAMIDEN", "items": "none"}),
+ "roedby": ("map", {"label": "LOLLAND · DÄNEMARK", "title": "TUNNELFABRIK", "view": [11.38, 54.66, 150000], "pins": [{"lonlat": [11.36, 54.65], "label": "RØDBYHAVN"}]}),
+ "ablauf": ("flow", {"label": "TAKTSCHIEBEN · 9 ABSCHNITTE", "steps": ["Stahl", "Schalung", "Beton", "Schieben"], "packet": "gear",
+            "nodes": [{"label": "STAHL", "icon": "gear"}, {"label": "SCHALUNG", "icon": "factory"}, {"label": "BETON", "icon": "truck"}, {"label": "SCHIEBEN", "icon": "crane"}]}),
+ "guss": ("counter", {"label": "JE ABSCHNITT", "value": 3000, "suffix": " m³", "caption": "BETON · ÜBER 8.000 t", "items": "none"}),
+ "archimedes": ("flip", {"teaser": "Wie schwimmt Beton?", "front": {"title": "WIE?", "icon": "eye"}, "back": {"title": "ARCHIMEDES", "sub": "AUFTRIEB = GEWICHT DES VERDRÄNGTEN WASSERS"}, "at": 1.4}),
+ "leicht": ("flip", {"teaser": "Gemessen am Volumen …", "front": {"title": "SCHWERER ALS WASSER?", "icon": "badge"}, "back": {"title": "LEICHTER", "sub": "SOLANGE DIE RÖHREN LEER SIND"}, "at": 2.6}),
+ "name": ("flip", {"teaser": "Jedes Element hat einen Namen", "front": {"title": "ELEMENT 2", "icon": "badge"}, "back": {"title": "LUND", "sub": "ORT AN DER VERKEHRSACHSE"}, "at": 1.6}),
+ "stand": ("bars", {"label": "STAND ENDE SEPTEMBER 2026", "title": "TUNNEL AM MEERESGRUND", "unit": " m", "bars": [["geplant", 18000, False], ["liegt (knapp)", 900, True]]}),
+ "termin": ("flip", {"teaser": "Eigentlich …", "front": {"title": "ERÖFFNUNG 2029", "icon": "clock"}, "back": {"title": "FRÜHESTENS 2032", "sub": "STRASSE · DIE BAHN NOCH SPÄTER"}, "at": 1.8}),
+ "sund": ("map", {"label": "SUNDTUNNEL: BUND RECHNET MIT 2035", "title": "FEHMARNSUND", "view": [11.17, 54.45, 110000], "pins": [{"lonlat": [11.12, 54.40], "label": "FEHMARNSUND"}, {"lonlat": [11.19, 54.50], "label": "PUTTGARDEN"}]}),
+ "kosten": ("counter", {"label": "KOSTEN (PREISSTAND 2015)", "value": 52.6, "dec": 1, "suffix": " MRD. DKK", "caption": "GUT 7 MRD. € · EU ZAHLT GUT 1 MRD. €", "items": "none"}),
+ "maut": ("flow", {"label": "FINANZIERUNG", "steps": ["Kredite", "Bau", "Maut + Bahn"], "packet": "money",
+          "nodes": [{"label": "KREDITE", "icon": "bank"}, {"label": "TUNNEL", "icon": "factory"}, {"label": "MAUT + BAHN", "icon": "money"}]}),
+ "warum": ("stack", {"label": "DIE FRAGE", "cards": [["7 MRD. €", "für 18 km"], ["JAHRE VERZUG", "Straße frühestens 2032"], ["UND DANN?", "?"]], "symbol": "?", "question": "WARUM DER AUFWAND?"}),
+ "bahn": ("bars", {"label": "HAMBURG – KOPENHAGEN", "title": "MIT DER BAHN (STUNDEN)", "unit": " h", "bars": [["heute etwa", 5, False], ["mit Tunnel", 2.5, True]]}),
+ "route": ("map", {"label": "SKANDINAVIEN – MITTELEUROPA", "title": "DER DIREKTE WEG", "view": [11.0, 55.0, 4200], "pins": [{"lonlat": [12.57, 55.68], "label": "KOPENHAGEN"}, {"lonlat": [11.3, 54.58], "label": "FEHMARNBELT"}, {"lonlat": [9.99, 53.55], "label": "HAMBURG"}]}),
+}
+MOK = {}
+for s_ in SH:
+    if s_["art"] == "mo":
+        comp, props = MOP[s_["scene"]]; MOK[s_["dir"]] = MO.clip(comp, props, len=round(s_["t1"] - s_["t0"], 2))
+MO._WK["dir"] = WK
+PXOFF = {"34509": 6.0, "219437": 4.0, "252918": 8.0, "37712": 3.0, "15954": 2.0, "41826": 5.0, "12543": 3.0}
+def pxframe(s, t):
+    cap = _px.get(s["scene"])
+    if cap is None:
+        cap = _px[s["scene"]] = cv2.VideoCapture(f"{WK}/vid/px{s['scene']}.mp4")
+    lt = t - s["t0"] + PXOFF.get(s["scene"], 1.0); cap.set(cv2.CAP_PROP_POS_MSEC, lt * 1000)
+    ok, fr = cap.read()
+    fr = cv2.cvtColor(fr, cv2.COLOR_BGR2RGB).astype(np.float32) if ok else np.zeros((H, W, 3), np.float32)
+    g = fr.mean(2, keepdims=True); fr = g + (fr - g) * 0.75                      # leicht entsättigt
+    fr = fr * np.array([1.04, 0.98, 0.9]) * 0.92                                 # warm, etwas dunkler (Werkhallen-Grade)
+    yy, xx = np.mgrid[0:H, 0:W]; vig = 1 - 0.45 * (((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2) / 2
+    fr = fr * vig[..., None] + np.random.default_rng(int(t * 24)).normal(0, 4, (H, W, 1))
+    u = (t - s["t0"]) / max(.01, s["t1"] - s["t0"]); fr = zoomed(np.clip(fr, 0, 255).astype(np.uint8), 1.03 + .05 * u)
+    return fr
+_px = {}
+
+# ---------------- Frame ----------------
+DAY = (0.95, 0.82)
+EXPO = {}
+GENAU = {}
+for _b, _l in P.items():
+    for _k, _s in enumerate(_l): GENAU[(_b, _k)] = _s[7]
+def beats_abs():
+    out = []
+    starts = sorted([b["t0"] for b in T["blocks"]] + [c["t0"] for c in T["cards"]] + [T["end"]])
+    for b in T["blocks"]:
+        t1 = min(x for x in starts if x > b["t0"] + 1e-6); sp = t1 - b["t0"]
+        bl = sorted(BEATS.get(b["id"], []), key=lambda x: x[0])
+        for j, (fr, kind, prm) in enumerate(bl):
+            ta = b["t0"] + fr * sp
+            nxt = [b["t0"] + x[0] * sp for x in bl[j + 1:] if x[1] in ("plate", "laser", "count", "call", "dim")]
+            te = min([ta + 3.4, t1 - .05] + ([nxt[0] - .02] if nxt and kind in ("plate", "laser", "count", "call", "dim") else []))
+            if kind in ("ruck",): te = ta + .45
+            if kind == "funken": te = ta + 1.2
+            if kind == "dampf": te = ta + 4.0
+            if kind == "zoom": te = t1
+            out.append((ta, max(te, ta + 1.2), kind, prm, b["id"]))
+    return out
+BA = beats_abs()
+def frame(t):
+    for c in T["cards"]:
+        if c["t0"] <= t < c["t1"]:
+            im = card(t - c["t0"], c["kind"], c.get("num"), c.get("title"))
+            return np.array(im.convert("RGB"))
+    s = next((x for x in SH if x["t0"] <= t < x["t1"]), SH[0] if t < SH[0]["t0"] else SH[-1])
+    T0, T1 = s["t0"], s["t1"]; u = (t - T0) / max(T1 - T0, .01)
+    z, cx, cy = 1.0, .5, .5
+    for ta, te, kind, prm, bid in BA:
+        if kind == "zoom" and ta <= t < te and T0 <= ta < T1:
+            z = 1 + (prm["z"] - 1) * ease((t - ta) / max(te - ta, .5)); cx, cy = prm["cx"], prm["cy"]
+    if s["scene"] == "endkarte":
+        im = endcard(t, T0, T1, s["var"] == "b")
+    elif s["art"] == "mo":
+        im = MO.frame(MOK[s["dir"]], t - T0)
+    elif s["art"] == "px":
+        im = Image.fromarray(pxframe(s, t)).convert("RGBA")
+    elif s["art"] == "st":
+        fr = still(f"{WK}/r/{s['dir']}/f_0001.png"); fr = zoomed(fr, 1.02 + .08 * ease(u), .45 + .1 * u, .5)
+        im = Image.fromarray(fr).convert("RGBA")
+    else:
+        fr = CLIP.get(s["dir"], int(round((t - T0) * FPS)))
+        g_ = EXPO.get((s["scene"], s["var"])) or EXPO.get(s["scene"])
+        if g_: fr = np.clip(255 * ((fr.astype(np.float32) / 255) ** (1 / g_[1])) * g_[0], 0, 255).astype(np.uint8)
+        fr = zoomed(fr, z, cx, cy)
+        for ta, te, kind, prm, bid in BA:
+            if kind == "ruck" and ta <= t < te:
+                x = t - ta; amp = 26 * (1 - x / .45); M = np.float32([[1, 0, amp * math.sin(x * 90)], [0, 1, amp * math.cos(x * 70)]])
+                fr = cv2.warpAffine(fr, M, (W, H), borderMode=cv2.BORDER_REFLECT)
+        im = Image.fromarray(fr).convert("RGBA")
+        if GENAU.get((s["block"], s["k"])) == "schema":
+            hinweis(im, "Schema – vereinfacht")
+    for ta, te, kind, prm, bid in BA:
+        if not (ta - .01 <= t <= te): continue
+        if kind == "plate":
+            typenschild(im, t, ta, te, prm["big"], prm["sub"], prm.get("pos", "bl"))
+        elif kind == "laser": laser(im, t, ta, te, prm["text"])
+        elif kind == "call" and s["scene"] != "endkarte": callout(im, t, ta, te, prm["xy"], prm["text"], prm.get("side", 1))
+        elif kind == "dim": bemassung(im, t, ta, te, prm["box"], prm["label"])
+        elif kind == "count": taktuhr(im, t, ta, te, prm["v"], prm["fmt"], prm["label"])
+        elif kind == "funken": funken(im, t, ta, te, prm["xy"])
+        elif kind == "dampf": dampf(im, t, ta, te)
+    if s["scene"] != "endkarte" and s["art"] != "mo": brand(im)
+    return np.array(im.convert("RGB"))
+
+def part(name, t0, t1):
+    out = f"{WK}/parts/{name}.mp4"; os.makedirs(WK + "/parts", exist_ok=True)
+    p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                          "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", out + ".tmp.mp4"], stdin=subprocess.PIPE)
+    n0, n1 = int(round(t0 * FPS)), int(round(t1 * FPS))
+    for n in range(n0, n1):
+        p.stdin.write(frame(n / FPS).tobytes())
+    p.stdin.close(); p.wait(); os.replace(out + ".tmp.mp4", out); print("part", name, "ok", flush=True)
+
+if __name__ == "__main__":
+    if sys.argv[1] == "prep": prep()
+    elif sys.argv[1] == "motion": MO.build(WK)
+    elif sys.argv[1] == "part": part(sys.argv[2], float(sys.argv[3]), float(sys.argv[4]))
+    elif sys.argv[1] == "still":
+        t = float(sys.argv[2]); Image.fromarray(frame(t)).save(sys.argv[3] if len(sys.argv) > 3 else f"{WK}/st_{t:.1f}.jpg", quality=88)
