@@ -1,0 +1,19 @@
+```json
+[
+  {
+    "v": "A",
+    "urteil": "OK",
+    "grund": "Sauberes, breitbandiges Rauschen, aber etwas zu statisch und generisch. Es fehlt die Dynamik echter Windböen für eine Top-Doku."
+  },
+  {
+    "v": "B",
+    "urteil": "PREMIUM",
+    "grund": "Sehr authentisch mit tiefem Grollen und natürlichen Druckunterschieden. Vermittelt die physische Kraft der Höhe, ohne die Stimme zu stören."
+  },
+  {
+    "v": "C",
+    "urteil": "CHEAP",
+    "grund": "Wirkt wie ein künstlicher Synthesizer-Effekt oder ein klischeehafter 'Heul-Sound'. Zu schrill und unnatürlich für ein realistisches 3D-Szenario."
+  }
+]
+```

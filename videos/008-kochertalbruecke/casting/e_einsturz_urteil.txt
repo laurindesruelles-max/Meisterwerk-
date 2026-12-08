@@ -1,0 +1,8 @@
+```json
+[
+  {"v": "A", "urteil": "PREMIUM", "grund": "Sehr wuchtiger Bass und detaillierte Texturen des fallenden Schutts; fängt die Masse des Betons perfekt ein."},
+  {"v": "B", "urteil": "PREMIUM", "grund": "Hervorragende Dynamik mit klarem Aufprall und auslaufendem Geröll-Geräusch, wirkt sehr authentisch und hochwertig."},
+  {"v": "C", "urteil": "OK", "grund": "Die Textur klingt etwas zu kleinteilig, eher wie Kies oder Ziegelsteine statt massiver Betonsegmente."},
+  {"v": "D", "urteil": "OK", "grund": "Etwas dumpf und gleichmäßig im Frequenzgang, es fehlen die prägnanten Spitzen einzelner Einschläge."}
+]
+```

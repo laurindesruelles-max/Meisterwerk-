@@ -1,0 +1,8 @@
+```json
+[
+  {"v": "A", "urteil": "OK", "grund": "Authentische Aufnahme, allerdings wirkt die Perspektive für eine weite Brückenaufnahme etwas zu nah am Reifenabrollgeräusch."},
+  {"v": "B", "urteil": "OK", "grund": "Die Distanz passt besser als bei A, aber das Klangbild ist etwas flach und es fehlt die räumliche Brillanz für Netflix-Niveau."},
+  {"v": "C", "urteil": "PREMIUM", "grund": "Hervorragende räumliche Tiefe; das leichte Echo fängt die Akustik unter einer massiven Brücke perfekt ein. Sehr sauber."},
+  {"v": "D", "urteil": "CHEAP", "grund": "Das Grillenzirpen ist viel zu präsent und klischeehaft; das eigentliche Fahrzeuggeräusch ist kaum wahrnehmbar und geht unter."}
+]
+```

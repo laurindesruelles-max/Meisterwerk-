@@ -1,0 +1,24 @@
+```json
+[
+  {
+    "v": "A",
+    "urteil": "OK",
+    "grund": "Solider, tiefer Grundton, wirkt aber etwas statisch und lässt die charakteristischen Reflexionen von Beton vermissen."
+  },
+  {
+    "v": "B",
+    "urteil": "PREMIUM",
+    "grund": "Sehr authentische räumliche Tiefe und feine Hall-Eigenschaften, die die Materialität und Größe des Hohlkastens perfekt abbilden."
+  },
+  {
+    "v": "C",
+    "urteil": "CHEAP",
+    "grund": "Unnatürliches, fast rhythmisches Wummern; wirkt eher wie ein künstlicher Sound-Effekt als wie eine echte Raumaufnahme."
+  },
+  {
+    "v": "D",
+    "urteil": "PREMIUM",
+    "grund": "Hervorragender, diffuser Nachhall mit realistischer Frequenzverteilung, wirkt wie eine hochwertige Vor-Ort-Stereo-Aufnahme."
+  }
+]
+```

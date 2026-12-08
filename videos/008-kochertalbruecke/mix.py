@@ -107,7 +107,7 @@ rest(tsnap, 0.7)
 _s506 = next(x for x in SH if x["block"] == "506")
 tboom = _s506["t0"] + 0.12 * (_s506["t1"] - _s506["t0"])
 m_ = (tt > tboom - 1.0) & (tt < tboom + 2.5); gdb[m_] = -40
-mfin = tt > DUR - 4.5; gdb[mfin] += 5.0 * np.clip((tt[mfin] - (DUR - 4.5)) / 1.0, 0, 1)   # Abschluss: Musik trägt das Ende (earshot: final moment)
+mfin = tt > DUR - 4.5; gdb[mfin] += 9.0 * np.clip((tt[mfin] - (DUR - 4.5)) / 1.0, 0, 1)   # Abschluss: Musik trägt das Ende (earshot: final moment)
 gl = 10 ** (np.convolve(gdb, np.ones(int(.08 * SR)) / int(.08 * SR), "same") / 20)
 music *= gl[:, None]
 
@@ -127,7 +127,7 @@ for b in T["blocks"]:
         if kind == "plate": ev(ta + .05, "text_click", .55, gap=11, why="Typenschild")
         elif kind == "call": pass  # Callouts ohne Ton (Effektdichte ~6/min)
         elif kind == "dim": ev(ta + .48, "woodtick", .5, gap=30, why="Bemaßung fertig")
-        elif kind == "laser": ev(ta, "stone_mill_grinding_01", .16, dur=min(1.6, len(prm["text"]) * .055 + .2), gap=20, fi=.05, fo=.2, why="Laser-Gravur")
+        elif kind == "laser": ev(ta, "stone_mill_grinding_01", .16, dur=min(1.6, len(prm["text"]) * .055 + .2), gap=35, fi=.05, fo=.2, why="Laser-Gravur")
         elif kind == "count":
             for k in range(12):
                 x = 1 - (1 - (k + 1) / 12) ** 0.5; place(fx, snd("tick"), ta + x * 1.4, .2 * (1 - k / 16))
@@ -137,7 +137,7 @@ for b in T["blocks"]:
         elif kind == "dampf": ev(ta, "fs_quench", .7, dur=4.0, gap=6, fo=1.0, why="Dampf")
 for c in T["cards"]:
     ev(c["t0"], "industrial_electromagnetic_launcher_01", .9 if c["kind"] == "title" else .55, dur=2.6, gap=1, fo=.6, why="Kapitelkarte")
-ev(DUR - 3.4, "industrial_electromagnetic_launcher_01", .4, dur=3.2, gap=1, fo=.8, why="Kapitelkarte")
+ev(DUR - 3.4, "industrial_electromagnetic_launcher_01", .95, dur=3.2, gap=1, fo=.6, bus=hit, why="Schluss-Akzent")
 for t in hits: ev(t, "reveal_impact_01", .8, gap=1, why="Enthüllung"); ev(t, "sub_drop", .4, gap=1, why="Enthüllung")
 ev(tsnap, "thud", 1.0, gap=1, why="Lückenschluss"); ev(tsnap, "clink", .45, gap=1, why="Einrasten"); ev(tsnap, "sub_drop", .4, gap=1, why="Einrasten")
 # Motion-Grafiken: Ton-Ereignisse aus motion_mw (Whoosh, Laser, Ticks)
@@ -158,13 +158,13 @@ for s in SH:
             place(atmo, snd("a_wind"), a, .45, d, .5, .6); place(atmo, snd("a_verkehr"), a, .6 if v in ("streben", "lkw") else .4, d, .5, .6)
         if v in ("hook", "unten"): place(atmo, snd("a_verkehr"), a, .35, d, .5, .6)
         if v == "lkw":
-            for k in range(3): ev(at(.12 + .3 * k), "e_lkw", .8, dur=4.0, gap=2.5, fo=.8, why="Lkw fährt vorbei")
+            for k in range(3): ev(at(.12 + .3 * k), "e_lkw", 1.05, dur=4.0, gap=2.5, fo=.8, why="Lkw fährt vorbei")
         if v == "pruef": ev(at(.05), "a_kran", .5, dur=d * .7, gap=6, fo=.6, why="Prüfgerät klappt den Arm aus")
         if v == "baustelle": place(atmo, snd("a_baustelle"), a, .5, d, .5, .6)
     elif sc == "bau":
         place(atmo, snd("a_wind"), a, .35, d, .5, .6)
         if v in ("wachsen", "zeitraffer"): place(atmo, snd("a_kran"), a, .4, d, .5, .6)
-        if v == "kletter": place(atmo, snd("a_kran"), a, .45, d, .5, .6); ev(at(.08), "e_beton", .6, dur=d * .55, gap=6, fo=.6, why="Beton fließt in die Schalung")
+        if v == "kletter": place(atmo, snd("a_kran"), a, .45, d, .5, .6); ev(at(.08), "e_beton", .8, dur=d * .55, gap=6, fo=.6, why="Beton fließt in die Schalung")
         if v in ("freivorbau", "treffen", "fluegel", "unter"): place(atmo, snd("a_kran"), a, .35, d, .5, .6)
         if v == "spann": ev(at(.45), "e_seil", .6, dur=min(3, d * .4), gap=6, fo=.5, why="Spannglieder werden gespannt")
         if v == "spitze": place(atmo, snd("a_wind"), a, .8, d, .5, .6)
@@ -187,7 +187,7 @@ for s in SH:
             tb = at(.12); ev(tb, "e_spreng", 1.0, dur=6, gap=1, fo=1.5, bus=hit, why="Detonation"); ev(tb + .6, "e_einsturz", .9, dur=4.5, gap=1, fo=1.2, why="Fahrbahn stürzt ein")
     elif sc == "35970": place(atmo, snd("a_tal"), a, .7, d, .3, .4)
     elif sc in ("40812", "46010", "3522"): place(atmo, snd("a_baustelle"), a, .7, d, .3, .4)
-    elif sc in ("70856", "247587"): place(atmo, snd("a_verkehr"), a, .8, d, .3, .4)
+    elif sc in ("42483", "247587"): place(atmo, snd("a_verkehr"), a, .8, d, .3, .4)
     elif sc == "18083": place(atmo, snd("a_nacht"), a, .8, d, .3, .4)
     elif sc == "endkarte" and v == "a": ev(at(0) + 3.0, "text_click", .45, gap=1, why="Abo-Knopf")
 # Effekt-Bus: Höhen über 4,5 kHz -6 dB; Atmo weich, tiefpassgefiltert
@@ -209,7 +209,7 @@ fx = to(fx, "fx", -16.0)          # Effekt-Bus 16 LU unter der Stimme
 hit = to(hit, "hit", -6.0)        # Treffer (Enthüllung, Kapitel, Ruck) als dynamische Spitzen
 atmo = to(atmo, "at", -28.0)      # Atmo 26–32 dB unter der Stimme
 mix = voice + music + fx + atmo + hit
-mix = mix[:int(DUR * SR)]; _f = int(1.2 * SR); mix[-_f:] *= np.linspace(1, 0.25, _f)[:, None]
+mix = mix[:int(DUR * SR)]; _f = int(0.3 * SR); mix[-_f:] *= np.linspace(1, 0.6, _f)[:, None]
 wav(WK + "/mix_raw.wav", mix)
 for nm, a in (("stem_voice", voice), ("stem_music", music), ("stem_fx", fx + atmo + hit)): wav(f"{WK}/{nm}.wav", a[:int(DUR * SR)])
 # Master: leichter Bass/Präsenz, Lautheit per Messung + Gain, Limiter (True Peak ~ -2 dB)

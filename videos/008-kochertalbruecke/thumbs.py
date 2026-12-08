@@ -40,7 +40,7 @@ text(im, ["OHNE GERÜST"], [WH], 40, 30, 124); text(im, ["ÜBER DEM ABGRUND?!"],
 im.convert("RGB").save(f"{WK}/Thumbnail_2.jpg", quality=92)
 # 3: Unter der Fahrbahn – schmaler Kasten auf Krücken
 im = base(still("c"), 0.95)
-text(im, ["8,6 M TRÄGT 31 M"], [WH], 40, 30, 112); text(im, ["WIE GEHT DAS?!"], [Y], 40, 570, 124)
+text(im, ["8,6 m TRÄGT 31 m"], [WH], 40, 30, 112); text(im, ["WIE GEHT DAS?!"], [Y], 40, 570, 124)
 im.convert("RGB").save(f"{WK}/Thumbnail_3.jpg", quality=92)
 o = Image.new("RGB", (1280 * 3 + 40, 720), "white")
 for i in range(3): o.paste(Image.open(f"{WK}/Thumbnail_{i + 1}.jpg"), (i * 1300, 0))

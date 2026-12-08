@@ -48,7 +48,7 @@ P = {
         ("kosten", "mo", .4, "mo", "Zahl auf Stahlplatte (`motion` counter)", "Zähler: rund 70 Mio. DM, Bauzeit 33 Monate", ["zahl"], "exakt", "", "")],
 "407": [("tal", "ueber2", 1, "3d", FF, "Luftbild von der anderen Seite, die Brücke liegt ruhig im Tal", ["gefuehl"], "stimmung", "frage:haken", "")],
 "501": [("tal", "lkw2", 1, "3d", FF, "Lkw um Lkw rollt über die Fahrbahn, dicht an dicht", ["geschehen"], "exakt", "antwort:haken", "")],
-"502": [("70856", "px", .3, "px", PX, "Echter Clip: Luftbild einer Autobahn mit Lastwagen", ["geschehen"], "exakt", "", ""),
+"502": [("42483", "px", .3, "px", PX, "Echter Clip: Luftbild einer Autobahn mit Lastwagen an einem bewaldeten Hang", ["geschehen"], "exakt", "", ""),
         ("verkehr", "mo", .7, "mo", "Zahl auf Stahlplatte (`motion` counter)", "Zähler: rund 62.500 Fahrzeuge pro Tag (2017), davon rund 15.000 schwer", ["zahl"], "exakt", "", "")],
 "503": [("prognose", "mo", 1, "mo", "Balken-Vergleich 2D (`motion` bars)", "Balken: Prognose für 2030 und Zählung 2017 – fast gleich lang", ["zahl", "vergleich"], "exakt", "", "")],
 "504": [("studio", "durchbieg", 1, "3d", KF, "Werkhalle: ein Lkw fährt über ein Brückenfeld, das Feld biegt sich sichtbar durch (stark überhöht)", ["erklaerung"], "schema", "", "")],

@@ -1,0 +1,22 @@
+[
+  {
+    "v": "A",
+    "urteil": "PREMIUM",
+    "grund": "Sehr authentisch; man hört deutlich die charakteristischen Klick-Geräusche der Dehnungsfugen, gute räumliche Tiefe, keine Störgeräusche."
+  },
+  {
+    "v": "B",
+    "urteil": "CHEAP",
+    "grund": "Klingt eher nach einem statischen Triebwerk oder weißem Rauschen; die Dynamik einzelner Fahrzeuge fehlt völlig."
+  },
+  {
+    "v": "C",
+    "urteil": "CHEAP",
+    "grund": "Thema verfehlt; dies ist eine Natur-Atmo mit Insekten (Zirpen) und Vögeln, absolut kein Verkehrsrauschen."
+  },
+  {
+    "v": "D",
+    "urteil": "OK",
+    "grund": "Akzeptables Rauschen aus der Ferne, wirkt aber etwas dünn und flach im Vergleich zu der Detailtiefe von Variante A."
+  }
+]

@@ -1,0 +1,24 @@
+```json
+[
+  {
+    "v": "A",
+    "urteil": "PREMIUM",
+    "grund": "Sehr klarer, detailreicher Sound der mechanischen Rotation; wirkt hochwertig isoliert und perfekt für 3D-Animationen."
+  },
+  {
+    "v": "B",
+    "urteil": "OK",
+    "grund": "Gutes allgemeines Motorgeräusch, aber es fehlt das spezifische 'Mahlgeräusch' von Steinen und Zement in der Trommel."
+  },
+  {
+    "v": "C",
+    "urteil": "PREMIUM",
+    "grund": "Exzellenter 'nasser' Sound; die feuchte Konsistenz des Betons wird akustisch sehr authentisch und immersiv transportiert."
+  },
+  {
+    "v": "D",
+    "urteil": "CHEAP",
+    "grund": "Enthält deutlich hörbare Hintergrundstimmen und ungefilterten Baustellenlärm, was für eine High-End-Produktion zu unsauber ist."
+  }
+]
+```

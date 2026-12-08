@@ -251,18 +251,18 @@ def endcard(t, T0, T1, second):
 MOP = {
  "fragen": ("stack", {"label": "DIE FRAGEN", "cards": [["185 m", "über dem Tal"], ["33 MONATE", "Bauzeit"], ["DER TRICK", "der sie rettet"]], "symbol": "?", "question": "WIE?"}),
  "karte": ("map", {"label": "A6 HEILBRONN – NÜRNBERG", "title": "KOCHERTAL", "view": [9.85, 49.25, 26000], "pins": [{"lonlat": [9.22, 49.14], "label": "HEILBRONN"}, {"lonlat": [9.83, 49.18], "label": "KOCHERTALBRÜCKE"}, {"lonlat": [11.08, 49.45], "label": "NÜRNBERG"}]}),
- "leonhardt": ("stack", {"label": "DER ENTWURF", "cards": [["FRITZ LEONHARDT", "Ingenieur"], ["HANS KAMMERER", "Architekt · Pfeilerform"], ["SPANNBETON", "gerade Balkenbrücke"]], "symbol": "!", "question": "SCHLICHT GEWINNT"}),
+ "leonhardt": ("stack", {"label": "BETEILIGT", "cards": [["FRITZ LEONHARDT", "Ingenieur, maßgeblich beteiligt"], ["HANS KAMMERER", "Architekt · Pfeilerform"], ["SPANNBETON", "gerade Balkenbrücke"]], "symbol": "!", "question": "SCHLICHT GEWINNT"}),
  "vergleich": ("bars", {"label": "HÖHE", "title": "METER", "unit": " m", "bars": [["Freiheitsstatue", 93, False], ["Ulmer Münster", 161.5, False], ["Kochertalbrücke", 185, True]]}),
  "klettern": ("flow", {"label": "KLETTERSCHALUNG", "steps": ["Schalung", "Beton", "Aushärten", "Klettern"], "packet": "gear",
             "nodes": [{"label": "SCHALUNG", "icon": "factory"}, {"label": "BETON", "icon": "truck"}, {"label": "AUSHÄRTEN", "icon": "clock"}, {"label": "KLETTERN", "icon": "crane"}]}),
- "rekord": ("flip", {"teaser": "Seit 1979 …", "front": {"title": "HÖCHSTE PFEILER DER WELT", "icon": "badge"}, "back": {"title": "BIS 2004", "sub": "DANN KOMMT MILLAU (FRANKREICH)"}, "at": 2.4}),
- "sparen": ("bars", {"label": "BAUKOSTEN", "title": "PROZENT DER PLANUNG", "unit": " %", "bars": [["ursprünglich geplant", 100, False], ["Sondervorschlag", 60, True]]}),
+ "rekord": ("flip", {"teaser": "Seit 1979 …", "front": {"title": "HÖCHSTE PFEILER DER WELT", "icon": "badge"}, "back": {"title": "BIS 2004", "sub": "DANN: VIADUKT VON MILLAU, ERÖFFNET 2004"}, "at": 2.4}),
+ "sparen": ("bars", {"label": "BAUKOSTEN (RUND)", "title": "PROZENT DER PLANUNG", "unit": " %", "bars": [["ursprünglich geplant", 100, False], ["Sondervorschlag", 60, True]]}),
  "kosten": ("counter", {"label": "BAUKOSTEN", "value": 70, "suffix": " MIO. DM", "caption": "RUND · BAUZEIT 33 MONATE", "items": "none"}),
- "verkehr": ("counter", {"label": "VERKEHR 2017", "value": 62500, "suffix": "", "caption": "FAHRZEUGE PRO TAG · RUND 15.000 SCHWER", "items": "truck"}),
+ "verkehr": ("counter", {"label": "VERKEHR 2017", "value": 62500, "suffix": "", "caption": "FAHRZEUGE PRO TAG (RUND) · DAVON RUND 15.000 SCHWER", "items": "truck"}),
  "prognose": ("bars", {"label": "FAHRZEUGE PRO TAG", "title": "PROGNOSE VS. ZÄHLUNG", "unit": "", "bars": [["Prognose für 2030", 62265, False], ["gezählt 2017", 62500, True]]}),
  "rahmede_k": ("map", {"label": "A45 · SAUERLAND", "title": "TALBRÜCKE RAHMEDE", "view": [7.65, 51.25, 30000], "pins": [{"lonlat": [7.66, 51.23], "label": "RAHMEDE"}, {"lonlat": [7.63, 51.22], "label": "LÜDENSCHEID"}]}),
- "bruecken": ("counter", {"label": "AUTOBAHNBRÜCKEN", "value": 4000, "suffix": "", "caption": "MÜSSEN MODERNISIERT WERDEN (BUND, 2022)", "items": "none"}),
- "pressen": ("grid", {"label": "LAGERTAUSCH", "icon": "gear", "n": 28, "value": 28, "suffix": "", "caption": "PRESSEN · 20 × 500 t + 8 × 310 t", "hot": 8}),
+ "bruecken": ("counter", {"label": "AUTOBAHNBRÜCKEN", "value": 4000, "suffix": "+", "caption": "MÜSSEN MODERNISIERT WERDEN (BMDV, 2022)", "items": "none"}),
+ "pressen": ("grid", {"label": "LAGERTAUSCH", "icon": "gear", "n": 28, "value": 28, "suffix": "", "caption": "PRESSEN · BIS ZU 20 × 500 t + 8 × 310 t", "hot": 7}),
  "sanierung": ("counter", {"label": "INSTANDSETZUNG 2013 – 2015", "value": 22.4, "dec": 1, "suffix": " MIO. €", "caption": "DEUTSCHER BRÜCKENBAUPREIS 2016", "items": "none"}),
  "bauwerke": ("grid", {"label": "A6-AUSBAU", "icon": "crane", "n": 80, "value": 80, "suffix": "", "caption": "BAUWERKE ZU ERSETZEN (RUND)", "hot": 1}),
  "bleibt": ("flip", {"teaser": "Und die Kochertalbrücke?", "front": {"title": "ABRISS?", "icon": "crane"}, "back": {"title": "BLEIBT", "sub": "FÜR 6 SPUREN VORBEREITET"}, "at": 1.4}),
@@ -273,7 +273,7 @@ for s_ in SH:
     if s_["art"] == "mo":
         comp, props = MOP[s_["scene"]]; MOK[s_["dir"]] = MO.clip(comp, props, len=round(s_["t1"] - s_["t0"], 2))
 MO._WK["dir"] = WK
-PXOFF = {"35970": 4.0, "40812": 3.0, "70856": 2.0, "3522": 4.0, "247587": 5.0, "46010": 6.0, "18083": 3.0}
+PXOFF = {"35970": 4.0, "40812": 3.0, "42483": 8.0, "3522": 4.0, "247587": 5.0, "46010": 6.0, "18083": 3.0}
 def pxframe(s, t):
     cap = _px.get(s["scene"])
     if cap is None:

@@ -47,7 +47,7 @@
  {
   "satz": "Fast jedes 4. ist ein Lastwagen. Und gebaut wurde sie vor fast 50 Jahren.",
   "sek": 2.81,
-  "zeigt": "Laser brennt „BAUJAHR 1979“ ins Metall, Funken an der Spitze",
+  "zeigt": "Laser brennt „FERTIG 1979“ ins Metall, Funken an der Spitze",
   "animation": "Laser-Gravur",
   "inhalt": [
    "erklaerung"
@@ -346,17 +346,17 @@
  {
   "satz": "An der tiefsten Stelle liegt die Fahrbahn 185 Meter über dem Talgrund. Rund 24 Meter höher als der Turm des Ulmer Münsters.",
   "sek": 3.99,
-  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: 185 m; dazu: Seitenansicht: neben dem höchsten Pfeiler wachsen ein Kirchturm und eine Statue als leuchtende Silhouetten",
-  "animation": "Bemaßung",
+  "zeigt": "Metallschild klappt auf: 185 m – fahrbahn über dem talgrund; dazu: Seitenansicht: neben dem höchsten Pfeiler wachsen ein Kirchturm und eine Statue als leuchtende Silhouetten",
+  "animation": "Typenschild",
   "inhalt": [
-   "erklaerung",
-   "vergleich"
+   "vergleich",
+   "zahl"
   ],
   "genauigkeit": "exakt",
   "neugier": "",
   "kapitel": 1,
   "block": "105",
-  "szene": "dim"
+  "szene": "plate"
  },
  {
   "satz": "Fast doppelt so hoch wie die Freiheitsstatue.",
@@ -606,7 +606,7 @@
  {
   "satz": "Jetzt stehen 8 Türme im Tal. Aber zwischen ihnen klaffen 138 Meter Luft.",
   "sek": 3.49,
-  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: 138 m LUFT; dazu: Kamera fliegt zwischen den fertigen Pfeilern hindurch, oben nur Luft und eine Geister-Linie",
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: 138 m SPANNWEITE; dazu: Kamera fliegt zwischen den fertigen Pfeilern hindurch, oben nur Luft und eine Geister-Linie",
   "animation": "Bemaßung",
   "inhalt": [
    "erklaerung"
@@ -620,7 +620,7 @@
  {
   "satz": "Wie kommt die Fahrbahn da hinüber, ohne ein Gerüst vom Talboden?",
   "sek": 3.49,
-  "zeigt": "Kamera fährt näher heran, Detail im Bild: Technische Maßlinie zeichnet sich ans Teil: 138 m LUFT; dazu: Kamera fliegt zwischen den fertigen Pfeilern hindurch, oben nur Luft und eine Geister-Linie",
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Technische Maßlinie zeichnet sich ans Teil: 138 m SPANNWEITE; dazu: Kamera fliegt zwischen den fertigen Pfeilern hindurch, oben nur Luft und eine Geister-Linie",
   "animation": "Bemaßung",
   "inhalt": [
    "erklaerung"
@@ -634,7 +634,7 @@
  {
   "satz": "Wie kommt die Fahrbahn da hinüber, ohne ein Gerüst vom Talboden?",
   "sek": 3.49,
-  "zeigt": "Kamera fährt näher heran, Detail im Bild: Technische Maßlinie zeichnet sich ans Teil: 138 m LUFT; dazu: Kamera fliegt zwischen den fertigen Pfeilern hindurch, oben nur Luft und eine Geister-Linie",
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Technische Maßlinie zeichnet sich ans Teil: 138 m SPANNWEITE; dazu: Kamera fliegt zwischen den fertigen Pfeilern hindurch, oben nur Luft und eine Geister-Linie",
   "animation": "Bemaßung",
   "inhalt": [
    "erklaerung"
@@ -648,7 +648,7 @@
  {
   "satz": "Wie kommt die Fahrbahn da hinüber, ohne ein Gerüst vom Talboden?",
   "sek": 3.49,
-  "zeigt": "Kamera fährt näher heran, Detail im Bild: Technische Maßlinie zeichnet sich ans Teil: 138 m LUFT; dazu: Kamera fliegt zwischen den fertigen Pfeilern hindurch, oben nur Luft und eine Geister-Linie",
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Technische Maßlinie zeichnet sich ans Teil: 138 m SPANNWEITE; dazu: Kamera fliegt zwischen den fertigen Pfeilern hindurch, oben nur Luft und eine Geister-Linie",
   "animation": "Bemaßung",
   "inhalt": [
    "erklaerung"
@@ -847,8 +847,8 @@
  {
   "satz": "Der Kasten ist 6,5 Meter hoch, so hoch wie ein zweistöckiges Haus. Aber nur 8,6 Meter breit. Aber nur 8,6 Meter breit.",
   "sek": 7.89,
-  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: 6,5 m HOCH; dazu: Stirnseite des schmalen Kastens am Widerlager, daneben ein zweistöckiges Haus und eine Figur; dazu: Metallschild klappt auf: 8,6 m – breite des kastens",
-  "animation": "Bemaßung",
+  "zeigt": "Linie zum Teil, Etikett „6,5 m HOCH“ klappt auf; dazu: Stirnseite des schmalen Kastens am Widerlager, daneben ein zweistöckiges Haus und eine Figur; dazu: Metallschild klappt auf: 8,6 m – breite des kastens",
+  "animation": "Callout",
   "inhalt": [
    "erklaerung",
    "vergleich",
@@ -858,7 +858,7 @@
   "neugier": "",
   "kapitel": 3,
   "block": "305",
-  "szene": "dim"
+  "szene": "call"
  },
  {
   "satz": "Und das ist seltsam. Denn die Autobahn oben braucht über 30 Meter Breite.",
@@ -1031,7 +1031,7 @@
   "neugier": "",
   "kapitel": 4,
   "block": "405",
-  "szene": "bau/kasten2"
+  "szene": "studio/kasten2"
  },
  {
   "satz": "Nach einem Sondervorschlag der Baufirma Wayss und Freytag kostet sie rund 40 Prozent weniger als zuerst geplant.",
@@ -1045,7 +1045,7 @@
   "neugier": "",
   "kapitel": 4,
   "block": "405",
-  "szene": "bau/kasten2"
+  "szene": "studio/kasten2"
  },
  {
   "satz": "Nach nur 33 Monaten ist sie fertig. An dem 18. Dezember 1979 wird sie für den Verkehr freigegeben.",
@@ -1355,7 +1355,7 @@
  {
   "satz": "185 Meter Spannbeton, gesprengt? Stattdessen passiert etwas Ungewöhnliches.",
   "sek": 5.24,
-  "zeigt": "Metallschild klappt auf: 185 m – spannbeton",
+  "zeigt": "Metallschild klappt auf: 185 m HOCH – spannbeton aus den 70ern",
   "animation": "Typenschild",
   "inhalt": [
    "zahl"
@@ -1468,7 +1468,7 @@
  {
   "satz": "Dieser Kasten ist innen begehbar. Wer drinnen steht, kann durch eine runde Öffnung 185 Meter tief auf die Baumwipfel schauen.",
   "sek": 5.49,
-  "zeigt": "Metallschild klappt auf: 185 m – bis zu den baumwipfeln",
+  "zeigt": "Metallschild klappt auf: ≈ 185 m – bis zum talgrund",
   "animation": "Typenschild",
   "inhalt": [
    "zahl"

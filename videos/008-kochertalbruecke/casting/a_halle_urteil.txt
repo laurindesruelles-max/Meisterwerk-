@@ -1,0 +1,19 @@
+```json
+[
+  {
+    "v": "A",
+    "urteil": "CHEAP",
+    "grund": "Klingt nach flachem weißen Rauschen oder Regen; es fehlt jegliche räumliche Tiefe oder der typische Hall einer großen Werkhalle."
+  },
+  {
+    "v": "B",
+    "urteil": "CHEAP",
+    "grund": "Ähnlich wie A, wirkt wie ein statischer Loop ohne industrielle Charakteristik oder tiefe Frequenzen, die den Raum definieren."
+  },
+  {
+    "v": "C",
+    "urteil": "CHEAP",
+    "grund": "Thema verfehlt; das ist Musik und keine Atmo. Zudem passt der funkige Stil nicht zu einer hochwertigen, seriösen Brückenbau-Doku."
+  }
+]
+```

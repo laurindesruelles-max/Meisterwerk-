@@ -1,0 +1,10 @@
+```json
+[
+  {"v": "A", "urteil": "CHEAP", "grund": "Klingt dünn und klapperig, eher wie eine kleine Kette oder ein Garagentor als eine massive Brückenkonstruktion."},
+  {"v": "B", "urteil": "OK", "grund": "Gute mechanische Spannung durch das Quietschen, wirkt aber etwas übersteuert in den hohen Frequenzen."},
+  {"v": "C", "urteil": "OK", "grund": "Sehr sauberer, rhythmischer Sound, wirkt jedoch etwas zu kleinteilig und klinisch für die gewaltige Last."},
+  {"v": "D", "urteil": "PREMIUM", "grund": "Sehr wuchtig mit tiefen, resonanten Schlägen. Vermittelt das enorme Gewicht und die kinetische Energie hervorragend."},
+  {"v": "E", "urteil": "CHEAP", "grund": "Wirkt wie ein künstlicher, repetitiver Loop ohne organische Variation; wenig Tiefe."},
+  {"v": "F", "urteil": "PREMIUM", "grund": "Hervorragendes, massives metallisches Ächzen. Klingt sehr authentisch nach schwerster Last und hochwertigem Foley-Design."}
+]
+```

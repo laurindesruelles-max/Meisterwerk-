@@ -1,0 +1,24 @@
+```json
+[
+  {
+    "v": "A",
+    "urteil": "CHEAP",
+    "grund": "Klingt nach einer extremen Nahaufnahme von rhythmischem Plätschern (wie Schwimmen), absolut unpassend für eine weite Tal-Atmosphäre."
+  },
+  {
+    "v": "B",
+    "urteil": "OK",
+    "grund": "Konstantes Flussrauschen, aber wirkt etwas flach und lässt die geforderten Wald- und Vogelgeräusche vermissen."
+  },
+  {
+    "v": "C",
+    "urteil": "OK",
+    "grund": "Sehr ähnliches Rauschen wie B, etwas zu laut und weiß-rauschig für ein 'stilles' Tal; wenig Dynamik."
+  },
+  {
+    "v": "D",
+    "urteil": "PREMIUM",
+    "grund": "Sehr natürliche Schichtung von sanftem Wasser und deutlichem Vogelgezwitscher; erzeugt die nötige räumliche Tiefe für eine hochwertige Doku."
+  }
+]
+```

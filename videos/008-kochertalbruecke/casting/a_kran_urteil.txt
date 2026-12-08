@@ -1,0 +1,6 @@
+[
+  {"v": "A", "urteil": "OK", "grund": "Authentisches mechanisches Getriebegeräusch, wirkt jedoch für eine moderne 3D-Animation etwas zu 'dirty' und altmodisch."},
+  {"v": "B", "urteil": "CHEAP", "grund": "Fehlbesetzung der Rolle: Es ist ein Warnsignal/Hupe zu hören, kein Motorgeräusch. Zudem ist der Klang verzerrt (Clipping)."},
+  {"v": "C", "urteil": "PREMIUM", "grund": "Sehr klarer, hochwertiger Sound einer modernen elektrischen Seilwinde; passt perfekt zum professionellen Netflix-Doku-Stil."},
+  {"v": "D", "urteil": "CHEAP", "grund": "Nicht im Video vorhanden; die Datei endet bereits nach ca. 21 Sekunden."}
+]

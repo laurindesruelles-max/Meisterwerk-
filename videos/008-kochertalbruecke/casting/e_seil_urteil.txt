@@ -1,0 +1,19 @@
+```json
+[
+  {
+    "v": "A",
+    "urteil": "PREMIUM",
+    "grund": "Sehr detailliertes, hochfrequentes Knistern und mechanisches Spannen; fängt die enorme metallische Belastung authentisch und hochwertig ein."
+  },
+  {
+    "v": "B",
+    "urteil": "OK",
+    "grund": "Klingt nach einer rhythmischen, manuellen Kurbel; die Audioqualität ist gut, wirkt aber für eine moderne Doku etwas zu repetitiv und weniger wuchtig."
+  },
+  {
+    "v": "C",
+    "urteil": "CHEAP",
+    "grund": "Im Clip nur für einen Sekundenbruchteil hörbar und wirkt im Vergleich zu A dumpfer; lässt die für Stahlseile typische Brillanz und Spannung vermissen."
+  }
+]
+```

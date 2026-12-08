@@ -556,8 +556,8 @@ def s_tal():
         path(c, tg, [(-150, -1050, 250), (120, -1000, 235)], [(0, 0, 130), (0, 0, 135)])
     elif v == "nacht":   # Nacht: Lichterströme über dem dunklen Tal
         L.area("mond", (0, -2000, 2000), 800, 2e7, col=(0.5, 0.6, 0.9), target=(0, 0, 100))
-        c, tg = cam((-500, -900, 120), (0, 0, 170), 32)
-        path(c, tg, [(-500, -900, 120), (-350, -950, 140)], [(0, 0, 170), (60, 0, 175)])
+        c, tg = cam((-260, -900, 150), (0, 0, 170), 32)
+        path(c, tg, [(-260, -900, 150), (-160, -950, 160)], [(0, 0, 170), (60, 0, 175)])
     elif v == "fertig":  # 18.12.1979: die ersten Autos rollen über die leere Brücke
         traffic(8, x0=-700, x1=700, seed=3, start_empty=True)
         c, tg = cam((-700, -60, 205), (-450, 0, 186), 30)
@@ -1018,7 +1018,7 @@ def s_bg():
 def s_thumb():
     if VAR == "a":   # Dämmerung von unten: der riesige Pfeiler und die Brücke gegen den Abendhimmel
         sky(1.0, 250, 0.55, 2.4); world(trees=True); road(); bridge(); traffic(40, lights=True, seed=11)
-        cam((140, -230, 8), (40, 0, 160), 18)
+        cam((40, -260, 22), (20, 0, 165), 18)
     elif VAR == "b":  # Freivorbau-Arme über dem Abgrund
         sky(3.0, 240, 0.5, 2.6); world(trees=True)
         for i, x in enumerate(XP): pier(f"pf{i}", x)

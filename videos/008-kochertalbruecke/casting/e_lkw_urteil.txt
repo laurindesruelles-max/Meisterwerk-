@@ -1,0 +1,24 @@
+```json
+[
+  {
+    "v": "A",
+    "urteil": "PREMIUM",
+    "grund": "Sehr sauberes, hochwertiges Field-Recording ohne jegliche Nebengeräusche; perfekter Doppler-Effekt und tolle klangliche Präsenz der Reifen."
+  },
+  {
+    "v": "B",
+    "urteil": "OK",
+    "grund": "Technisch gut und realistisch, wirkt aber im Vergleich zu A etwas weniger druckvoll und hat einen minimalen Anteil an Umgebungsrauschen."
+  },
+  {
+    "v": "C",
+    "urteil": "CHEAP",
+    "grund": "Störgeräusch durch ein Martinshorn (Sirene) im Hintergrund; für eine neutrale Dokumentation ohne Blaulicht-Kontext unbrauchbar."
+  },
+  {
+    "v": "D",
+    "urteil": "CHEAP",
+    "grund": "Extrem dominantes Martinshorn überlagert das eigentliche Vorbeifahr-Geräusch vollständig; als reiner Sound-Effekt für einen LKW ungeeignet."
+  }
+]
+```

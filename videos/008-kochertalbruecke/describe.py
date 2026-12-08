@@ -4,7 +4,7 @@ def ts(t): t = int(t); return f"{t // 60}:{t % 60:02d}"
 ch = "\n".join(["0:00 Die höchste Brücke Deutschlands"] + [f"{ts(c['t0'])} Kapitel {c['num']}: {c['title']}" for c in T["cards"] if c["kind"] == "chapter"])
 CF = "/home/claude/mw-work/008/credits.txt"
 CREDITS = open(CF).read().strip() if os.path.exists(CF) else "Geräusche CC0."
-D = f"""Auf der A6 in Hohenlohe sollen rund um das Kochertal alle Brücken abgerissen und neu gebaut werden – alle bis auf eine: die Kochertalbrücke, mit 185 Metern die höchste Brücke Deutschlands. Wir bauen sie in 3D nach: wie 1976 bis 1979 acht hohle Betontürme mit Kletterschalung in den Himmel wuchsen, wie der Überbau im Freivorbau über 138 Meter weite Felder wuchs, und welcher Trick einen nur 8,6 Meter schmalen Kasten eine 31 Meter breite Autobahn tragen lässt. Und wir zeigen, warum diese Brücke gerettet statt gesprengt wurde – mit neuen Spanngliedern, 28 Pressen und Lagern, die bis zu 9.000 Tonnen tragen.
+D = f"""Auf der A6 in Hohenlohe sollen rund um das Kochertal alle Brücken abgerissen und neu gebaut werden – alle bis auf eine: die Kochertalbrücke, mit 185 Metern die höchste Brücke Deutschlands. Wir bauen sie in 3D nach: wie 1976 bis 1979 acht hohle Betontürme mit Kletterschalung in den Himmel wuchsen, wie der Überbau im Freivorbau über bis zu 138 Meter weite Felder wuchs, und welcher Trick einen nur 8,6 Meter schmalen Kasten eine 31 Meter breite Autobahn tragen lässt. Und wir zeigen, warum diese Brücke instand gesetzt statt abgerissen wurde – mit neuen Spanngliedern, bis zu 28 Pressen und Lagern, die bis zu 9.000 Tonnen tragen.
 
 Kapitel
 {ch}
@@ -13,6 +13,7 @@ Welches Megaprojekt sollen wir als Nächstes auseinandernehmen? Schreib es in di
 Abonniere Meisterwerk und aktiviere die Glocke, damit du kein Video verpasst.
 
 Quellen
+• Wikipedia: Kochertalbrücke – https://de.wikipedia.org/wiki/Kochertalbr%C3%BCcke
 • Regierungspräsidium Stuttgart: 40 Jahre Kochertalbrücke (2019) – https://rp.baden-wuerttemberg.de/rps/presse/artikel/15072019-verkehr-a6-kochertalbruecke-bei-geislingen-wird-40-jahre-alt/api/pdf
 • Structurae: Kocher Viaduct – https://structurae.net/en/structures/kocher-viaduct
 • Meyder/Hascher, Denkmalpflege in Baden-Württemberg 3/2010 – https://journals.ub.uni-heidelberg.de/index.php/nbdpfbw/article/view/11517/5371

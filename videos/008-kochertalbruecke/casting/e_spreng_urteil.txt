@@ -1,0 +1,24 @@
+```json
+[
+  {
+    "v": "A",
+    "urteil": "PREMIUM",
+    "grund": "Sehr wuchtiger, klarer Tiefton und langes, realistisches Ausklingen; passt perfekt zur Masse der Brücke."
+  },
+  {
+    "v": "B",
+    "urteil": "OK",
+    "grund": "Gute Detonation, aber im Vergleich zu A etwas weniger Bass-Fundament und wirkt ein wenig künstlicher."
+  },
+  {
+    "v": "C",
+    "urteil": "CHEAP",
+    "grund": "Störende Hintergrundstimmen und Rufe ('Fire in the hole') lassen es wie eine Handyaufnahme wirken, ungeeignet für eine Hochglanz-Doku."
+  },
+  {
+    "v": "D",
+    "urteil": "CHEAP",
+    "grund": "Der Sound ist zu dumpf und kraftlos; die akustische Wucht entspricht nicht der visuellen Größe der Explosion."
+  }
+]
+```

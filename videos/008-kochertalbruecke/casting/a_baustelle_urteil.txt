@@ -1,0 +1,4 @@
+[
+  {"v": "A", "urteil": "PREMIUM", "grund": "Sehr wuchtiger, resonanter Klang mit natürlichem Hall. Die akustische Tiefe vermittelt perfekt die Größe des hohlen Metallkörpers einer Brücke."},
+  {"v": "B", "urteil": "PREMIUM", "grund": "Etwas direkterer und hellerer Klang als Variante A. Die Impulse sind sehr klar und authentisch, ohne störende Nebengeräusche oder Clipping."}
+]

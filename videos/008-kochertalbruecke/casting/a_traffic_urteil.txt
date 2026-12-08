@@ -1,0 +1,29 @@
+```json
+[
+  {
+    "v": "A",
+    "urteil": "CHEAP",
+    "grund": "Isoliertes Reifenquietschen; klingt nach einem künstlichen Soundeffekt und nicht nach einer natürlichen Hintergrund-Atmo."
+  },
+  {
+    "v": "B",
+    "urteil": "OK",
+    "grund": "Authentische Sirenenaufnahme, wirkt aber eher wie ein spezifisches Ereignis im Vordergrund als ein allgemeines Rauschen."
+  },
+  {
+    "v": "C",
+    "urteil": "CHEAP",
+    "grund": "Typischer Stadtverkehr mit Hupen; passt atmosphärisch nicht zum Setting einer Autobahnbrücke."
+  },
+  {
+    "v": "D",
+    "urteil": "CHEAP",
+    "grund": "Aggressives Motor-Aufheulen; viel zu nah und punktuell aufgenommen für eine distanzierte Atmo."
+  },
+  {
+    "v": "E",
+    "urteil": "PREMIUM",
+    "grund": "Perfektes, räumliches Rauschen von schnellen Vorbeifahrten; sehr hochwertig und ideal für die beschriebene Rolle."
+  }
+]
+```

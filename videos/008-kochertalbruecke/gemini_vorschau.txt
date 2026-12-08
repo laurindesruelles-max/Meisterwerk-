@@ -1,0 +1,33 @@
+gemini-3-flash-preview
+Diese Doku-Vertonung bewegt sich auf einem sehr hohen Niveau, das dem TV-Standard (z.B. ZDF-Terra X oder Discovery Channel) entspricht.
+
+### 1) Stimme
+**Bewertung: 10/10**
+*   **Aussprache/Natürlichkeit:** Exzellent. Die Stimme ist professionell, warm und hat eine angenehme Tiefe.
+*   **Betonung:** Sehr präzise. Dramatische Pausen (z.B. bei 0:27: „Jede. Bis auf eine.“) werden perfekt gesetzt, um Spannung zu erzeugen.
+
+### 2) Musik
+**Bewertung: 9/10**
+*   **Passfähigkeit:** Der orchestrale, leicht hybride Score unterstreicht die Monumentalität des Bauwerks.
+*   **Ducking/Wechsel:** Das Ducking ist sauber; die Musik tritt hinter der Stimme zurück, ohne ihre Energie zu verlieren. Der Track-Wechsel bei 0:45 (Intro-Beat) ist dynamisch und markiert klar den Kapitelstart.
+
+### 3) Geräusche (SFX)
+**Bewertung: 8/10**
+*   **Qualität:** Die Sounds sind gut platziert und unterstützen die Immersion (z.B. das dezente Rauschen bei 0:02 oder die Wind-Atmo). 
+*   **Dichte:** Nicht zu überladen, lässt der Information Raum.
+
+### 4) Gesamtbewertung: PREMIUM
+
+---
+
+### Konkrete Kritikpunkte & Verbesserungen
+
+*   **Stelle (0:12) – LKW-Sound:**
+    *   **Kritik:** Der Sound der vorbeifahrenden Fahrzeuge wirkt etwas dünn und „high-pass“-gefiltert. Es fehlt die physische Schwere eines 40-Tonners.
+    *   **Verbesserung:** Mehr Low-End (Bass) hinzufügen und einen leichten Stereo-Schwenk (Panning) einbauen, um die Geschwindigkeit und das Gewicht des LKW akustisch spürbar zu machen.
+*   **Stelle (1:40) – Vergleich Ulmer Münster:**
+    *   **Kritik:** Hier ist es soundtechnisch etwas „leer“. Ein visueller Vergleich dieser Größe könnte akustisch untermalt werden.
+    *   **Verbesserung:** Ein ganz dezenter, tiefer „Gong“ oder ein sehr subtiler Hall-Effekt auf der Stimme bei der Nennung der Höhe würde die Ehrfurcht vor der Größe verstärken.
+*   **Stelle (2:10) – Beton-Gießen:**
+    *   **Kritik:** Der Sound für den Beton wirkt ein wenig wie allgemeines „Kies-Schütten“ und ist im Vergleich zur monumentalen Musik etwas leise.
+    *   **Verbesserung:** Ein nasseres, schwereres „Schmatz“-Geräusch des Betons einmischen und die Lautstärke des SFX um ca. 2dB anheben, um die Materialität zu betonen.

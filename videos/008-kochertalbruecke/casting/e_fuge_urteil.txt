@@ -1,0 +1,22 @@
+[
+  {
+    "v": "A",
+    "urteil": "PREMIUM",
+    "grund": "Sehr saubere, trockene Impulse ohne störenden Hall; klingt absolut authentisch und lässt sich perfekt mischen."
+  },
+  {
+    "v": "B",
+    "urteil": "PREMIUM",
+    "grund": "Natürlicher Raumklang mit feinen Details beim Reifenkontakt; keine technischen Mängel oder Rauschen hörbar."
+  },
+  {
+    "v": "C",
+    "urteil": "PREMIUM",
+    "grund": "Satterer, tieferer Klangcharakter; vermittelt die nötige physische Schwere für eine hochwertige Brückendoku."
+  },
+  {
+    "v": "D",
+    "urteil": "PREMIUM",
+    "grund": "Hervorragende Transienten und klare Textur der Abrollgeräusche; wirkt wie eine Profi-Foley-Aufnahme."
+  }
+]
