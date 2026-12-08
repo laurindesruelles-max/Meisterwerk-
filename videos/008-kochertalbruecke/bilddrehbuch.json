@@ -1,0 +1,1967 @@
+[
+ {
+  "satz": "Das ist die höchste Brücke Deutschlands. 185 Meter über dem Tal.",
+  "sek": 4.38,
+  "zeigt": "Metallschild klappt auf: 185 m – über dem tal; dazu: Dämmerung: Kamera gleitet über den Wald des Kochertals auf die riesige Brücke zu und steigt zu ihr hinauf, Lkw-Lichter oben",
+  "animation": "Typenschild",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:hoechste",
+  "kapitel": 0,
+  "block": "h1",
+  "szene": "plate"
+ },
+ {
+  "satz": "Höher als jeder Kirchturm der Welt.",
+  "sek": 4.38,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Metallschild klappt auf: 185 m – über dem tal; dazu: Dämmerung: Kamera gleitet über den Wald des Kochertals auf die riesige Brücke zu und steigt zu ihr hinauf, Lkw-Lichter oben",
+  "animation": "Typenschild",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h1",
+  "szene": "plate"
+ },
+ {
+  "satz": "Jeden Tag rollen über 60000 Fahrzeuge darüber. Fast jedes 4. ist ein Lastwagen. Und gebaut wurde sie vor fast 50 Jahren.",
+  "sek": 6.55,
+  "zeigt": "Metallschild klappt auf: > 60.000 – fahrzeuge pro tag; dazu: Auf Fahrbahnhöhe neben der Brücke: Lkw und Autos rollen vorbei, darunter 185 m Luft bis zum Tal",
+  "animation": "Typenschild",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h2",
+  "szene": "plate"
+ },
+ {
+  "satz": "Fast jedes 4. ist ein Lastwagen. Und gebaut wurde sie vor fast 50 Jahren.",
+  "sek": 2.81,
+  "zeigt": "Laser brennt „BAUJAHR 1979“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h2",
+  "szene": "laser"
+ },
+ {
+  "satz": "Jetzt soll diese Autobahn 6 Spuren bekommen. Rund um das Tal wird dafür jede Brücke abgerissen und neu gebaut.",
+  "sek": 3.17,
+  "zeigt": "Laser brennt „A6 · 6 SPUREN“ ins Metall, Funken an der Spitze; dazu: Luftbild über die Hochebene: entlang der A6 glühen kleine Brücken orange auf (Abriss), nur die große Talbrücke bleibt grau",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:bleibt",
+  "kapitel": 0,
+  "block": "h3",
+  "szene": "laser"
+ },
+ {
+  "satz": "Jetzt soll diese Autobahn 6 Spuren bekommen. Rund um das Tal wird dafür jede Brücke abgerissen und neu gebaut.",
+  "sek": 3.17,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „A6 · 6 SPUREN“ ins Metall, Funken an der Spitze; dazu: Luftbild über die Hochebene: entlang der A6 glühen kleine Brücken orange auf (Abriss), nur die große Talbrücke bleibt grau",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h3",
+  "szene": "laser"
+ },
+ {
+  "satz": "Jede, bis auf eine.",
+  "sek": 3.88,
+  "zeigt": "Linie zum Teil, Etikett „ABRISS + NEUBAU“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h3",
+  "szene": "call"
+ },
+ {
+  "satz": "Ausgerechnet der Riese aus den Siebzigern darf bleiben. Während andere Brücken aus dieser Zeit gesprengt werden. Während andere Brücken aus dieser Zeit gesprengt werden.",
+  "sek": 4.49,
+  "zeigt": "Linie zum Teil, Etikett „DIESE BLEIBT“ klappt auf; dazu: Vom Talgrund am Kocher steil nach oben: der Riese aus Beton gegen den Abendhimmel; dazu: Eine andere Talbrücke im grauen Licht: Blitze an den Pfeilern, die Fahrbahn stürzt ins Tal, Staub steigt",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h4",
+  "szene": "call"
+ },
+ {
+  "satz": "Während andere Brücken aus dieser Zeit gesprengt werden.",
+  "sek": 2.75,
+  "zeigt": "Kamera ruckt bei der Sprengung",
+  "animation": "Schlag-Ruck",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h4",
+  "szene": "ruck"
+ },
+ {
+  "satz": "Wie baut man eine Brücke, so hoch wie ein Wolkenkratzer, in nur 33 Monaten? Und welcher Trick rettet sie bis heute?",
+  "sek": 6.51,
+  "zeigt": "Pläne stapeln sich: 185 m, 33 Monate, Trick – Laser graviert WIE?; dazu: Fragezeichen fällt, Laser graviert WIE?",
+  "animation": "Blaupausen-Stapel (`motion` stack)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:wie",
+  "kapitel": 0,
+  "block": "h5",
+  "szene": "fragen/mo"
+ },
+ {
+  "satz": "Wir bauen sie nach.",
+  "sek": 2.46,
+  "zeigt": "Zeitraffer: Pfeiler wachsen aus dem Tal, Arme schieben sich aufeinander zu, die Fahrbahn schließt sich",
+  "animation": "Zeitraffer-Aufbau",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h5",
+  "szene": "bau/zeitraffer"
+ },
+ {
+  "satz": "Pfeiler für Pfeiler.",
+  "sek": 5.5,
+  "zeigt": "Laser brennt „PFEILER FÜR PFEILER“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h5",
+  "szene": "laser"
+ },
+ {
+  "satz": "Hohenlohe, im Nordosten von Baden-Württemberg. Hier hat sich der Kocher tief in die Hochebene gegraben.",
+  "sek": 3.3,
+  "zeigt": "Echter Clip: Luftbild eines bewaldeten Flusstals mit Mäander; dazu: Match-Cut in 3D: Flug tief über dem Kocher durchs Tal, am Ende zeichnet sich eine Laserlinie in 185 m Höhe quer übers Tal",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "101",
+  "szene": "35970/px"
+ },
+ {
+  "satz": "Und genau hier muss die Autobahn von Heilbronn nach Nürnberg hinüber.",
+  "sek": 3.85,
+  "zeigt": "Laser brennt „HOHENLOHE · KOCHERTAL“ ins Metall, Funken an der Spitze; dazu: Karte: Heilbronn, Kochertal, Nürnberg – Laserlinie der A6; dazu: Laserlinie der A6, Messpunkt Kochertal",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "101",
+  "szene": "laser"
+ },
+ {
+  "satz": "Und genau hier muss die Autobahn von Heilbronn nach Nürnberg hinüber.",
+  "sek": 3.85,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „HOHENLOHE · KOCHERTAL“ ins Metall, Funken an der Spitze; dazu: Karte: Heilbronn, Kochertal, Nürnberg – Laserlinie der A6; dazu: Laserlinie der A6, Messpunkt Kochertal",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "101",
+  "szene": "laser"
+ },
+ {
+  "satz": "Eine Autobahn in Serpentinen ins Tal und wieder hinauf? Keine Option. Also braucht es eine Brücke, die das ganze Tal in einem Zug überspannt.",
+  "sek": 3.9,
+  "zeigt": "Linie zum Teil, Etikett „SERPENTINEN?“ klappt auf; dazu: Geister-Serpentine schlängelt sich ins Tal und wieder hinauf, verblasst – eine gerade Lichtlinie überspannt das Tal",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "102",
+  "szene": "call"
+ },
+ {
+  "satz": "Eine Autobahn in Serpentinen ins Tal und wieder hinauf? Keine Option. Also braucht es eine Brücke, die das ganze Tal in einem Zug überspannt.",
+  "sek": 3.9,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „SERPENTINEN?“ klappt auf; dazu: Geister-Serpentine schlängelt sich ins Tal und wieder hinauf, verblasst – eine gerade Lichtlinie überspannt das Tal",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "102",
+  "szene": "call"
+ },
+ {
+  "satz": "Keine Option. Also braucht es eine Brücke, die das ganze Tal in einem Zug überspannt.",
+  "sek": 2.6,
+  "zeigt": "Laser brennt „IN EINEM ZUG“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "102",
+  "szene": "laser"
+ },
+ {
+  "satz": "In einem Wettbewerb liegen Hängebrücken und Bogenbrücken auf dem Tisch. An dem Ende gewinnt der schlichteste Entwurf:",
+  "sek": 4.16,
+  "zeigt": "Linie zum Teil, Etikett „HÄNGEBRÜCKE“ klappt auf; dazu: Wettbewerb: Geister-Hängebrücke, dann Geister-Bogenbrücke, dann wächst die schlichte Balkenbrücke aus Beton",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "103",
+  "szene": "call"
+ },
+ {
+  "satz": "eine gerade Balkenbrücke aus Spannbeton.",
+  "sek": 5.74,
+  "zeigt": "Linie zum Teil, Etikett „BOGENBRÜCKE“ klappt auf; dazu: Laser brennt „BALKENBRÜCKE · SPANNBETON“ ins Metall, Funken an der Spitze",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "103",
+  "szene": "call"
+ },
+ {
+  "satz": "Sie entsteht unter maßgeblicher Beteiligung von Fritz Leonhardt. Dem Ingenieur, der auch den Stuttgarter Fernsehturm entworfen hat.",
+  "sek": 4.17,
+  "zeigt": "Blaupausen: Fritz Leonhardt (Ingenieur), Hans Kammerer (Architekt, Pfeilerform), Spannbeton-Balkenbrücke",
+  "animation": "Blaupausen-Stapel (`motion` stack)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "103b",
+  "szene": "leonhardt/mo"
+ },
+ {
+  "satz": "Die Form der Pfeiler gestaltet der Architekt Hans Kammerer.",
+  "sek": 7.75,
+  "zeigt": "Blaupause HANS KAMMERER; dazu: Blaupause SPANNBETON",
+  "animation": "Blaupausen-Stapel (`motion` stack)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "103b",
+  "szene": "2d"
+ },
+ {
+  "satz": "1128 Meter lang. 9 Felder, die meisten 138 Meter weit.",
+  "sek": 4.61,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: 1.128 m; dazu: Hohe Luftaufnahme: die ganze Brücke, 9 Felder, 8 Pfeiler, Maßlinie über die Länge",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "104",
+  "szene": "dim"
+ },
+ {
+  "satz": "Getragen von 8 Pfeilern.",
+  "sek": 4.61,
+  "zeigt": "Metallschild klappt auf: 9 FELDER · 8 PFEILER – meist 138 m weit",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "104",
+  "szene": "plate"
+ },
+ {
+  "satz": "An der tiefsten Stelle liegt die Fahrbahn 185 Meter über dem Talgrund. Rund 24 Meter höher als der Turm des Ulmer Münsters.",
+  "sek": 3.99,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: 185 m; dazu: Seitenansicht: neben dem höchsten Pfeiler wachsen ein Kirchturm und eine Statue als leuchtende Silhouetten",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "105",
+  "szene": "dim"
+ },
+ {
+  "satz": "Fast doppelt so hoch wie die Freiheitsstatue.",
+  "sek": 8.5,
+  "zeigt": "Linie zum Teil, Etikett „ULMER MÜNSTER 161,5 m“ klappt auf; dazu: Balken: Brücke 185 m, Ulmer Münster 161,5 m, Freiheitsstatue 93 m; dazu: Glut-Balken Kochertalbrücke 185 m",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "105",
+  "szene": "call"
+ },
+ {
+  "satz": "Doch bevor hier ein einziges Auto fahren kann, müssen Türme ins Tal.",
+  "sek": 4.1,
+  "zeigt": "Zeitraffer im leeren Tal: acht Betontürme wachsen, Kräne daneben, oben klettern Plattformen mit",
+  "animation": "Zeitraffer-Aufbau",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:giessen",
+  "kapitel": 1,
+  "block": "106",
+  "szene": "bau/wachsen"
+ },
+ {
+  "satz": "Der höchste fast 180 Meter hoch. Wie gießt man so etwas aus Beton?",
+  "sek": 6.55,
+  "zeigt": "Metallschild klappt auf: FAST 180 m – der höchste turm",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "106",
+  "szene": "plate"
+ },
+ {
+  "satz": "Der höchste fast 180 Meter hoch. Wie gießt man so etwas aus Beton?",
+  "sek": 3.0,
+  "zeigt": "Laser brennt „WIE GIESST MAN DAS?“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "106",
+  "szene": "laser"
+ },
+ {
+  "satz": "Jeder Pfeiler ist innen hohl. Ein rechteckiges Rohr aus Beton.",
+  "sek": 4.29,
+  "zeigt": "Linie zum Teil, Etikett „INNEN HOHL“ klappt auf; dazu: Explosionsansicht: vier Wände eines Pfeilerabschnitts fahren auseinander – innen hohl; dazu: Metallschild klappt auf: 8,6 × 5 m – pfeilerkopf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "201",
+  "szene": "call"
+ },
+ {
+  "satz": "Oben 8,6 Meter breit und 5 Meter dick.",
+  "sek": 4.29,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „INNEN HOHL“ klappt auf; dazu: Explosionsansicht: vier Wände eines Pfeilerabschnitts fahren auseinander – innen hohl; dazu: Metallschild klappt auf: 8,6 × 5 m – pfeilerkopf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "201",
+  "szene": "call"
+ },
+ {
+  "satz": "Nach unten wird er breiter, in einer sanften Kurve. An dem Fuß misst der größte Pfeiler 15 mal 9,5 Meter.",
+  "sek": 4.02,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: OBEN 8,6 m; dazu: Der höchste Pfeiler im Tal, Kamera gleitet entlang, Maßlinien oben 8,6 × 5 m, unten 15 × 9,5 m",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "202",
+  "szene": "dim"
+ },
+ {
+  "satz": "An dem Fuß misst der größte Pfeiler 15 mal 9,5 Meter.",
+  "sek": 4.02,
+  "zeigt": "Metallschild klappt auf: 15 × 9,5 m – fuss des grössten pfeilers",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "202",
+  "szene": "plate"
+ },
+ {
+  "satz": "Denn ein Pfeiler trägt nicht nur Gewicht. Wind und Verkehr drücken auch von der Seite.",
+  "sek": 5.08,
+  "zeigt": "Linie zum Teil, Etikett „WIND + VERKEHR“ klappt auf; dazu: Pfeiler färbt sich von Blau oben nach Glut-Orange unten, Wind-Pfeile drücken seitlich",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "203",
+  "szene": "call"
+ },
+ {
+  "satz": "Und dieser Hebel ist ganz unten an dem stärksten.",
+  "sek": 3.39,
+  "zeigt": "Linie zum Teil, Etikett „HEBEL UNTEN AM GRÖSSTEN“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "203",
+  "szene": "call"
+ },
+ {
+  "satz": "Gebaut werden die Türme mit einer Kletterschalung. Eine Schalung umschließt den oberen Rand des Pfeilers.",
+  "sek": 3.85,
+  "zeigt": "Echter Clip: Bewehrungsstahl auf einer Baustelle; dazu: Match-Cut: Pfeilerkopf in großer Höhe, orange Schalung, frischer Beton steigt, Kran schwenkt den Kübel",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "204",
+  "szene": "40812/px"
+ },
+ {
+  "satz": "Beton fließt hinein und härtet aus.",
+  "sek": 5.79,
+  "zeigt": "Laser brennt „KLETTERSCHALUNG“ ins Metall, Funken an der Spitze; dazu: Linie zum Teil, Etikett „FRISCHER BETON“ klappt auf",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "204",
+  "szene": "laser"
+ },
+ {
+  "satz": "Dann klettert die Form ein Stück nach oben, und alles beginnt von vorn. Abschnitt für Abschnitt wächst so jeder Pfeiler in den Himmel.",
+  "sek": 3.96,
+  "zeigt": "Zeitraffer von der anderen Talseite: die Türme wachsen Abschnitt für Abschnitt; dazu: Ablauf: Schalung, Beton, Aushärten, Klettern – und wieder von vorn; dazu: Zahnrad wandert, Fortschrittsbalken",
+  "animation": "Zeitraffer-Aufbau",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "205",
+  "szene": "bau/wachsen2"
+ },
+ {
+  "satz": "Abschnitt für Abschnitt wächst so jeder Pfeiler in den Himmel.",
+  "sek": 3.96,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Zeitraffer von der anderen Talseite: die Türme wachsen Abschnitt für Abschnitt; dazu: Ablauf: Schalung, Beton, Aushärten, Klettern – und wieder von vorn; dazu: Zahnrad wandert, Fortschrittsbalken",
+  "animation": "Zeitraffer-Aufbau",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "205",
+  "szene": "bau/wachsen2"
+ },
+ {
+  "satz": "An dem Ende ragt der höchste 178 Meter auf. Damit hat die Kochertalbrücke die höchsten Brückenpfeiler der Welt.",
+  "sek": 8.43,
+  "zeigt": "Metallschild klappt auf: 178 m – höchster pfeiler; dazu: Vom Talgrund nach oben: der höchste Pfeiler ragt fast 180 m in den Himmel",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "206",
+  "szene": "plate"
+ },
+ {
+  "satz": "Ein Rekord, der rund 25 Jahre hält. Erst das Viadukt von Millau in Frankreich, eröffnet 2004, übertrifft ihn.",
+  "sek": 4.67,
+  "zeigt": "Typenschild HÖCHSTE PFEILER DER WELT dreht sich: BIS 2004 – MILLAU",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "207",
+  "szene": "rekord/mo"
+ },
+ {
+  "satz": "Ein Rekord, der rund 25 Jahre hält. Erst das Viadukt von Millau in Frankreich, eröffnet 2004, übertrifft ihn.",
+  "sek": 4.67,
+  "zeigt": "Schild dreht sich, Rückseite BIS 2004 – MILLAU glüht",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "207",
+  "szene": "2d"
+ },
+ {
+  "satz": "Jetzt stehen 8 Türme im Tal. Aber zwischen ihnen klaffen 138 Meter Luft.",
+  "sek": 3.49,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: 138 m LUFT; dazu: Kamera fliegt zwischen den fertigen Pfeilern hindurch, oben nur Luft und eine Geister-Linie",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:hinueber",
+  "kapitel": 2,
+  "block": "208",
+  "szene": "dim"
+ },
+ {
+  "satz": "Wie kommt die Fahrbahn da hinüber, ohne ein Gerüst vom Talboden?",
+  "sek": 3.49,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Technische Maßlinie zeichnet sich ans Teil: 138 m LUFT; dazu: Kamera fliegt zwischen den fertigen Pfeilern hindurch, oben nur Luft und eine Geister-Linie",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "208",
+  "szene": "dim"
+ },
+ {
+  "satz": "Wie kommt die Fahrbahn da hinüber, ohne ein Gerüst vom Talboden?",
+  "sek": 3.49,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Technische Maßlinie zeichnet sich ans Teil: 138 m LUFT; dazu: Kamera fliegt zwischen den fertigen Pfeilern hindurch, oben nur Luft und eine Geister-Linie",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "208",
+  "szene": "dim"
+ },
+ {
+  "satz": "Wie kommt die Fahrbahn da hinüber, ohne ein Gerüst vom Talboden?",
+  "sek": 3.49,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Technische Maßlinie zeichnet sich ans Teil: 138 m LUFT; dazu: Kamera fliegt zwischen den fertigen Pfeilern hindurch, oben nur Luft und eine Geister-Linie",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "208",
+  "szene": "dim"
+ },
+ {
+  "satz": "Die Antwort heißt Freivorbau. Oben auf jedem Pfeiler beginnt der Überbau:",
+  "sek": 4.64,
+  "zeigt": "Laser brennt „FREIVORBAU“ ins Metall, Funken an der Spitze; dazu: Freivorbau: vom Pfeilerkopf wachsen zwei Arme gleichzeitig nach links und rechts, gelbe Vorbauwagen an den Spitzen",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:hinueber",
+  "kapitel": 3,
+  "block": "301",
+  "szene": "laser"
+ },
+ {
+  "satz": "ein riesiger Hohlkasten aus Spannbeton.",
+  "sek": 3.8,
+  "zeigt": "Linie zum Teil, Etikett „VORBAUWAGEN“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "301",
+  "szene": "call"
+ },
+ {
+  "satz": "Von dort wächst er in beide Richtungen gleichzeitig hinaus.",
+  "sek": 3.67,
+  "zeigt": "Von der anderen Seite: Abschnitt um Abschnitt, beide Arme im Gleichgewicht",
+  "animation": "Physik-Simulation",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "302",
+  "szene": "bau/freivorbau2"
+ },
+ {
+  "satz": "Abschnitt für Abschnitt, links und rechts im Gleichgewicht.",
+  "sek": 3.4,
+  "zeigt": "Linie zum Teil, Etikett „IM GLEICHGEWICHT“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "302",
+  "szene": "call"
+ },
+ {
+  "satz": "Wie ein Seiltänzer mit seiner Stange.",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „IM GLEICHGEWICHT“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "302",
+  "szene": "call"
+ },
+ {
+  "satz": "Jeder neue Abschnitt wird mit Spannstahl an den alten gepresst.",
+  "sek": 2.47,
+  "zeigt": "Durchsichtiger Kasten: orange Spannglieder ziehen sich durch die Abschnitte und pressen den neuen an",
+  "animation": "Kraftfluss",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "303",
+  "szene": "bau/spann"
+ },
+ {
+  "satz": "Stahlstränge im Beton, mit enormer Kraft gespannt. Sie halten den Arm zusammen, der immer weiter ins Leere ragt.",
+  "sek": 3.09,
+  "zeigt": "Linie zum Teil, Etikett „SPANNSTAHL“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "303",
+  "szene": "call"
+ },
+ {
+  "satz": "Stahlstränge im Beton, mit enormer Kraft gespannt. Sie halten den Arm zusammen, der immer weiter ins Leere ragt.",
+  "sek": 3.09,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „SPANNSTAHL“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "303",
+  "szene": "call"
+ },
+ {
+  "satz": "Stahlstränge im Beton, mit enormer Kraft gespannt. Sie halten den Arm zusammen, der immer weiter ins Leere ragt.",
+  "sek": 3.71,
+  "zeigt": "Zoom auf den angepressten Abschnitt",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "303",
+  "szene": "zoom"
+ },
+ {
+  "satz": "Bis sich in der Mitte eines Feldes die Arme zweier Pfeiler treffen.",
+  "sek": 3.4,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: 69 m + 69 m; dazu: Feldmitte: die Spitzen zweier Arme gleiten aufeinander zu, der Schluss glüht auf; dazu: Laser brennt „LÜCKENSCHLUSS“ ins Metall, Funken an der Spitze",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "304",
+  "szene": "dim"
+ },
+ {
+  "satz": "69 Meter von jeder Seite. 69 Meter von jeder Seite.",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Technische Maßlinie zeichnet sich ans Teil: 69 m + 69 m; dazu: Feldmitte: die Spitzen zweier Arme gleiten aufeinander zu, der Schluss glüht auf; dazu: Laser brennt „LÜCKENSCHLUSS“ ins Metall, Funken an der Spitze",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "304",
+  "szene": "dim"
+ },
+ {
+  "satz": "Wer dort draußen an der Spitze eines Arms arbeitet, hat unter sich nur Luft.",
+  "sek": 2.94,
+  "zeigt": "Eine Figur an der Spitze eines Arms, Blick über die Kante 180 m hinab ins Tal",
+  "animation": "Größenvergleich",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "304b",
+  "szene": "bau/spitze"
+ },
+ {
+  "satz": "Fast 180 Meter bis zum Talboden.",
+  "sek": 5.47,
+  "zeigt": "Metallschild klappt auf: ≈ 180 m – bis zum talboden",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "304b",
+  "szene": "plate"
+ },
+ {
+  "satz": "Der Kasten ist 6,5 Meter hoch, so hoch wie ein zweistöckiges Haus. Aber nur 8,6 Meter breit. Aber nur 8,6 Meter breit.",
+  "sek": 7.89,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: 6,5 m HOCH; dazu: Stirnseite des schmalen Kastens am Widerlager, daneben ein zweistöckiges Haus und eine Figur; dazu: Metallschild klappt auf: 8,6 m – breite des kastens",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung",
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "305",
+  "szene": "dim"
+ },
+ {
+  "satz": "Und das ist seltsam. Denn die Autobahn oben braucht über 30 Meter Breite.",
+  "sek": 4.35,
+  "zeigt": "Metallschild klappt auf: > 30 m – breite der fahrbahn; dazu: Über dem schmalen Kasten zeichnet sich eine orange Geister-Fahrbahn ab, über dreimal so breit",
+  "animation": "Typenschild",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:breit",
+  "kapitel": 3,
+  "block": "306",
+  "szene": "plate"
+ },
+ {
+  "satz": "Wie soll ein so schmaler Kasten eine so breite Straße tragen?",
+  "sek": 4.35,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Metallschild klappt auf: > 30 m – breite der fahrbahn; dazu: Über dem schmalen Kasten zeichnet sich eine orange Geister-Fahrbahn ab, über dreimal so breit",
+  "animation": "Typenschild",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "306",
+  "szene": "plate"
+ },
+ {
+  "satz": "Wie soll ein so schmaler Kasten eine so breite Straße tragen?",
+  "sek": 4.35,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Metallschild klappt auf: > 30 m – breite der fahrbahn; dazu: Über dem schmalen Kasten zeichnet sich eine orange Geister-Fahrbahn ab, über dreimal so breit",
+  "animation": "Typenschild",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "306",
+  "szene": "plate"
+ },
+ {
+  "satz": "Die Idee kommt aus dem Stahlbrückenbau. Zuerst wird nur der schmale Kasten gebaut.",
+  "sek": 2.91,
+  "zeigt": "Zeitraffer: entlang des Kastens wachsen Platte und Schrägstreben wie Flügel",
+  "animation": "Zeitraffer-Aufbau",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:breit",
+  "kapitel": 4,
+  "block": "401",
+  "szene": "bau/fluegel"
+ },
+ {
+  "satz": "Dann bekommt er Flügel.",
+  "sek": 4.37,
+  "zeigt": "Laser brennt „ERST KASTEN, DANN FLÜGEL“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "401",
+  "szene": "laser"
+ },
+ {
+  "satz": "Links und rechts ragt die Fahrbahnplatte weit über den Kasten hinaus. Jeweils rund 11 Meter.",
+  "sek": 6.31,
+  "zeigt": "Metallschild klappt auf: ≈ 11 m – je seite über den kasten; dazu: Unter der Fahrbahn: die Platte schiebt sich über den Kasten hinaus, Strebe für Strebe",
+  "animation": "Typenschild",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "402",
+  "szene": "plate"
+ },
+ {
+  "satz": "Gestützt wird sie von schrägen Betonstreben, die unten an dem Kasten ansetzen.",
+  "sek": 4.39,
+  "zeigt": "Linie zum Teil, Etikett „SCHRÄGSTREBEN“ klappt auf; dazu: Unter der fertigen Brücke: lange Reihe schräger Betonstreben, oben rollt Verkehr",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "403",
+  "szene": "call"
+ },
+ {
+  "satz": "Wie Krücken, in dichter Reihe, die ganze Brücke entlang.",
+  "sek": 4.39,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „SCHRÄGSTREBEN“ klappt auf; dazu: Unter der fertigen Brücke: lange Reihe schräger Betonstreben, oben rollt Verkehr",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "403",
+  "szene": "call"
+ },
+ {
+  "satz": "So trägt ein Kasten von 8,6 Metern eine Fahrbahn von einund30 Metern. Mehr als 3-mal so breit wie er selbst.",
+  "sek": 4.97,
+  "zeigt": "Linie zum Teil, Etikett „KASTEN 8,6 m“ klappt auf; dazu: Explosionsansicht in der Werkhalle: Platte hebt ab, Streben fliegen seitlich weg, Kasten bleibt – dann setzt sich alles zusammen",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "404",
+  "szene": "call"
+ },
+ {
+  "satz": "Mehr als 3-mal so breit wie er selbst.",
+  "sek": 4.07,
+  "zeigt": "Linie zum Teil, Etikett „FAHRBAHN 31 m“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "404",
+  "szene": "call"
+ },
+ {
+  "satz": "Der Kasten bleibt schlank und leicht. Und die Brücke wird billiger: Nach einem Sondervorschlag der Baufirma Wayss und Freytag kostet sie rund 40 Prozent weniger als zuerst geplant.",
+  "sek": 5.06,
+  "zeigt": "Balken: ursprüngliche Planung 100 %, Sondervorschlag rund 60 %; dazu: Glut-Balken Sondervorschlag rund 60 Prozent",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "405",
+  "szene": "sparen/mo"
+ },
+ {
+  "satz": "Nach einem Sondervorschlag der Baufirma Wayss und Freytag kostet sie rund 40 Prozent weniger als zuerst geplant.",
+  "sek": 3.09,
+  "zeigt": "Der schlanke Kasten von der anderen Seite, leicht und schmal",
+  "animation": "Größenvergleich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "405",
+  "szene": "bau/kasten2"
+ },
+ {
+  "satz": "Nach einem Sondervorschlag der Baufirma Wayss und Freytag kostet sie rund 40 Prozent weniger als zuerst geplant.",
+  "sek": 3.09,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Der schlanke Kasten von der anderen Seite, leicht und schmal",
+  "animation": "Größenvergleich",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "405",
+  "szene": "bau/kasten2"
+ },
+ {
+  "satz": "Nach nur 33 Monaten ist sie fertig. An dem 18. Dezember 1979 wird sie für den Verkehr freigegeben.",
+  "sek": 6.05,
+  "zeigt": "Laser brennt „18. DEZEMBER 1979“ ins Metall, Funken an der Spitze; dazu: Die fertige Brücke im Morgenlicht, die ersten Autos rollen darüber; dazu: Zähler: rund 70 Mio. DM, Bauzeit 33 Monate; dazu: Zahl zählt hoch bis rund 70 Millionen D-Mark",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "406",
+  "szene": "laser"
+ },
+ {
+  "satz": "Kosten: rund 70 Millionen Mark.",
+  "sek": 6.05,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „18. DEZEMBER 1979“ ins Metall, Funken an der Spitze; dazu: Die fertige Brücke im Morgenlicht, die ersten Autos rollen darüber; dazu: Zähler: rund 70 Mio. DM, Bauzeit 33 Monate; dazu: Zahl zählt hoch bis rund 70 Millionen D-Mark",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "406",
+  "szene": "laser"
+ },
+ {
+  "satz": "Ein Bauwerk für die Ewigkeit, so scheint es.",
+  "sek": 3.82,
+  "zeigt": "Luftbild von der anderen Seite, die Brücke liegt ruhig im Tal",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "frage:haken",
+  "kapitel": 4,
+  "block": "407",
+  "szene": "tal/ueber2"
+ },
+ {
+  "satz": "Doch die Rechnung von damals hat einen Haken.",
+  "sek": 5.73,
+  "zeigt": "Laser brennt „DER HAKEN“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "407",
+  "szene": "laser"
+ },
+ {
+  "satz": "Bemessen wurde die Brücke für deutlich weniger Verkehr, als heute über sie rollt.",
+  "sek": 4.98,
+  "zeigt": "Linie zum Teil, Etikett „MEHR VERKEHR ALS GEPLANT“ klappt auf; dazu: Lkw um Lkw rollt über die Fahrbahn, dicht an dicht",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:haken",
+  "kapitel": 5,
+  "block": "501",
+  "szene": "call"
+ },
+ {
+  "satz": "Denn die A6 wird zu einer der wichtigsten Transitstrecken zwischen West- und Osteuropa. 2017 zählt man rund zweiund60000fünfhundert Fahrzeuge an dem Tag.",
+  "sek": 7.17,
+  "zeigt": "Echter Clip: Luftbild einer Autobahn mit Lastwagen; dazu: Zähler: rund 62.500 Fahrzeuge pro Tag (2017), davon rund 15.000 schwer",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "502",
+  "szene": "70856/px"
+ },
+ {
+  "satz": "Rund 15000 davon schwer.",
+  "sek": 5.87,
+  "zeigt": "Zahl zählt hoch bis 62.500 Fahrzeuge pro Tag",
+  "animation": "Zahl auf Stahlplatte (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "502",
+  "szene": "2d"
+ },
+ {
+  "satz": "Das ist schon so viel, wie eine Prognose erst für das Jahr 2030 erwartet hatte.",
+  "sek": 4.16,
+  "zeigt": "Balken: Prognose für 2030 und Zählung 2017 – fast gleich lang",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "503",
+  "szene": "prognose/mo"
+ },
+ {
+  "satz": "13 Jahre zu früh.",
+  "sek": 4.16,
+  "zeigt": "Glut-Balken Zählung 2017 – fast gleich lang",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "503",
+  "szene": "2d"
+ },
+ {
+  "satz": "Jeder Lastwagen biegt eine Brücke ein winziges Stück durch. Millionen Mal im Jahr.",
+  "sek": 4.68,
+  "zeigt": "Linie zum Teil, Etikett „DURCHBIEGUNG (ÜBERHÖHT)“ klappt auf; dazu: Werkhalle: ein Lkw fährt über ein Brückenfeld, das Feld biegt sich sichtbar durch (stark überhöht)",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "504",
+  "szene": "call"
+ },
+ {
+  "satz": "Genau das setzt den Brücken aus dieser Zeit zu.",
+  "sek": 4.68,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „DURCHBIEGUNG (ÜBERHÖHT)“ klappt auf; dazu: Werkhalle: ein Lkw fährt über ein Brückenfeld, das Feld biegt sich sichtbar durch (stark überhöht)",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "504",
+  "szene": "call"
+ },
+ {
+  "satz": "Deshalb wird jede Brücke in Deutschland alle 3 Jahre geprüft, abwechselnd einfach und gründlich. Auch die Kochertalbrücke.",
+  "sek": 5.18,
+  "zeigt": "Laser brennt „ALLE 3 JAHRE GEPRÜFT“ ins Metall, Funken an der Spitze; dazu: Ein Brückenprüfgerät klappt seinen Arm über das Geländer unter die Fahrbahn, Prüfer im Korb",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "504b",
+  "szene": "laser"
+ },
+ {
+  "satz": "Auch die Kochertalbrücke.",
+  "sek": 3.46,
+  "zeigt": "Linie zum Teil, Etikett „BRÜCKENPRÜFGERÄT“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "504b",
+  "szene": "call"
+ },
+ {
+  "satz": "Was passiert, wenn eine Prüfung schlecht ausfällt, zeigt sich im Sauerland. Die Talbrücke Rahmede an der A45 wird im Dezember 2021 wegen schwerer Schäden gesperrt. Sofort und für immer.",
+  "sek": 7.7,
+  "zeigt": "Karte: A45 im Sauerland, Talbrücke Rahmede; dazu: Messpunkt Talbrücke Rahmede an der A45; dazu: Eine andere Talbrücke im grauen Licht, rot-weiße Baken sperren die Fahrbahn",
+  "animation": "Laser-Karte (`motion` map)",
+  "inhalt": [
+   "geschehen",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "505",
+  "szene": "rahmede_k/mo"
+ },
+ {
+  "satz": "Sofort und für immer.",
+  "sek": 3.15,
+  "zeigt": "Laser brennt „DEZEMBER 2021 · GESPERRT“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "505",
+  "szene": "laser"
+ },
+ {
+  "satz": "Sofort und für immer.",
+  "sek": 3.15,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „DEZEMBER 2021 · GESPERRT“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "505",
+  "szene": "laser"
+ },
+ {
+  "satz": "An dem 7. Mai 2023 wird sie gesprengt. Rund 17000 Tonnen stürzen in Sekunden ins Tal.",
+  "sek": 3.47,
+  "zeigt": "Laser brennt „7. MAI 2023“ ins Metall, Funken an der Spitze; dazu: Sprengung von unten: Blitze, die Pfeiler knicken, die Fahrbahn fällt, Staub füllt das Tal",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "506",
+  "szene": "laser"
+ },
+ {
+  "satz": "Die Autobahn bleibt über 4 Jahre unterbrochen.",
+  "sek": 3.7,
+  "zeigt": "Kamera ruckt bei der Sprengung",
+  "animation": "Schlag-Ruck",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "506",
+  "szene": "ruck"
+ },
+ {
+  "satz": "Die Autobahn bleibt über 4 Jahre unterbrochen.",
+  "sek": 4.4,
+  "zeigt": "Metallschild klappt auf: ≈ 17.000 t – stürzen ins tal",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "506",
+  "szene": "plate"
+ },
+ {
+  "satz": "Und sie ist kein Einzelfall. In Deutschland müssen Tausende Autobahnbrücken modernisiert werden.",
+  "sek": 5.74,
+  "zeigt": "Zahl zählt hoch bis rund 4.000; dazu: Zähler: rund 4.000 Autobahnbrücken müssen modernisiert werden",
+  "animation": "Zahl auf Stahlplatte (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "507",
+  "szene": "2d"
+ },
+ {
+  "satz": "Droht der Kochertalbrücke dasselbe?",
+  "sek": 3.75,
+  "zeigt": "Rückkehr zum Hook-Bild von der anderen Seite: die Kochertalbrücke im Abendlicht",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "frage:sprengen",
+  "kapitel": 5,
+  "block": "508",
+  "szene": "tal/hook2"
+ },
+ {
+  "satz": "185 Meter Spannbeton, gesprengt? Stattdessen passiert etwas Ungewöhnliches.",
+  "sek": 5.24,
+  "zeigt": "Metallschild klappt auf: 185 m – spannbeton",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "508",
+  "szene": "plate"
+ },
+ {
+  "satz": "185 Meter Spannbeton, gesprengt? Stattdessen passiert etwas Ungewöhnliches.",
+  "sek": 3.5,
+  "zeigt": "Laser brennt „SPRENGEN?“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "508",
+  "szene": "laser"
+ },
+ {
+  "satz": "Juni 2013. Die Brücke wird grundlegend instand gesetzt.",
+  "sek": 4.01,
+  "zeigt": "Laser brennt „JUNI 2013“ ins Metall, Funken an der Spitze; dazu: Luftbild: gelbe Baken auf der Brücke, verengte Spuren, Verkehr rollt weiter, Arbeitsbühne an der Kante",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:sprengen",
+  "kapitel": 6,
+  "block": "601",
+  "szene": "laser"
+ },
+ {
+  "satz": "Und das bei laufendem Verkehr.",
+  "sek": 3.28,
+  "zeigt": "Linie zum Teil, Etikett „VERKEHR ROLLT WEITER“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "601",
+  "szene": "call"
+ },
+ {
+  "satz": "Im Inneren des Kastens, über den Pfeilern, werden Wände und Boden mit neuem Beton verstärkt. Dazu kommen zusätzliche Spannglieder:",
+  "sek": 5.38,
+  "zeigt": "Linie zum Teil, Etikett „NEUER BETON“ klappt auf; dazu: Im Hohlkasten: neue Betonschicht am Boden, neue Spannglieder glühen orange und ziehen sich die Wände entlang",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "602",
+  "szene": "call"
+ },
+ {
+  "satz": "neue Stahlstränge, die den Kasten noch fester zusammenpressen.",
+  "sek": 3.59,
+  "zeigt": "Linie zum Teil, Etikett „ZUSÄTZLICHE SPANNGLIEDER“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "602",
+  "szene": "call"
+ },
+ {
+  "satz": "neue Stahlstränge, die den Kasten noch fester zusammenpressen.",
+  "sek": 3.85,
+  "zeigt": "Echter Clip: Funken beim Schweißen von Stahl",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "602",
+  "szene": "3522/px"
+ },
+ {
+  "satz": "Dieser Kasten ist innen begehbar. Wer drinnen steht, kann durch eine runde Öffnung 185 Meter tief auf die Baumwipfel schauen.",
+  "sek": 3.66,
+  "zeigt": "Im Kasten: Blick durch eine runde Öffnung im Boden – tief unten die Baumwipfel",
+  "animation": "Größenvergleich",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "603",
+  "szene": "innen/loch"
+ },
+ {
+  "satz": "Dieser Kasten ist innen begehbar. Wer drinnen steht, kann durch eine runde Öffnung 185 Meter tief auf die Baumwipfel schauen.",
+  "sek": 5.49,
+  "zeigt": "Metallschild klappt auf: 185 m – bis zu den baumwipfeln",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "603",
+  "szene": "plate"
+ },
+ {
+  "satz": "Dann kommt der heikelste Moment. Die alten Lager müssen raus.",
+  "sek": 2.48,
+  "zeigt": "Werkhalle, Pfeilerkopf: unter dem Kasten zwei alte, rostige Lager, Pressen stehen bereit",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:lager",
+  "kapitel": 6,
+  "block": "604",
+  "szene": "studio/lager"
+ },
+ {
+  "satz": "Auf ihnen ruht der Überbau, Tausende Tonnen Beton.",
+  "sek": 3.31,
+  "zeigt": "Linie zum Teil, Etikett „ALTES LAGER“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "604",
+  "szene": "call"
+ },
+ {
+  "satz": "Auf ihnen ruht der Überbau, Tausende Tonnen Beton.",
+  "sek": 2.48,
+  "zeigt": "Linie zum Teil, Etikett „ÜBERBAU: TAUSENDE TONNEN“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "604",
+  "szene": "call"
+ },
+ {
+  "satz": "Also wird die Brücke angehoben. Mit hydraulischen Pressen: bis zu 20 mit je 500 Tonnen Kraft, dazu 8 mit je 310 Tonnen.",
+  "sek": 6.53,
+  "zeigt": "Raster: 28 Pressen setzen sich Reihe für Reihe; dazu: Zähler erreicht 28 Pressen; dazu: Die roten Pressen fahren aus, der Kasten hebt sich (überhöht), die alten Lager gleiten heraus",
+  "animation": "Takt-Raster (`motion` grid)",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:lager",
+  "kapitel": 6,
+  "block": "605",
+  "szene": "pressen/mo"
+ },
+ {
+  "satz": "bis zu 20 mit je 500 Tonnen Kraft, dazu 8 mit je 310 Tonnen.",
+  "sek": 4.36,
+  "zeigt": "Linie zum Teil, Etikett „HYDRAULISCHE PRESSEN“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "605",
+  "szene": "call"
+ },
+ {
+  "satz": "Die neuen Lager tragen bis zu 9000 Tonnen. Jedes ist rund 2 Meter breit und wiegt bis zu 12 Tonnen.",
+  "sek": 4.67,
+  "zeigt": "Metallschild klappt auf: BIS 9.000 t – tragkraft je neues lager; dazu: Neue, glänzende Lager gleiten unter den Kasten, er senkt sich auf sie, Figur zum Größenvergleich",
+  "animation": "Typenschild",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "606",
+  "szene": "plate"
+ },
+ {
+  "satz": "Jedes ist rund 2 Meter breit und wiegt bis zu 12 Tonnen.",
+  "sek": 3.11,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: ≈ 2 m",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "606",
+  "szene": "dim"
+ },
+ {
+  "satz": "An den Enden kommen neue Fahrbahnübergänge dazu. Denn die Brücke ist nicht starr:",
+  "sek": 3.99,
+  "zeigt": "Am Brückenende: die Stahllamellen des Fahrbahnübergangs öffnen und schließen sich, Autos rollen darüber",
+  "animation": "Physik-Simulation",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "607",
+  "szene": "fuge/a"
+ },
+ {
+  "satz": "Sie dehnt sich bei Hitze und zieht sich bei Kälte zusammen. Die neuen Übergänge fangen bis zu 950 Millimeter Bewegung auf.",
+  "sek": 3.44,
+  "zeigt": "Linie zum Teil, Etikett „FAHRBAHNÜBERGANG“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "607",
+  "szene": "call"
+ },
+ {
+  "satz": "Sie dehnt sich bei Hitze und zieht sich bei Kälte zusammen. Die neuen Übergänge fangen bis zu 950 Millimeter Bewegung auf.",
+  "sek": 3.44,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „FAHRBAHNÜBERGANG“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "607",
+  "szene": "call"
+ },
+ {
+  "satz": "Fast 1 Meter.",
+  "sek": 5.11,
+  "zeigt": "Metallschild klappt auf: 950 mm – bewegung möglich",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "607",
+  "szene": "plate"
+ },
+ {
+  "satz": "2015 ist die Instandsetzung fertig. Kosten: rund 22 Millionen Euro. Dafür gibt es den Deutschen Brückenbaupreis.",
+  "sek": 6.7,
+  "zeigt": "Zähler: rund 22,4 Mio. €, 2013 bis 2015, Deutscher Brückenbaupreis; dazu: Zahl zählt hoch bis 22,4 Millionen Euro; dazu: Unter der Fahrbahn entlang der erneuerten Streben, oben rollt Verkehr",
+  "animation": "Zahl auf Stahlplatte (`motion` counter)",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "608",
+  "szene": "sanierung/mo"
+ },
+ {
+  "satz": "Dafür gibt es den Deutschen Brückenbaupreis.",
+  "sek": 2.87,
+  "zeigt": "Laser brennt „BRÜCKENBAUPREIS 2016“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "608",
+  "szene": "laser"
+ },
+ {
+  "satz": "Und sie ist längst mehr als ein Verkehrsweg.",
+  "sek": 2.55,
+  "zeigt": "Langsamer Orbit um den höchsten Pfeiler im warmen Licht",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "608b",
+  "szene": "tal/denkmal"
+ },
+ {
+  "satz": "Die Brücke ist ein Kulturdenkmal, geschützt aus wissenschaftlichen und künstlerischen Gründen.",
+  "sek": 5.94,
+  "zeigt": "Laser brennt „KULTURDENKMAL“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "608b",
+  "szene": "laser"
+ },
+ {
+  "satz": "Doch der wichtigste Teil dieser Kur zeigt sich erst Jahre später.",
+  "sek": 2.88,
+  "zeigt": "Der Orbit von der anderen Seite, die Brücke liegt ruhig über dem Tal",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "frage:spaeter",
+  "kapitel": 6,
+  "block": "609",
+  "szene": "tal/denkmal2"
+ },
+ {
+  "satz": "Doch der wichtigste Teil dieser Kur zeigt sich erst Jahre später.",
+  "sek": 4.33,
+  "zeigt": "Laser brennt „JAHRE SPÄTER …“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "609",
+  "szene": "laser"
+ },
+ {
+  "satz": "Denn seit der Instandsetzung ist die Kochertalbrücke für 6 Fahrstreifen vorbereitet.",
+  "sek": 5.2,
+  "zeigt": "Echter Clip: Luftbild einer Autobahn mit Kreuz; dazu: Match-Cut: Luftbild der Brücke, auf der Fahrbahn glühen die Markierungen für sechs Spuren auf; dazu: Metallschild klappt auf: 6 SPUREN – vorbereitet seit der instandsetzung",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:spaeter",
+  "kapitel": 7,
+  "block": "701",
+  "szene": "247587/px"
+ },
+ {
+  "satz": "Wenn die A6 ausgebaut wird, müssen auf der Strecke rund 80 Bauwerke ersetzt werden. Die meisten davon Brücken, schlicht zu schmal für 6 Spuren.",
+  "sek": 4.94,
+  "zeigt": "Echter Clip: Bagger reißt eine Betonbrücke ab; dazu: Raster: rund 80 Bauwerke füllen sich Reihe für Reihe; dazu: Zähler erreicht rund 80 Bauwerke",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "702",
+  "szene": "46010/px"
+ },
+ {
+  "satz": "Die meisten davon Brücken, schlicht zu schmal für 6 Spuren.",
+  "sek": 4.94,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Echter Clip: Bagger reißt eine Betonbrücke ab; dazu: Raster: rund 80 Bauwerke füllen sich Reihe für Reihe; dazu: Zähler erreicht rund 80 Bauwerke",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "702",
+  "szene": "46010/px"
+ },
+ {
+  "satz": "Im Abschnitt rund um das Kochertal heißt es: Abriss und Neubau.",
+  "sek": 3.97,
+  "zeigt": "Linie zum Teil, Etikett „ABRISS + NEUBAU“ klappt auf; dazu: Die kleinen Brücken glühen orange (Abriss), die Kochertalbrücke bleibt; dazu: Typenschild ABRISS? dreht sich: BLEIBT; dazu: Schild dreht sich, Rückseite BLEIBT glüht",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "703",
+  "szene": "call"
+ },
+ {
+  "satz": "Für jede Brücke. Nur für eine nicht.",
+  "sek": 3.97,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „ABRISS + NEUBAU“ klappt auf; dazu: Die kleinen Brücken glühen orange (Abriss), die Kochertalbrücke bleibt; dazu: Typenschild ABRISS? dreht sich: BLEIBT; dazu: Schild dreht sich, Rückseite BLEIBT glüht",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "703",
+  "szene": "call"
+ },
+ {
+  "satz": "2026 bekommt sie trotzdem noch einmal Pflege: Ihre Fahrbahnübergänge werden instand gesetzt.",
+  "sek": 3.04,
+  "zeigt": "Laser brennt „2026“ ins Metall, Funken an der Spitze; dazu: Baken und verengte Spuren, Verkehr rollt weiter; dazu: Linie zum Teil, Etikett „2 SPUREN JE RICHTUNG“ klappt auf",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "704",
+  "szene": "laser"
+ },
+ {
+  "satz": "Wieder ohne Sperrung, mit 2 engen Spuren in jede Richtung.",
+  "sek": 3.04,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „2026“ ins Metall, Funken an der Spitze; dazu: Baken und verengte Spuren, Verkehr rollt weiter; dazu: Linie zum Teil, Etikett „2 SPUREN JE RICHTUNG“ klappt auf",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "704",
+  "szene": "laser"
+ },
+ {
+  "satz": "Wieder ohne Sperrung, mit 2 engen Spuren in jede Richtung.",
+  "sek": 4.99,
+  "zeigt": "Nah am Fahrbahnübergang: die Lamellen arbeiten unter den Rädern",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "704",
+  "szene": "fuge/b"
+ },
+ {
+  "satz": "Und der Ausbau ringsum? Der steckt noch in der Planung. Mit dem Baustart rechnet man frühestens zweitausend31.",
+  "sek": 7.68,
+  "zeigt": "Typenschild AUSBAU A6 dreht sich: BAUSTART FRÜHESTENS 2031; dazu: Schild dreht sich, BAUSTART FRÜHESTENS 2031",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "705",
+  "szene": "termin/mo"
+ },
+ {
+  "satz": "Bis dahin rollen weiter Zehntausende Fahrzeuge an dem Tag über das Tal. Auf einem Kasten von 8,6 Metern, gestützt von Krücken aus Beton.",
+  "sek": 5.05,
+  "zeigt": "Echter Clip: Autobahn bei Nacht, Lichterströme; dazu: Match-Cut: die Brücke bei Nacht, Lichterketten der Fahrzeuge über dem dunklen Tal",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "706",
+  "szene": "18083/px"
+ },
+ {
+  "satz": "Auf einem Kasten von 8,6 Metern, gestützt von Krücken aus Beton.",
+  "sek": 5.05,
+  "zeigt": "Linie zum Teil, Etikett „KASTEN 8,6 m · KRÜCKEN AUS BETON“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "706",
+  "szene": "call"
+ },
+ {
+  "satz": "Ein Staatssekretär nannte sie einmal ein Meisterwerk deutscher Ingenieurbaukunst.",
+  "sek": 2.86,
+  "zeigt": "Rahmen: wieder die Dämmerung wie am Anfang, die Kamera zieht sich zurück und zeigt die ganze Brücke",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "707",
+  "szene": "tal/rahmen"
+ },
+ {
+  "satz": "Fast 50 Jahre steht sie jetzt hier.",
+  "sek": 3.34,
+  "zeigt": "Laser brennt „SEIT 1979“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "707",
+  "szene": "laser"
+ },
+ {
+  "satz": "Und sie bleibt.",
+  "sek": 3.34,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „SEIT 1979“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "707",
+  "szene": "laser"
+ },
+ {
+  "satz": "Welches Megaprojekt sollen wir als Nächstes auseinandernehmen? Schreib es in die Kommentare.",
+  "sek": 5.18,
+  "zeigt": "Endkarte: Kommentar-Feld schreibt sich, Brücke im Hintergrund",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "block": "e1",
+  "szene": "endkarte/a"
+ },
+ {
+  "satz": "Abonniere Meisterwerk und aktiviere die Glocke, damit du kein Video verpasst.",
+  "sek": 4.09,
+  "zeigt": "Abonnieren-Knopf und wackelnde Glocke",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "block": "e2",
+  "szene": "endkarte/b"
+ },
+ {
+  "satz": "Abonniere Meisterwerk und aktiviere die Glocke, damit du kein Video verpasst.",
+  "sek": 4.09,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Abonnieren-Knopf und wackelnde Glocke",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "block": "e2",
+  "szene": "endkarte/b"
+ }
+]
