@@ -1,0 +1,10 @@
+gemini-3-flash-preview
+A: CHEAP - This sounds like a small hand-held electric drill or a coffee grinder, completely lacking the massive scale and low-end weight required.
+
+B: OK - While it has a decent industrial hum, it sounds more like a large engine or ventilation system than the specific texture of rock being ground.
+
+C: CHEAP - The high-pitched rhythmic tapping sounds like a small motor or a sewing machine, which feels far too light for heavy engineering.
+
+D: PREMIUM - This recording has the perfect combination of deep, powerful sub-frequencies and the gritty texture of crushing rock, effectively conveying immense scale.
+
+BEST: D

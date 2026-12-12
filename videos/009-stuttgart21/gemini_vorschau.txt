@@ -1,0 +1,19 @@
+gemini-3-flash-preview
+Hier ist die Bewertung aus der Sicht eines Tonmeisters:
+
+1) **Gesamturteil:** **PREMIUM**. Die Mischung ist hochprofessionell, folgt dem Standard für öffentlich-rechtliche Dokumentationen oder High-End-Streaming-Produktionen. Das Sounddesign ist detailliert und das Pacing stimmt.
+
+2) **Stimme:** **Ja, absolut.** Die Sprachverständlichkeit ist exzellent. Die Stimme liegt fest im Frequenzspektrum (gute Kompression, kein „Mumpf“), während die Musik in den entscheidenden Momenten durch Sidechain-Ducking oder EQ-Filtering Platz macht.
+
+3) **Geräusche:** **Passend und hochwertig.** Es werden keine billigen Cartoon-Samples verwendet. Besonders das Sounddesign der 3D-Grafiken (Zischen, mechanisches Klacken) wirkt modern und unterstützt die Visualisierung, ohne vom Sprecher abzulenken. Die Dichte ist angemessen für ein technisches Thema.
+
+4) **Leerlauf / Lautstärke:**
+*   **0:18 – 0:19:** Perfekter kurzer Atmer („Pausenwert“), um die Information wirken zu lassen, bevor der neue Aspekt (Kosten) beginnt.
+*   **0:42 – 0:52:** Der Übergang zum Titel-Intro ist dynamisch. Die Musik ist hier sehr laut, was aber als „Sting“ für den Spannungsaufbau gewollt und im TV-Bereich Standard ist.
+*   **1:15 – 1:25:** Sehr dichtes Sounddesign bei der Bahnhofs-Animation. Hier ist die Musik eventuell eine Nuance zu repetitiv im Vergleich zum spannenden visuellen Inhalt.
+
+**Konkrete Korrekturvorschläge:**
+*   **00:43 (Titel-Drop):** Die Musikspitze könnte 1-2 dB niedriger sein, um den Sprung vom Sprecher-Part nicht zu extrem wirken zu lassen (Schutz vor Ermüdung beim Kopfhörer-Hören).
+*   **02:12 (Wasser-Thema):** Das Plätschern des Mineralwassers ist sehr präsent. Hier könnte man die hohen Frequenzen des Wassergeräusches minimal absenken, damit sie nicht mit den Sibilanten (S-Lauten) des Sprechers konkurrieren.
+
+**Fazit:** Technisch einwandfrei, sehr sauberer Mix.

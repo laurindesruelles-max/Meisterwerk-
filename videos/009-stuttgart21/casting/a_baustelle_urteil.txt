@@ -1,0 +1,8 @@
+gemini-3-flash-preview
+A: **PREMIUM**. The deep, resonant mechanical hum and hydraulic whirring perfectly capture the immense scale and power of heavy machinery on a major site.
+
+B: **OK**. The high-pitched mechanical sounds feel more like small power tools or a workshop, lacking the industrial weight needed for a massive excavation.
+
+C: **OK**. This provides a decent general atmosphere, but the clattering sounds a bit generic and lacks the clean, high-fidelity focus of a premium production.
+
+BEST: A

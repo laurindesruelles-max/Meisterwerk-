@@ -1,0 +1,1930 @@
+[
+ {
+  "satz": "Das ist das Dach eines Bahnhofs. Achtundzwanzig Kelche aus weißem Beton, gegossen mitten in Stuttgart.",
+  "sek": 2.57,
+  "zeigt": "Kamera gleitet tief durch die unterirdische Halle zwischen weißen Kelchen, Licht fällt durch die Lichtaugen",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "teaser:dach",
+  "kapitel": 0,
+  "block": "h1",
+  "szene": "halle/hook"
+ },
+ {
+  "satz": "Unter der Erde.",
+  "sek": 6.0,
+  "zeigt": "Metallschild klappt auf: 28 KELCHE – weissbeton · unter der erde",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h1",
+  "szene": "plate"
+ },
+ {
+  "satz": "An dem dritten Juni zweitausenddreiundzwanzig fließt in den letzten dieser Kelche der Beton. Rund hundert Mischerladungen.",
+  "sek": 5.53,
+  "zeigt": "Laser brennt „3. JUNI 2023 · STUTTGART“ ins Metall, Funken an der Spitze; dazu: Nacht auf der Baustelle: der letzte Kelch, Betonpumpe mit Mast, Mischer, Beton steigt in der Schalung",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h2",
+  "szene": "laser"
+ },
+ {
+  "satz": "Damit stehen alle achtundzwanzig Kelche.",
+  "sek": 4.53,
+  "zeigt": "Metallschild klappt auf: ≈ 100 – mischerladungen",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h2",
+  "szene": "plate"
+ },
+ {
+  "satz": "Doch ein Zug hält hier nach aktuellem Plan erst im Dezember zweitausend31. Achteinhalb Jahre nach dem letzten Kelch.",
+  "sek": 7.89,
+  "zeigt": "Metallschild klappt auf: DEZ. 2031 – eröffnung (aktueller plan); dazu: Die leere Halle, Gleise ohne Zug, Kamera fährt langsam den Bahnsteig entlang",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:zug",
+  "kapitel": 0,
+  "block": "h3",
+  "szene": "plate"
+ },
+ {
+  "satz": "Die Kosten: erst zweieinhalb Milliarden Euro. Dann viereinhalb. Dann elf. Heute vierzehneinhalb Milliarden.",
+  "sek": 4.54,
+  "zeigt": "Balken: 2,5 – 4,5 – 11 – 14,5 Mrd. €; dazu: Balken 11 Milliarden; dazu: Glut-Balken 14,5 Milliarden",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h4",
+  "szene": "kosten/mo"
+ },
+ {
+  "satz": "Dann elf. Heute vierzehneinhalb Milliarden.",
+  "sek": 4.54,
+  "zeigt": "Grafik bleibt stehen, Glut-Akzent auf dem Ergebnis: Balken: 2,5 – 4,5 – 11 – 14,5 Mrd. €; dazu: Balken 11 Milliarden; dazu: Glut-Balken 14,5 Milliarden",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h4",
+  "szene": "kosten/mo"
+ },
+ {
+  "satz": "Wie baut man einen ganzen Hauptbahnhof unter eine Stadt, die auf einem der größten Mineralwasservorkommen Europas steht? Und warum fährt trotzdem noch kein Zug?",
+  "sek": 7.55,
+  "zeigt": "Pläne stapeln sich: 12 m tief, Mineralwasser, kein Zug – WIE?; dazu: Fragezeichen fällt, Laser graviert WIE?",
+  "animation": "Blaupausen-Stapel (`motion` stack)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:wie",
+  "kapitel": 0,
+  "block": "h5",
+  "szene": "fragen/mo"
+ },
+ {
+  "satz": "Wir bauen Stuttgart einundzwanzig nach.",
+  "sek": 2.85,
+  "zeigt": "Zeitraffer im Kessel: die Halle mit ihren Kelchen wächst unter dem Park, die Stadt ringsum bei Dämmerung",
+  "animation": "Zeitraffer-Aufbau",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h5",
+  "szene": "kessel/zeitraffer"
+ },
+ {
+  "satz": "Kelch für Kelch.",
+  "sek": 3.19,
+  "zeigt": "Laser brennt „KELCH FÜR KELCH“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h5",
+  "szene": "laser"
+ },
+ {
+  "satz": "Kelch für Kelch.",
+  "sek": 3.19,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „KELCH FÜR KELCH“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h5",
+  "szene": "laser"
+ },
+ {
+  "satz": "Stuttgart liegt in einem Kessel. Ringsum Hügel, in der Mitte die Innenstadt.",
+  "sek": 2.92,
+  "zeigt": "Echter Clip: Stuttgart am Abend, Schlossplatz; dazu: Match-Cut: Flug über den Talkessel, Hügel ringsum, Stadt in der Mitte, der alte Bahnhof mit Turm",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "101",
+  "szene": "183342/px"
+ },
+ {
+  "satz": "Und genau hier endet die Bahn.",
+  "sek": 4.39,
+  "zeigt": "Laser brennt „STUTTGART · TALKESSEL“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "101",
+  "szene": "laser"
+ },
+ {
+  "satz": "Der alte Hauptbahnhof ist ein Kopfbahnhof. Sechzehn Gleise, alle enden an einem Prellbock. Jeder Zug muss hinein und in der Gegenrichtung wieder hinaus.",
+  "sek": 6.16,
+  "zeigt": "Metallschild klappt auf: 16 GLEISE – kopfbahnhof; dazu: Gleisfeld des Kopfbahnhofs: 16 Gleise enden am Prellbock, ein Zug fährt ein und wieder rückwärts hinaus",
+  "animation": "Typenschild",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "102",
+  "szene": "plate"
+ },
+ {
+  "satz": "Sechzehn Gleise, alle enden an einem Prellbock. Jeder Zug muss hinein und in der Gegenrichtung wieder hinaus.",
+  "sek": 4.11,
+  "zeigt": "Linie zum Teil, Etikett „PRELLBOCK“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "102",
+  "szene": "call"
+ },
+ {
+  "satz": "Die Idee von Stuttgart einundzwanzig: Man dreht den Bahnhof um rund neunzig Grad und legt ihn unter die Erde.",
+  "sek": 4.83,
+  "zeigt": "Laser brennt „UM RUND 90° GEDREHT“ ins Metall, Funken an der Spitze; dazu: Geister-Bahnhof dreht sich um 90° und sinkt 12 m unter die Erde; dazu: Metallschild klappt auf: ≈ 12 m – unter der erde",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "103",
+  "szene": "laser"
+ },
+ {
+  "satz": "Rund zwölf Meter tief.",
+  "sek": 4.83,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „UM RUND 90° GEDREHT“ ins Metall, Funken an der Spitze; dazu: Geister-Bahnhof dreht sich um 90° und sinkt 12 m unter die Erde; dazu: Metallschild klappt auf: ≈ 12 m – unter der erde",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "103",
+  "szene": "laser"
+ },
+ {
+  "satz": "Aus dem Kopfbahnhof wird ein Durchgangsbahnhof. Die Züge fahren auf der einen Seite hinein und auf der anderen wieder hinaus.",
+  "sek": 3.02,
+  "zeigt": "Laser brennt „DURCHGANGSBAHNHOF“ ins Metall, Funken an der Spitze; dazu: Boden wird durchsichtig: Züge fahren durch den Tiefbahnhof hindurch und in Tunnel unter den Hügeln",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "104",
+  "szene": "laser"
+ },
+ {
+  "satz": "Aus dem Kopfbahnhof wird ein Durchgangsbahnhof. Die Züge fahren auf der einen Seite hinein und auf der anderen wieder hinaus.",
+  "sek": 3.02,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „DURCHGANGSBAHNHOF“ ins Metall, Funken an der Spitze; dazu: Boden wird durchsichtig: Züge fahren durch den Tiefbahnhof hindurch und in Tunnel unter den Hügeln",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "104",
+  "szene": "laser"
+ },
+ {
+  "satz": "In Tunneln unter den Hügeln.",
+  "sek": 4.03,
+  "zeigt": "Linie zum Teil, Etikett „TUNNEL UNTER DEN HÜGELN“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "104",
+  "szene": "call"
+ },
+ {
+  "satz": "Und oben werden rund hundert Hektar frei. Das alte Gleisfeld wird zur Stadt. Für einen ganz neuen Stadtteil.",
+  "sek": 7.27,
+  "zeigt": "Metallschild klappt auf: ≈ 100 HEKTAR – werden frei; dazu: Das alte Gleisfeld verblasst, an seiner Stelle wachsen Häuserblocks",
+  "animation": "Typenschild",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "105",
+  "szene": "plate"
+ },
+ {
+  "satz": "Nur: Der neue Bahnhof hat bloß acht Gleise statt sechzehn. Halb so viele. Kann das überhaupt funktionieren?",
+  "sek": 7.97,
+  "zeigt": "Glut-Balken Durchgangsbahnhof 8; dazu: Balken: Kopfbahnhof 16 Gleise, Durchgangsbahnhof 8 Gleise",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:gleise",
+  "kapitel": 1,
+  "block": "106",
+  "szene": "2d"
+ },
+ {
+  "satz": "Die Antwort steckt nicht im Bahnhof, sondern davor. Der Engpass sind die Gleise, die in den Bahnhof hineinführen.",
+  "sek": 4.95,
+  "zeigt": "Linie zum Teil, Etikett „ZULAUFGLEISE“ klappt auf; dazu: Die Zulaufgleise vor dem Bahnhof leuchten auf: erst 5, dann 8; dazu: Balken: Zulaufgleise bisher 5, künftig 8; dazu: Stahl-Balken bisher 5; dazu: Glut-Balken künftig 8",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:gleise",
+  "kapitel": 1,
+  "block": "107",
+  "szene": "call"
+ },
+ {
+  "satz": "Bisher fünf. Künftig acht. Künftig acht.",
+  "sek": 4.95,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „ZULAUFGLEISE“ klappt auf; dazu: Die Zulaufgleise vor dem Bahnhof leuchten auf: erst 5, dann 8; dazu: Balken: Zulaufgleise bisher 5, künftig 8; dazu: Stahl-Balken bisher 5; dazu: Glut-Balken künftig 8",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "107",
+  "szene": "call"
+ },
+ {
+  "satz": "Doch bevor auch nur ein Gleis liegt, muss eine riesige Grube in den Kessel.",
+  "sek": 3.75,
+  "zeigt": "Laser brennt „BAUGRUBE“ ins Metall, Funken an der Spitze; dazu: Eine riesige Baugrube mitten im Kessel, Wasser glänzt am Grund",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:schatz",
+  "kapitel": 1,
+  "block": "108",
+  "szene": "laser"
+ },
+ {
+  "satz": "Und genau hier liegt ein Schatz, den niemand anrühren darf.",
+  "sek": 3.75,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „BAUGRUBE“ ins Metall, Funken an der Spitze; dazu: Eine riesige Baugrube mitten im Kessel, Wasser glänzt am Grund",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "108",
+  "szene": "laser"
+ },
+ {
+  "satz": "Und genau hier liegt ein Schatz, den niemand anrühren darf.",
+  "sek": 4.6,
+  "zeigt": "Linie zum Teil, Etikett „GRUNDWASSER“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "108",
+  "szene": "call"
+ },
+ {
+  "satz": "Unter Stuttgart fließt Mineralwasser. Rund vierundvierzig Millionen Liter an dem Tag. Nach Budapest das zweitgrößte Vorkommen in Europa.",
+  "sek": 4.58,
+  "zeigt": "Echter Clip: Quellwasser fließt aus einem Rohr; dazu: Match-Cut in den Untergrund: Schnitt durch die Schichten, eine blau leuchtende Mineralwasserschicht fließt; dazu: Metallschild klappt auf: ≈ 44 MIO. LITER – mineralwasser pro tag; dazu: Linie zum Teil, Etikett „MINERALWASSER“ klappt auf",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:schatz",
+  "kapitel": 2,
+  "block": "201",
+  "szene": "2969/px"
+ },
+ {
+  "satz": "Nach Budapest das zweitgrößte Vorkommen in Europa. Nach Budapest das zweitgrößte Vorkommen in Europa.",
+  "sek": 4.58,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Echter Clip: Quellwasser fließt aus einem Rohr; dazu: Match-Cut in den Untergrund: Schnitt durch die Schichten, eine blau leuchtende Mineralwasserschicht fließt; dazu: Metallschild klappt auf: ≈ 44 MIO. LITER – mineralwasser pro tag; dazu: Linie zum Teil, Etikett „MINERALWASSER“ klappt auf",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "201",
+  "szene": "2969/px"
+ },
+ {
+  "satz": "Neunzehn Mineralquellen und Brunnen, dreizehn davon staatlich anerkannte Heilquellen. Und die Baugrube für den Bahnhof liegt im Heilquellenschutzgebiet.",
+  "sek": 4.68,
+  "zeigt": "Karte: Stuttgart, Bad Cannstatt, Hauptbahnhof – Heilquellenschutzgebiet; dazu: Messpunkte Hauptbahnhof und Bad Cannstatt; dazu: Quellen steigen als blaue Fäden durch die Schichten nach oben, darüber die Baugrube; dazu: Metallschild klappt auf: 13 – anerkannte heilquellen",
+  "animation": "Laser-Karte (`motion` map)",
+  "inhalt": [
+   "erklaerung",
+   "ort",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "202",
+  "szene": "quellen/mo"
+ },
+ {
+  "satz": "Und die Baugrube für den Bahnhof liegt im Heilquellenschutzgebiet. Und die Baugrube für den Bahnhof liegt im Heilquellenschutzgebiet.",
+  "sek": 4.68,
+  "zeigt": "Grafik bleibt stehen, Glut-Akzent auf dem Ergebnis: Karte: Stuttgart, Bad Cannstatt, Hauptbahnhof – Heilquellenschutzgebiet; dazu: Messpunkte Hauptbahnhof und Bad Cannstatt; dazu: Quellen steigen als blaue Fäden durch die Schichten nach oben, darüber die Baugrube; dazu: Metallschild klappt auf: 13 – anerkannte heilquellen",
+  "animation": "Laser-Karte (`motion` map)",
+  "inhalt": [
+   "erklaerung",
+   "ort",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "202",
+  "szene": "quellen/mo"
+ },
+ {
+  "satz": "Wer hier gräbt, trifft auf Grundwasser. Pumpt man es einfach ab, fehlt der Gegendruck auf die Mineralwasserschicht darunter.",
+  "sek": 3.36,
+  "zeigt": "Linie zum Teil, Etikett „PUMPE“ klappt auf; dazu: Pumpe senkt das Grundwasser, von unten drücken orange Pfeile aus der Mineralwasserschicht nach oben",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "203",
+  "szene": "call"
+ },
+ {
+  "satz": "Wer hier gräbt, trifft auf Grundwasser. Pumpt man es einfach ab, fehlt der Gegendruck auf die Mineralwasserschicht darunter.",
+  "sek": 3.36,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „PUMPE“ klappt auf; dazu: Pumpe senkt das Grundwasser, von unten drücken orange Pfeile aus der Mineralwasserschicht nach oben",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "203",
+  "szene": "call"
+ },
+ {
+  "satz": "Dann könnte das Mineralwasser nach oben drängen, mit Folgen für die Quellen.",
+  "sek": 5.5,
+  "zeigt": "Linie zum Teil, Etikett „DRUCK VON UNTEN“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "203",
+  "szene": "call"
+ },
+ {
+  "satz": "Die Lösung zieht sich über die ganze Stadt. Blaue Rohre, meist viereinhalb Meter hoch auf Stelzen.",
+  "sek": 4.61,
+  "zeigt": "Laser brennt „17 KM LEITUNGEN“ ins Metall, Funken an der Spitze; dazu: Blaue Rohre auf Stelzen ziehen sich über Straßen und zwischen Häusern durch die Stadt; dazu: Metallschild klappt auf: 4,5 m – auf stelzen (meist)",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "204",
+  "szene": "laser"
+ },
+ {
+  "satz": "Insgesamt siebzehn Kilometer Leitungen.",
+  "sek": 4.61,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „17 KM LEITUNGEN“ ins Metall, Funken an der Spitze; dazu: Blaue Rohre auf Stelzen ziehen sich über Straßen und zwischen Häusern durch die Stadt; dazu: Metallschild klappt auf: 4,5 m – auf stelzen (meist)",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "204",
+  "szene": "laser"
+ },
+ {
+  "satz": "Das Wasser aus den Baugruben wird abgepumpt, gereinigt und über Brunnen an anderer Stelle wieder in den Boden gedrückt. So bleibt der Druck im Untergrund gleich. So bleibt der Druck im Untergrund gleich.",
+  "sek": 6.92,
+  "zeigt": "Ablauf: Abpumpen, Reinigen, Brunnen, zurück in den Boden; dazu: Zahnrad wandert, Fortschrittsbalken; dazu: Schnitt: Wasser wird aus der Grube gepumpt, fließt durch Rohre und wird über Brunnen wieder eingeleitet",
+  "animation": "Fertigungsablauf 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "205",
+  "szene": "kreislauf/mo"
+ },
+ {
+  "satz": "So bleibt der Druck im Untergrund gleich.",
+  "sek": 2.96,
+  "zeigt": "Linie zum Teil, Etikett „BRUNNEN“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "205",
+  "szene": "call"
+ },
+ {
+  "satz": "Erwartet hatte man zuerst rund drei Millionen Kubikmeter. Nach neuen Bohrungen waren es rund sechs Komma acht Millionen.",
+  "sek": 4.38,
+  "zeigt": "Balken: erwartet 3 Mio. m³, später 6,8 Mio. m³",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "206",
+  "szene": "wasser/mo"
+ },
+ {
+  "satz": "Mehr als doppelt so viel.",
+  "sek": 5.36,
+  "zeigt": "Glut-Balken 6,8 Mio. Kubikmeter",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "206",
+  "szene": "2d"
+ },
+ {
+  "satz": "Jahrelang prägen die blauen Rohre das Stadtbild.",
+  "sek": 3.4,
+  "zeigt": "Die blauen Rohre von der anderen Seite, Kamera taucht über die Hügel ab",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:problem",
+  "kapitel": 2,
+  "block": "207",
+  "szene": "kessel/rohre2"
+ },
+ {
+  "satz": "Inzwischen verschwinden sie wieder.",
+  "sek": 3.4,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Die blauen Rohre von der anderen Seite, Kamera taucht über die Hügel ab",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "207",
+  "szene": "kessel/rohre2"
+ },
+ {
+  "satz": "Aber unter den Hügeln wartet ein noch heimtückischeres Problem.",
+  "sek": 5.55,
+  "zeigt": "Laser brennt „UNTER DEN HÜGELN …“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "207",
+  "szene": "laser"
+ },
+ {
+  "satz": "Die Züge sollen den Kessel durch Tunnel verlassen. Rund neunundfünfzig Kilometer Tunnelröhren, davon rund einundfünfzig unter dem Stuttgarter Talkessel.",
+  "sek": 5.99,
+  "zeigt": "Metallschild klappt auf: ≈ 59 KM – tunnelröhren; dazu: Der Boden wird durchsichtig: ein Netz aus orange leuchtenden Tunnelröhren unter Hügeln und Stadt",
+  "animation": "Typenschild",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:problem",
+  "kapitel": 3,
+  "block": "301",
+  "szene": "plate"
+ },
+ {
+  "satz": "Rund neunundfünfzig Kilometer Tunnelröhren, davon rund einundfünfzig unter dem Stuttgarter Talkessel.",
+  "sek": 3.67,
+  "zeigt": "Laser brennt „≈ 51 KM IM TALKESSEL“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "301",
+  "szene": "laser"
+ },
+ {
+  "satz": "Der längste ist der Fildertunnel: neuneinhalb Kilometer, hinauf auf die Filderebene zum Flughafen. Mehr als hundertfünfzig Meter Höhenunterschied.",
+  "sek": 4.26,
+  "zeigt": "Karte: Hauptbahnhof – Fildertunnel – Flughafen; dazu: Laserlinie zum Flughafen",
+  "animation": "Laser-Karte (`motion` map)",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "302",
+  "szene": "filder/mo"
+ },
+ {
+  "satz": "Mehr als hundertfünfzig Meter Höhenunterschied.",
+  "sek": 5.21,
+  "zeigt": "Längsschnitt: der Fildertunnel steigt 9,5 km lang durch die Schichten bis auf die Filderebene; dazu: Metallschild klappt auf: > 150 m – höhenunterschied",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "302",
+  "szene": "tbm/profil"
+ },
+ {
+  "satz": "Der Lohn: Vom Hauptbahnhof zum Flughafen soll ein Zug künftig rund acht Minuten brauchen. Heute sind es rund siebenundzwanzig.",
+  "sek": 8.55,
+  "zeigt": "Glut-Balken künftig 8 Minuten; dazu: Balken: Hbf – Flughafen heute rund 27 Minuten, künftig rund 8",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "302b",
+  "szene": "2d"
+ },
+ {
+  "satz": "Gegraben wird er von einer Tunnelbohrmaschine namens Suse.",
+  "sek": 2.97,
+  "zeigt": "Die Tunnelbohrmaschine im Fels, Bohrkopf dreht sich, eine Figur davor zum Größenvergleich",
+  "animation": "Größenvergleich",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "303",
+  "szene": "tbm/tbm"
+ },
+ {
+  "satz": "Zehn Komma acht Meter Durchmesser, rund hundertzwanzig Meter lang, rund zweitausend Tonnen schwer.",
+  "sek": 6.92,
+  "zeigt": "Laser brennt „TUNNELBOHRMASCHINE „SUSE““ ins Metall, Funken an der Spitze; dazu: Metallschild klappt auf: 10,8 m – durchmesser · ≈ 2.000 t",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "303",
+  "szene": "laser"
+ },
+ {
+  "satz": "Unten an dem Hauptbahnhof passiert etwas Ungewöhnliches. Suse wird in einer Felshöhle zerlegt, gewendet und wieder zusammengebaut.",
+  "sek": 4.96,
+  "zeigt": "In einer Felshöhle: die Maschine wird zerlegt, Teile drehen sich um 180° und setzen sich wieder zusammen",
+  "animation": "Explosionsansicht",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "304",
+  "szene": "tbm/wenden"
+ },
+ {
+  "satz": "Dann bohrt sie in der zweiten Röhre zurück.",
+  "sek": 4.25,
+  "zeigt": "Laser brennt „ZERLEGT · GEWENDET“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "304",
+  "szene": "laser"
+ },
+ {
+  "satz": "Die letzten drei Komma vier Kilometer.",
+  "sek": 4.96,
+  "zeigt": "Metallschild klappt auf: 3,4 KM – zurück in der 2. röhre",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "304",
+  "szene": "plate"
+ },
+ {
+  "satz": "Doch im Berg wartet ein Gestein mit einer gefährlichen Eigenschaft:",
+  "sek": 3.02,
+  "zeigt": "Makro: graues Gestein, ein Wassertropfen trifft es – die Oberfläche wird weiß",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "305",
+  "szene": "unter/anhydrit"
+ },
+ {
+  "satz": "Anhydrit. Trocken ist er harmlos.",
+  "sek": 3.23,
+  "zeigt": "Laser brennt „ANHYDRIT“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "305",
+  "szene": "laser"
+ },
+ {
+  "satz": "Aber sobald Wasser an ihn kommt, wird er zu Gips.",
+  "sek": 3.83,
+  "zeigt": "Linie zum Teil, Etikett „WASSER → GIPS“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "305",
+  "szene": "call"
+ },
+ {
+  "satz": "Und dabei quillt er auf. Um bis zu sechzig Prozent. Mit einer Kraft, die Tunnelsohlen anheben und Beton zerbrechen kann.",
+  "sek": 5.41,
+  "zeigt": "Metallschild klappt auf: BIS + 60 % – volumen; dazu: Schnitt: das Gestein unter der Tunnelsohle quillt auf, hebt den Boden an, Risse glühen orange",
+  "animation": "Typenschild",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "306",
+  "szene": "plate"
+ },
+ {
+  "satz": "Um bis zu sechzig Prozent. Mit einer Kraft, die Tunnelsohlen anheben und Beton zerbrechen kann.",
+  "sek": 3.61,
+  "zeigt": "Linie zum Teil, Etikett „SOHLE HEBT SICH“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "306",
+  "szene": "call"
+ },
+ {
+  "satz": "Also muss das Wasser draußen bleiben. Im Fildertunnel sperren Dammringe aus Beton das Wasser ab, damit es nicht an dem Tunnel entlang in den Anhydrit läuft.",
+  "sek": 5.46,
+  "zeigt": "Laser brennt „FILDERTUNNEL“ ins Metall, Funken an der Spitze; dazu: Tunnel im Schnitt: Wasser fließt außen entlang, ein Ring aus Beton sperrt es ab",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "307",
+  "szene": "laser"
+ },
+ {
+  "satz": "Im Fildertunnel sperren Dammringe aus Beton das Wasser ab, damit es nicht an dem Tunnel entlang in den Anhydrit läuft.",
+  "sek": 3.64,
+  "zeigt": "Linie zum Teil, Etikett „DAMMRING“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "307",
+  "szene": "call"
+ },
+ {
+  "satz": "Und im Feuerbacher Tunnel bekommt die Röhre eine Knautschzone unter der Sohle. Wenn das Gestein doch drückt, gibt erst diese Schicht nach.",
+  "sek": 4.4,
+  "zeigt": "Laser brennt „FEUERBACHER TUNNEL“ ins Metall, Funken an der Spitze; dazu: Tunnel im Schnitt: unter der Sohle eine weiche Schicht, die zusammengedrückt wird, die Röhre bleibt heil",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "308",
+  "szene": "laser"
+ },
+ {
+  "satz": "Wenn das Gestein doch drückt, gibt erst diese Schicht nach.",
+  "sek": 3.6,
+  "zeigt": "Linie zum Teil, Etikett „KNAUTSCHZONE“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "308",
+  "szene": "call"
+ },
+ {
+  "satz": "Bis Oktober zweitausendzweiundzwanzig sind alle Tunnel im Talkessel gegraben. Neun Jahre Tunnelbau.",
+  "sek": 6.03,
+  "zeigt": "Typenschild TUNNEL IM KESSEL dreht sich: GEGRABEN – OKT. 2022; dazu: Schild dreht sich, GEGRABEN OKT. 2022",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "309",
+  "szene": "tunnel/mo"
+ },
+ {
+  "satz": "Parallel dazu wächst das Herzstück:",
+  "sek": 3.35,
+  "zeigt": "Zeitraffer in der Baugrube: Kelche wachsen in einer Reihe",
+  "animation": "Zeitraffer-Aufbau",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "309",
+  "szene": "halle/bau"
+ },
+ {
+  "satz": "die Halle.",
+  "sek": 4.02,
+  "zeigt": "Laser brennt „DIE HALLE“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "309",
+  "szene": "laser"
+ },
+ {
+  "satz": "Gewonnen hat den Wettbewerb neunzehnhundertsiebenundneunzig der Architekt Christoph Ingenhoven. Mit einem Dach, wie es kein anderer Bahnhof hat. Mit einem Dach, wie es kein anderer Bahnhof hat.",
+  "sek": 6.08,
+  "zeigt": "Blaupausen: Wettbewerb 1997, Christoph Ingenhoven, Schalendach; dazu: Blaupause SCHALENDACH, FREI OTTO; dazu: Von oben: der Park über der Halle, die Lichtaugen wölben sich aus dem Rasen",
+  "animation": "Blaupausen-Stapel (`motion` stack)",
+  "inhalt": [
+   "erklaerung",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "401",
+  "szene": "wettbewerb/mo"
+ },
+ {
+  "satz": "Mit einem Dach, wie es kein anderer Bahnhof hat.",
+  "sek": 2.61,
+  "zeigt": "Linie zum Teil, Etikett „LICHTAUGEN“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "401",
+  "szene": "call"
+ },
+ {
+  "satz": "Bei der Form hilft Frei Otto, Pionier des Leichtbaus und einer der Köpfe hinter dem Münchner Olympiadach.",
+  "sek": 3.5,
+  "zeigt": "Laser brennt „FREI OTTO · SEIFENHAUT“ ins Metall, Funken an der Spitze; dazu: Studio: eine hauchdünne Seifenhaut spannt sich zwischen Ring und Stütze und bildet die Kelchform",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "402",
+  "szene": "laser"
+ },
+ {
+  "satz": "Mit Modellen aus Seifenhaut sucht er eine Form, die mit möglichst wenig Material trägt.",
+  "sek": 3.5,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „FREI OTTO · SEIFENHAUT“ ins Metall, Funken an der Spitze; dazu: Studio: eine hauchdünne Seifenhaut spannt sich zwischen Ring und Stütze und bildet die Kelchform",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "402",
+  "szene": "laser"
+ },
+ {
+  "satz": "Mit Modellen aus Seifenhaut sucht er eine Form, die mit möglichst wenig Material trägt.",
+  "sek": 4.66,
+  "zeigt": "Linie zum Teil, Etikett „MINIMALFLÄCHE“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "402",
+  "szene": "call"
+ },
+ {
+  "satz": "Das Ergebnis: Achtundzwanzig Kelche. Jeder rund zweiund30 Meter breit und bis zu zwölf Meter hoch.",
+  "sek": 6.86,
+  "zeigt": "Metallschild klappt auf: 28 KELCHE – je ≈ 32 m breit; dazu: 28 Kelche wachsen Reihe für Reihe aus dem Boden und schließen sich oben zur Schale",
+  "animation": "Typenschild",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "403",
+  "szene": "plate"
+ },
+ {
+  "satz": "Oben laufen sie zu einer durchgehenden Schale zusammen.",
+  "sek": 4.2,
+  "zeigt": "Metallschild klappt auf: BIS 12 m – hoch",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "403",
+  "szene": "plate"
+ },
+ {
+  "satz": "Zwischen den Kelchen ist diese Schale nur vierzig Zentimeter dick. Bei rund fünfund30 Metern Spannweite. Das ist weniger als ein Achtzigstel.",
+  "sek": 7.13,
+  "zeigt": "Metallschild klappt auf: 40 cm – schale zwischen den kelchen; dazu: Schnitt durch die Schale zwischen zwei Kelchen, Figur zum Größenvergleich, die Schale ist dünn",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "404",
+  "szene": "plate"
+ },
+ {
+  "satz": "Im Verhältnis nur wenig dicker als eine Eierschale.",
+  "sek": 5.83,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: ≈ 35 m SPANNWEITE",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "404",
+  "szene": "dim"
+ },
+ {
+  "satz": "Und in siebenundzwanzig der achtundzwanzig Kelche sitzt ein Lichtauge.",
+  "sek": 3.33,
+  "zeigt": "Linie zum Teil, Etikett „LICHTAUGE“ klappt auf; dazu: Blick nach oben ins Lichtauge, Lichtstrahlen fallen 12 m tief auf die Gleise",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "405",
+  "szene": "call"
+ },
+ {
+  "satz": "Ein Glasdach mit bis zu einundzwanzig Metern Durchmesser.",
+  "sek": 3.33,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „LICHTAUGE“ klappt auf; dazu: Blick nach oben ins Lichtauge, Lichtstrahlen fallen 12 m tief auf die Gleise",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "405",
+  "szene": "call"
+ },
+ {
+  "satz": "Durch sie fällt Tageslicht zwölf Meter tief auf die Gleise.",
+  "sek": 5.45,
+  "zeigt": "Metallschild klappt auf: BIS 21 m – durchmesser",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "405",
+  "szene": "plate"
+ },
+ {
+  "satz": "Die Halle braucht weder Heizung noch Klimaanlage. Aus den Tunneln strömt das ganze Jahr rund fünfzehn Grad warme Luft.",
+  "sek": 5.08,
+  "zeigt": "Metallschild klappt auf: ≈ 15 °C – luft aus den tunneln; dazu: Aus dem Tunnelmund strömt warme Luft (orange Pfeile) in die Halle",
+  "animation": "Typenschild",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "405b",
+  "szene": "plate"
+ },
+ {
+  "satz": "Im Winter wärmt sie, im Sommer kühlt sie.",
+  "sek": 5.08,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Metallschild klappt auf: ≈ 15 °C – luft aus den tunneln; dazu: Aus dem Tunnelmund strömt warme Luft (orange Pfeile) in die Halle",
+  "animation": "Typenschild",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "405b",
+  "szene": "plate"
+ },
+ {
+  "satz": "Aber wie gießt man so eine Form? Es gibt keine einzige gerade Fläche.",
+  "sek": 5.89,
+  "zeigt": "Ein einzelner weißer Kelch dreht sich im dunklen Studio, keine gerade Fläche",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:giessen",
+  "kapitel": 4,
+  "block": "406",
+  "szene": "kelch/form"
+ },
+ {
+  "satz": "Und der Beton soll an dem Ende weiß und makellos glatt sein.",
+  "sek": 5.89,
+  "zeigt": "Laser brennt „KEINE GERADE FLÄCHE“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "406",
+  "szene": "laser"
+ },
+ {
+  "satz": "Die Antwort ist Holz. Jede Schalung wird von einem Roboter mit acht Achsen aus Brettsperrholz gefräst. Millimetergenau.",
+  "sek": 3.73,
+  "zeigt": "Echter Clip: Fräse arbeitet sich durch Holz; dazu: Match-Cut: ein Roboterarm fräst einen gekrümmten Holzkörper, Späne fliegen",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:giessen",
+  "kapitel": 5,
+  "block": "501",
+  "szene": "38246/px"
+ },
+ {
+  "satz": "Millimetergenau.",
+  "sek": 4.56,
+  "zeigt": "Laser brennt „8-ACHS-ROBOTER · HOLZ“ ins Metall, Funken an der Spitze; dazu: Linie zum Teil, Etikett „BRETTSPERRHOLZ“ klappt auf",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "501",
+  "szene": "laser"
+ },
+ {
+  "satz": "Mehr als achtzig große Schalungskörper ergeben zusammen die Form eines einzigen Kelchs. Über tausend Quadratmeter Schalung. Über tausend Quadratmeter Schalung.",
+  "sek": 8.28,
+  "zeigt": "Metallschild klappt auf: > 80 – schalungskörper je kelch; dazu: Explosionsansicht rückwärts: viele Holzkörper fliegen zusammen und bilden die Kelch-Schalung; dazu: Metallschild klappt auf: > 1.000 m² – schalung je kelch",
+  "animation": "Typenschild",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "502",
+  "szene": "plate"
+ },
+ {
+  "satz": "Hinein kommt der Stahl. Bis zu dreihundertfünfzig Tonnen pro Kelch. Rund zweiunddreißigtausend Stäbe, in rund elftausend verschiedenen Formen.",
+  "sek": 4.41,
+  "zeigt": "Echter Clip: Bewehrungsstahl und Beton auf einer Baustelle; dazu: In der Schalung wächst ein dichtes Geflecht aus orangen Stahlstäben",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "503",
+  "szene": "135892/px"
+ },
+ {
+  "satz": "Jeder einzelne gebogen nach Plan.",
+  "sek": 8.19,
+  "zeigt": "Metallschild klappt auf: BIS 350 t – stahl je kelch; dazu: Metallschild klappt auf: ≈ 32.000 – stäbe · ≈ 11.000 formen",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "503",
+  "szene": "plate"
+ },
+ {
+  "satz": "Dann der Beton: bis zu achthundert Kubikmeter. Gegossen in drei Abschnitten, vom Fuß bis zum Ring. Allein ein Abschnitt läuft über zehn Stunden an dem Stück. Allein ein Abschnitt läuft über zehn Stunden an dem Stück.",
+  "sek": 7.33,
+  "zeigt": "Metallschild klappt auf: BIS 800 m³ – beton je kelch; dazu: Echter Clip: Betonpumpe auf einer Baustelle von oben; dazu: Match-Cut: Beton steigt in drei Abschnitten in der Schalung, der Pumpenmast schwenkt",
+  "animation": "Typenschild",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "504",
+  "szene": "plate"
+ },
+ {
+  "satz": "Allein ein Abschnitt läuft über zehn Stunden an dem Stück.",
+  "sek": 3.14,
+  "zeigt": "Laser brennt „3 ABSCHNITTE“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "504",
+  "szene": "laser"
+ },
+ {
+  "satz": "Rund fünf Monate dauert ein Kelch. Drei entstehen gleichzeitig. Der erste wird im Oktober zweitausendachtzehn betoniert, der letzte im Juni zweitausenddreiundzwanzig.",
+  "sek": 5.13,
+  "zeigt": "Raster: 28 Kelche füllen sich; dazu: Zähler erreicht 28",
+  "animation": "Takt-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "505",
+  "szene": "kelche/mo"
+ },
+ {
+  "satz": "Der erste wird im Oktober zweitausendachtzehn betoniert, der letzte im Juni zweitausenddreiundzwanzig.",
+  "sek": 3.14,
+  "zeigt": "Zeitraffer: drei Kelche wachsen gleichzeitig nebeneinander",
+  "animation": "Zeitraffer-Aufbau",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "505",
+  "szene": "halle/drei"
+ },
+ {
+  "satz": "Der erste wird im Oktober zweitausendachtzehn betoniert, der letzte im Juni zweitausenddreiundzwanzig.",
+  "sek": 3.14,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Zeitraffer: drei Kelche wachsen gleichzeitig nebeneinander",
+  "animation": "Zeitraffer-Aufbau",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "505",
+  "szene": "halle/drei"
+ },
+ {
+  "satz": "Ein Detail überrascht: Schon zweitausendneun steigt Frei Otto aus dem Projekt aus. Er hat Sicherheitsbedenken wegen des Stuttgarter Baugrunds und fordert zweitausendzehn sogar einen Baustopp.",
+  "sek": 7.21,
+  "zeigt": "Typenschild FREI OTTO dreht sich: AUSSTIEG 2009; dazu: Schild dreht sich, AUSSTIEG 2009",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "506",
+  "szene": "otto/mo"
+ },
+ {
+  "satz": "Ingenhoven weist die Warnungen zurück.",
+  "sek": 2.88,
+  "zeigt": "Ein Kelch steht auf Schichten aus Gestein, die Schichten darunter leuchten unruhig",
+  "animation": "Fehler-Szenario",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "506",
+  "szene": "kelch/boden"
+ },
+ {
+  "satz": "Ingenhoven weist die Warnungen zurück.",
+  "sek": 4.33,
+  "zeigt": "Linie zum Teil, Etikett „BAUGRUND“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "506",
+  "szene": "call"
+ },
+ {
+  "satz": "Doch das Dach steht. Seit zweitausenddreiundzwanzig.",
+  "sek": 3.78,
+  "zeigt": "Laser brennt „DAS DACH STEHT · SEIT 2023“ ins Metall, Funken an der Spitze; dazu: Der fertige Park mit den gewölbten Lichtaugen in der Dämmerung",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "gefuehl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:woran",
+  "kapitel": 5,
+  "block": "507",
+  "szene": "laser"
+ },
+ {
+  "satz": "Und trotzdem ist der Bahnhof bis heute nicht fertig.",
+  "sek": 3.78,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „DAS DACH STEHT · SEIT 2023“ ins Metall, Funken an der Spitze; dazu: Der fertige Park mit den gewölbten Lichtaugen in der Dämmerung",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "gefuehl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "507",
+  "szene": "laser"
+ },
+ {
+  "satz": "Woran liegt es dann?",
+  "sek": 3.78,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „DAS DACH STEHT · SEIT 2023“ ins Metall, Funken an der Spitze; dazu: Der fertige Park mit den gewölbten Lichtaugen in der Dämmerung",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "gefuehl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "507",
+  "szene": "laser"
+ },
+ {
+  "satz": "Ein Teil der Antwort liegt im Boden der Halle selbst.",
+  "sek": 3.23,
+  "zeigt": "Tief über den Gleisen: sie fallen sichtbar zum anderen Ende der Halle ab",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:woran",
+  "kapitel": 6,
+  "block": "601",
+  "szene": "halle/gleise"
+ },
+ {
+  "satz": "Die Gleise liegen nicht waagerecht. Sie fallen von einem Ende zum anderen ab.",
+  "sek": 4.84,
+  "zeigt": "Linie zum Teil, Etikett „GEFÄLLE“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "601",
+  "szene": "call"
+ },
+ {
+  "satz": "Rund fünfzehn Promille Gefälle. Auf einem Bahnsteig von vierhundertzwanzig Metern sind das über sechs Meter Höhenunterschied.",
+  "sek": 5.98,
+  "zeigt": "Metallschild klappt auf: ≈ 15 ‰ – gefälle; dazu: Seitenschnitt: Bahnsteig mit Gefälle, am tiefen Ende ein zweistöckiges Haus als Vergleich, waagerechte Geisterlinie",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "602",
+  "szene": "plate"
+ },
+ {
+  "satz": "So hoch wie ein zweistöckiges Haus.",
+  "sek": 4.89,
+  "zeigt": "Metallschild klappt auf: > 6 m – auf 420 m bahnsteig",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "602",
+  "szene": "plate"
+ },
+ {
+  "satz": "Die Eisenbahn-Bau- und Betriebsordnung sieht für Bahnhofsgleise eigentlich höchstens zweieinhalb Promille vor. Kritiker warnen vor Zügen, die wegrollen könnten.",
+  "sek": 6.29,
+  "zeigt": "Balken: vorgesehen 2,5 ‰, Stuttgart 21 rund 15 ‰; dazu: Glut-Balken rund 15 Promille",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "603",
+  "szene": "promille/mo"
+ },
+ {
+  "satz": "Das Eisenbahn-Bundesamt hat die Neigung trotzdem genehmigt.",
+  "sek": 4.89,
+  "zeigt": "Ein Geister-Wagen rollt langsam das Gefälle hinab",
+  "animation": "Physik-Simulation",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "603",
+  "szene": "halle/rollen"
+ },
+ {
+  "satz": "Das Eisenbahn-Bundesamt hat die Neigung trotzdem genehmigt.",
+  "sek": 2.8,
+  "zeigt": "Laser brennt „GENEHMIGT (EBA)“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "603",
+  "szene": "laser"
+ },
+ {
+  "satz": "Und Streit gab es bei diesem Projekt um fast alles. An dem dreißigsten September zweitausendzehn eskaliert im Schlossgarten ein Polizeieinsatz gegen Demonstranten.",
+  "sek": 4.63,
+  "zeigt": "Karte: Schlossgarten, 30.09.2010; dazu: Messpunkt Schlossgarten leuchtet; dazu: Laser graviert 30. SEPTEMBER 2010; dazu: Der Schlossgarten mit alten Bäumen neben dem Bahnhof in der Dämmerung",
+  "animation": "Laser-Karte (`motion` map)",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "604",
+  "szene": "schlossgarten/mo"
+ },
+ {
+  "satz": "Mit Wasserwerfern und laut Innenministerium rund hundertsechzig Verletzten. Das Verwaltungsgericht erklärt den Einsatz später für rechtswidrig.",
+  "sek": 4.63,
+  "zeigt": "Grafik bleibt stehen, Glut-Akzent auf dem Ergebnis: Karte: Schlossgarten, 30.09.2010; dazu: Messpunkt Schlossgarten leuchtet; dazu: Laser graviert 30. SEPTEMBER 2010; dazu: Der Schlossgarten mit alten Bäumen neben dem Bahnhof in der Dämmerung",
+  "animation": "Laser-Karte (`motion` map)",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "604",
+  "szene": "schlossgarten/mo"
+ },
+ {
+  "satz": "Das Verwaltungsgericht erklärt den Einsatz später für rechtswidrig.",
+  "sek": 4.62,
+  "zeigt": "Laser brennt „SCHLOSSGARTEN“ ins Metall, Funken an der Spitze; dazu: Typenschild POLIZEIEINSATZ 30.09.2010 dreht sich: RECHTSWIDRIG (VG STUTTGART, 2015); dazu: Rückseite RECHTSWIDRIG glüht",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "604",
+  "szene": "laser"
+ },
+ {
+  "satz": "Das Verwaltungsgericht erklärt den Einsatz später für rechtswidrig.",
+  "sek": 4.62,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „SCHLOSSGARTEN“ ins Metall, Funken an der Spitze; dazu: Typenschild POLIZEIEINSATZ 30.09.2010 dreht sich: RECHTSWIDRIG (VG STUTTGART, 2015); dazu: Rückseite RECHTSWIDRIG glüht",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "604",
+  "szene": "laser"
+ },
+ {
+  "satz": "Gut ein Jahr später stimmt ganz Baden-Württemberg ab. Über einen Ausstieg des Landes aus der Finanzierung.",
+  "sek": 4.4,
+  "zeigt": "Balken: Volksabstimmung 27.11.2011 – Nein 58,9 %, Ja 41,1 %; dazu: Glut-Balken Nein 58,9 Prozent; dazu: Laser graviert AUSSTIEG DES LANDES?; dazu: Typenschild NEIN dreht sich: WEITERBAUEN; dazu: Rückseite WEITERBAUEN",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "605",
+  "szene": "abstimmung/mo"
+ },
+ {
+  "satz": "Achtundfünfzig Komma neun Prozent stimmen mit Nein.",
+  "sek": 4.4,
+  "zeigt": "Grafik bleibt stehen, Glut-Akzent auf dem Ergebnis: Balken: Volksabstimmung 27.11.2011 – Nein 58,9 %, Ja 41,1 %; dazu: Glut-Balken Nein 58,9 Prozent; dazu: Laser graviert AUSSTIEG DES LANDES?; dazu: Typenschild NEIN dreht sich: WEITERBAUEN; dazu: Rückseite WEITERBAUEN",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "605",
+  "szene": "abstimmung/mo"
+ },
+ {
+  "satz": "Und Nein heißt hier: Weiterbauen.",
+  "sek": 4.4,
+  "zeigt": "Grafik bleibt stehen, Glut-Akzent auf dem Ergebnis: Balken: Volksabstimmung 27.11.2011 – Nein 58,9 %, Ja 41,1 %; dazu: Glut-Balken Nein 58,9 Prozent; dazu: Laser graviert AUSSTIEG DES LANDES?; dazu: Typenschild NEIN dreht sich: WEITERBAUEN; dazu: Rückseite WEITERBAUEN",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "605",
+  "szene": "abstimmung/mo"
+ },
+ {
+  "satz": "Also wird weitergebaut. Halle, Tunnel, Brücken.",
+  "sek": 3.95,
+  "zeigt": "Echter Clip: Baustelle mit Kran in einer Stadt",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "606",
+  "szene": "52890/px"
+ },
+ {
+  "satz": "Doch der härteste Teil dieses Bahnhofs ist an dem Ende nicht aus Beton.",
+  "sek": 2.82,
+  "zeigt": "Match-Cut: Luftbild des Kessels, Kräne drehen sich über der Baugrube",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:haerteste",
+  "kapitel": 6,
+  "block": "606",
+  "szene": "kessel/baustelle"
+ },
+ {
+  "satz": "Doch der härteste Teil dieses Bahnhofs ist an dem Ende nicht aus Beton.",
+  "sek": 4.51,
+  "zeigt": "Laser brennt „HALLE · TUNNEL · BRÜCKEN“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "606",
+  "szene": "laser"
+ },
+ {
+  "satz": "Stuttgart soll der erste große Bahnknoten Deutschlands werden, der komplett digital gesteuert wird. Ohne die klassischen Lichtsignale an der Strecke.",
+  "sek": 5.41,
+  "zeigt": "Laser brennt „DIGITALER KNOTEN STUTTGART“ ins Metall, Funken an der Spitze; dazu: Gleis im Tunnel: die alten Lichtsignale erlöschen nacheinander",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:haerteste",
+  "kapitel": 7,
+  "block": "701",
+  "szene": "laser"
+ },
+ {
+  "satz": "Ohne die klassischen Lichtsignale an der Strecke.",
+  "sek": 3.61,
+  "zeigt": "Linie zum Teil, Etikett „HAUPTSIGNALE FALLEN WEG“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "701",
+  "szene": "call"
+ },
+ {
+  "satz": "Die Züge bekommen ihre Fahrterlaubnis per Funk, direkt in den Führerstand. Das soll mehr Züge auf dieselben Gleise bringen.",
+  "sek": 3.77,
+  "zeigt": "Echter Clip: Fahrt durch einen Tunnel; dazu: Match-Cut: ein Zug im Tunnel, blaue Funkwellen laufen in den Führerstand; dazu: Laser brennt „ETCS · PER FUNK“ ins Metall, Funken an der Spitze; dazu: Linie zum Teil, Etikett „FÜHRERSTAND“ klappt auf",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "702",
+  "szene": "9005/px"
+ },
+ {
+  "satz": "Das soll mehr Züge auf dieselben Gleise bringen. Das soll mehr Züge auf dieselben Gleise bringen.",
+  "sek": 3.77,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Echter Clip: Fahrt durch einen Tunnel; dazu: Match-Cut: ein Zug im Tunnel, blaue Funkwellen laufen in den Führerstand; dazu: Laser brennt „ETCS · PER FUNK“ ins Metall, Funken an der Spitze; dazu: Linie zum Teil, Etikett „FÜHRERSTAND“ klappt auf",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "702",
+  "szene": "9005/px"
+ },
+ {
+  "satz": "Doch genau diese Technik hängt fest. Entwicklung, Zulassung und Freigabe der neuen Stellwerkstechnik verzögern sich.",
+  "sek": 7.89,
+  "zeigt": "Metallschild klappt auf: ZULASSUNG? – neue stellwerkstechnik; dazu: Der Zug steht vor der Halle, die Funkwellen stocken, rotes Licht",
+  "animation": "Typenschild",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "703",
+  "szene": "plate"
+ },
+ {
+  "satz": "An dem neunzehnten November zweitausendfünfundzwanzig sagt Bahnchefin Evelyn Palla die Eröffnung für Dezember zweitausendsechsundzwanzig ab.",
+  "sek": 4.49,
+  "zeigt": "Typenschild ERÖFFNUNG DEZ. 2026 dreht sich: ABGESAGT (19.11.2025)",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "704",
+  "szene": "absage/mo"
+ },
+ {
+  "satz": "An dem neunzehnten November zweitausendfünfundzwanzig sagt Bahnchefin Evelyn Palla die Eröffnung für Dezember zweitausendsechsundzwanzig ab.",
+  "sek": 4.49,
+  "zeigt": "Schild dreht sich, ABGESAGT",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "704",
+  "szene": "2d"
+ },
+ {
+  "satz": "Die Konzernrevision der Bahn findet danach erhebliche Mängel bei Planung, Steuerung und Risikomanagement. Die Kosten steigen noch einmal um rund drei Milliarden Euro. Die Kosten steigen noch einmal um rund drei Milliarden Euro.",
+  "sek": 7.62,
+  "zeigt": "Zähler: 14,5 Mrd. € – rund 3 Mrd. mehr; dazu: Zahl zählt hoch bis 14,5 Mrd. Euro; dazu: Die leere Halle von der anderen Seite",
+  "animation": "Zahl auf Stahlplatte (`motion` counter)",
+  "inhalt": [
+   "gefuehl",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "705",
+  "szene": "plus/mo"
+ },
+ {
+  "satz": "Die Kosten steigen noch einmal um rund drei Milliarden Euro.",
+  "sek": 3.26,
+  "zeigt": "Laser brennt „MÄNGEL BEI PLANUNG“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "705",
+  "szene": "laser"
+ },
+ {
+  "satz": "Neunzehnhundertfünfundneunzig rechnete man mit zweieinhalb Milliarden Euro und einer Eröffnung im Jahr zweitausendacht. Heute sind es vierzehneinhalb Milliarden.",
+  "sek": 6.8,
+  "zeigt": "Balken: 1995 2,5 Mrd. €, 2026 14,5 Mrd. €; dazu: Glut-Balken Prognose 2026",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "706",
+  "szene": "vergleich/mo"
+ },
+ {
+  "satz": "Fast das Sechsfache.",
+  "sek": 5.56,
+  "zeigt": "Luftbild des Kessels von der anderen Seite in der Dämmerung",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "706",
+  "szene": "kessel/ueber2"
+ },
+ {
+  "satz": "Jetzt kommt der Bahnhof in Stufen. Ab Dezember zweitausendsiebenundzwanzig soll eine direkte Verbindung über das Dach öffnen. Zweitausenddreißig der Bahnhof an dem Flughafen.",
+  "sek": 5.48,
+  "zeigt": "Ablauf: 2027 Dach – 2030 Flughafen – 2031 Hauptbahnhof – 2033; dazu: Stufen 2031, 2033, Zahnrad wandert",
+  "animation": "Fertigungsablauf 2D (`motion` flow)",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "707",
+  "szene": "stufen/mo"
+ },
+ {
+  "satz": "Zweitausenddreißig der Bahnhof an dem Flughafen.",
+  "sek": 2.74,
+  "zeigt": "Figuren gehen über den Park zwischen den Lichtaugen",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "707",
+  "szene": "halle/dach"
+ },
+ {
+  "satz": "Zweitausenddreißig der Bahnhof an dem Flughafen.",
+  "sek": 2.74,
+  "zeigt": "Linie zum Teil, Etikett „ÜBER DAS DACH“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "707",
+  "szene": "call"
+ },
+ {
+  "satz": "Und im Dezember zweitausend31 sollen die ersten Fernzüge in die neue Halle rollen.",
+  "sek": 2.6,
+  "zeigt": "Rahmen: ein Zug rollt in die Halle unter die Kelche, die Kamera zieht sich zurück",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "708",
+  "szene": "halle/zug"
+ },
+ {
+  "satz": "Unter achtundzwanzig Kelchen, die dann seit achteinhalb Jahren auf sie warten.",
+  "sek": 3.9,
+  "zeigt": "Laser brennt „DEZEMBER 2031“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "708",
+  "szene": "laser"
+ },
+ {
+  "satz": "Unter achtundzwanzig Kelchen, die dann seit achteinhalb Jahren auf sie warten.",
+  "sek": 3.9,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „DEZEMBER 2031“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "708",
+  "szene": "laser"
+ },
+ {
+  "satz": "Welches Megaprojekt sollen wir als Nächstes auseinandernehmen? Schreib es in die Kommentare.",
+  "sek": 5.12,
+  "zeigt": "Endkarte: Kommentar-Feld schreibt sich",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "block": "e1",
+  "szene": "endkarte/a"
+ },
+ {
+  "satz": "Abonniere Meisterwerk und aktiviere die Glocke, damit du kein Video verpasst.",
+  "sek": 4.05,
+  "zeigt": "Abonnieren-Knopf und wackelnde Glocke",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "block": "e2",
+  "szene": "endkarte/b"
+ },
+ {
+  "satz": "Abonniere Meisterwerk und aktiviere die Glocke, damit du kein Video verpasst.",
+  "sek": 4.05,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Abonnieren-Knopf und wackelnde Glocke",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "block": "e2",
+  "szene": "endkarte/b"
+ }
+]

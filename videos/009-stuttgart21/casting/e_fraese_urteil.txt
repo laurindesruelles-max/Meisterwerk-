@@ -1,0 +1,8 @@
+gemini-3-flash-preview
+A: PREMIUM. This sounds like a high-precision, high-speed industrial spindle cutting through material with excellent clarity and no artifacts.
+
+B: CHEAP. The sound is a rhythmic clicking that resembles a projector or a mechanical relay rather than a milling process, making it unsuitable for the role.
+
+C: OK. It captures a repetitive mechanical motion, but it sounds more like a light desktop printer or sanding than a heavy-duty industrial robot.
+
+BEST: A
