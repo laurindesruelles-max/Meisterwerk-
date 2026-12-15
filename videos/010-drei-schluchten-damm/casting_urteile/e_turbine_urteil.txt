@@ -1,0 +1,8 @@
+gemini-3-flash-preview
+A: OK - While clean, the sound is too thin and airy, lacking the deep resonant power expected from a giant industrial turbine.
+
+B: PREMIUM - This recording has a rich, immersive mechanical thrum that perfectly conveys the massive scale and precision of high-end engineering.
+
+C: CHEAP - The high-pitched, oscillating whistle sounds like a synthetic sound effect rather than a real machine, giving it a cartoonish feel.
+
+BEST: B

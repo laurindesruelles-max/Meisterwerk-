@@ -1,0 +1,160 @@
+== a_fluss gemini-3-flash-preview
+A: OK. The recording is clean but feels more like a light waterfall or stream than a massive river, lacking the deep resonance required for the scale.
+
+B: PREMIUM. This capture has a deep, powerful roar and consistent texture that perfectly conveys the scale and weight of a wide river flowing through a gorge.
+
+C: CHEAP. The high-frequency "pitter-patter" texture makes it sound more like heavy rainfall or a shower than a large body of water.
+
+BEST: B
+== a_wehr gemini-3-flash-preview
+A: **OK** - The recording captures the high-end spray well, but it lacks the deep, visceral low-end rumble required to convey the massive scale of a giant dam.
+
+B: **PREMIUM** - This sound has an excellent, thundering low-frequency power and a complex organic texture that perfectly suits a high-end engineering documentary.
+
+C: **CHEAP** - This sounds more like generic white noise or a small backyard fountain, lacking the dynamic range and power of a real spillway.
+
+BEST: B
+== a_baustelle gemini-3-flash-preview
+A: PREMIUM. The recording offers crisp, high-fidelity mechanical details and a deep, resonant low end that perfectly evokes the scale of a massive industrial project.
+
+B: OK. While the sounds are appropriate, they feel somewhat generic and lack the immersive acoustic depth required for a premium production.
+
+C: OK. This track is a bit too muffled and lacks the sharp, distinctive mechanical textures needed to convey high-end engineering.
+
+BEST: A
+== a_unterwasser gemini-3-flash-preview
+**A**: **PREMIUM** — This candidate offers a clean, heavy low-frequency rumble that effectively conveys the crushing stillness and atmospheric pressure of 40m depth.
+
+**B**: **CHEAP** — The bubbling effects are too sharp and prominent, sounding more like a generic stock loop from a shallow-water snorkeling video than a professional documentary.
+
+**C**: **PREMIUM** — The rich, textured resonance and subtle mechanical hum create a sophisticated, high-tech feel that perfectly aligns with the "engineering" and "museum" context.
+
+**BEST: C**
+== a_halle gemini-3-flash-preview
+A: OK. This provides a solid low-frequency base but lacks the high-end mechanical detail and crispness needed to convey the scale of a giant turbine hall.
+
+B: PREMIUM. This recording captures an authentic, high-fidelity whine of rotating machinery layered over a deep industrial hum, sounding perfectly clean, powerful, and professional.
+
+C: CHEAP. The texture sounds overly processed and synthetic, lacking the organic weight and acoustic complexity of a real industrial space.
+
+BEST: B
+== e_lkw gemini-3-flash-preview
+**A: OK**
+The recording is realistic but lacks the low-frequency weight and textural detail needed to truly convey the massive scale of heavy industrial machinery.
+
+**B: PREMIUM**
+This track features exceptional clarity and depth, capturing the powerful mechanical resonance and heavy splash with a professional, high-fidelity feel perfect for a high-end documentary.
+
+**C: CHEAP**
+The audio sounds thin and compressed, lacking the environmental depth and mechanical complexity required for a premium production.
+
+**BEST: B**
+== e_steine fehler
+HTTP Error 503: Service Unavailable
+== e_pumpe fehler
+HTTP Error 503: Service Unavailable
+== e_beton gemini-3-flash-preview
+A: PREMIUM
+The sound has a deep, heavy, and authentic industrial quality that perfectly captures the weight and texture of a large-scale concrete mixer.
+
+B: OK
+While the recording is clear, it sounds too small and squeaky, lacking the powerful mechanical depth required for a premium engineering context.
+
+BEST: A
+== e_eis gemini-3-flash-preview
+A: OK
+It captures the sound of ice, but it feels more like cubes in a domestic container than flakes in a heavy industrial setting.
+
+B: CHEAP
+The high-pitched, plastic-like clatter lacks the crystalline density of ice and sounds like small beads or dice.
+
+C: PREMIUM
+This recording has a rich, granular texture and high-fidelity shimmer that perfectly mimics a large volume of ice flakes hitting a liquid or slurry.
+
+BEST: C
+== e_kran gemini-3-flash-preview
+A: PREMIUM - This recording features a clean, high-fidelity motor whine with realistic mechanical overtones that perfectly convey the precision of high-end German machinery.
+
+B: OK - The sound is somewhat muffled and includes clunky mechanical clicks, making it feel more like an old lift or small-scale equipment than a massive tower crane.
+
+C: CHEAP - This clip has a synthetic, oscillating quality that sounds more like a sci-fi sound effect than a real industrial motor.
+
+BEST: A
+== e_turbine gemini-3-flash-preview
+A: OK - While clean, the sound is too thin and airy, lacking the deep resonant power expected from a giant industrial turbine.
+
+B: PREMIUM - This recording has a rich, immersive mechanical thrum that perfectly conveys the massive scale and precision of high-end engineering.
+
+C: CHEAP - The high-pitched, oscillating whistle sounds like a synthetic sound effect rather than a real machine, giving it a cartoonish feel.
+
+BEST: B
+== e_tor gemini-3-flash-preview
+**A: OK**
+While it captures a metallic grind, the high-pitched screeching sounds more like a smaller rusted door than the massive, powerful hydraulics of a giant lock gate.
+
+**B: PREMIUM**
+This sound has the perfect mechanical weight and low-frequency depth, effectively conveying the scale and power of heavy German engineering.
+
+**C: CHEAP**
+The recording is thin and generic, lacking the complex layers and sonic impact required to sell the image of a massive steel structure.
+
+BEST: B
+== e_rutsch gemini-3-flash-preview
+A: OK
+Reason: While the recording is clean, it lacks the deep low-end rumble and weight expected of a massive hillside landslide, sounding more like a small-scale rockfall.
+
+B: PREMIUM
+Reason: This sample features a rich, cinematic bass response and complex textures that perfectly convey the immense scale and power of earth moving into water.
+
+C: CHEAP
+Reason: The sound is thin and artificial, reminiscent of a foley effect of gravel being poured rather than a natural, large-scale geological event.
+
+BEST: B
+== e_platsch gemini-3-flash-preview
+A: CHEAP – This sounds like a small, high-pitched "plop" of a single stone in a pond, lacking any of the scale or power required for a landslide.
+
+B: PREMIUM – This has a massive, cinematic low-end impact and complex layers of water displacement that perfectly convey the immense scale of a geological event.
+
+C: OK – While it captures a splash, it lacks the deep resonance of candidate B and has a slightly compressed, noisy quality in the high frequencies.
+
+BEST: B
+== e_schiff gemini-3-flash-preview
+Candidate A: OK - It provides a decent low-end rumble but lacks the specific mechanical character and high-frequency detail needed to define a ship on water.
+
+Candidate B: CHEAP - The recording quality is poor with audible background chatter and environmental noise that feels like a low-fi field recording.
+
+Candidate C: PREMIUM - This is a clean, resonant, and high-fidelity recording that perfectly captures the deep, rhythmic power of a massive marine engine.
+
+BEST: C
+== e_zahnrad gemini-3-flash-preview
+A: PREMIUM. The recording has a deep, resonant metallic rhythm that perfectly conveys the immense scale and mechanical precision of heavy industrial gears.
+
+B: OK. It is a clean mechanical sound but feels too lightweight and lacks the characteristic "steel-on-steel" resonance required for a massive pinion.
+
+C: CHEAP. This sounds like a high-pitched electric motor or a small handheld tool, lacking any industrial gravitas or the specific texture of heavy machinery.
+
+BEST: A
+== e_seil gemini-3-flash-preview
+A: PREMIUM - Deep, resonant mechanical textures provide a sense of massive scale and precision appropriate for high-end industrial engineering.
+
+B: OK - Realistic but sounds somewhat thin and rattling, lacking the immense weight and tension expected for this specific role.
+
+C: CHEAP - The hollow, repetitive clanging sounds more like light metal containers than heavy-duty industrial cables and counterweights.
+
+BEST: A
+== e_riss gemini-3-flash-preview
+A: **OK**. This sounds more like a heavy impact or thud than the specific, sharp stress-fractures of concrete under heat.
+
+B: **PREMIUM**. This features high-fidelity, sharp, and resonant snaps that perfectly convey the intense structural failure of dense masonry.
+
+C: **OK**. The texture feels a bit light and wood-like, lacking the deep, stony resonance required for a heavy concrete block.
+
+BEST: B
+== e_luft gemini-3-flash-preview
+A: **OK** – It is a clean recording, but it sounds a bit thin and generic, lacking the industrial weight or specific texture of air moving through a medium.
+
+B: **OK** – This has a more powerful industrial feel, though it sounds more like a large wind tunnel or distant fan than air specifically filtered through gravel.
+
+C: **PREMIUM** – This captures a crisp, high-fidelity "sizzle" and resonant hiss that perfectly evokes the complex texture of air being forced through porous stone.
+
+**BEST: C**

@@ -1,0 +1,11 @@
+gemini-3-flash-preview
+**A: OK**
+The recording is realistic but lacks the low-frequency weight and textural detail needed to truly convey the massive scale of heavy industrial machinery.
+
+**B: PREMIUM**
+This track features exceptional clarity and depth, capturing the powerful mechanical resonance and heavy splash with a professional, high-fidelity feel perfect for a high-end documentary.
+
+**C: CHEAP**
+The audio sounds thin and compressed, lacking the environmental depth and mechanical complexity required for a premium production.
+
+**BEST: B**

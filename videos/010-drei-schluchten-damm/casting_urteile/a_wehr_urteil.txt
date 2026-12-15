@@ -1,0 +1,8 @@
+gemini-3-flash-preview
+A: **OK** - The recording captures the high-end spray well, but it lacks the deep, visceral low-end rumble required to convey the massive scale of a giant dam.
+
+B: **PREMIUM** - This sound has an excellent, thundering low-frequency power and a complex organic texture that perfectly suits a high-end engineering documentary.
+
+C: **CHEAP** - This sounds more like generic white noise or a small backyard fountain, lacking the dynamic range and power of a real spillway.
+
+BEST: B

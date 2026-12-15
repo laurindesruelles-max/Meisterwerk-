@@ -1,0 +1,3 @@
+file '/home/claude/mw-work/010/casting/e_eis_0.wav'
+file '/home/claude/mw-work/010/casting/e_eis_1.wav'
+file '/home/claude/mw-work/010/casting/e_eis_2.wav'

@@ -1,0 +1,8 @@
+gemini-3-flash-preview
+A: PREMIUM - This recording features a clean, high-fidelity motor whine with realistic mechanical overtones that perfectly convey the precision of high-end German machinery.
+
+B: OK - The sound is somewhat muffled and includes clunky mechanical clicks, making it feel more like an old lift or small-scale equipment than a massive tower crane.
+
+C: CHEAP - This clip has a synthetic, oscillating quality that sounds more like a sci-fi sound effect than a real industrial motor.
+
+BEST: A

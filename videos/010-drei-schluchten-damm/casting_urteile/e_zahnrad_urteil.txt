@@ -1,0 +1,8 @@
+gemini-3-flash-preview
+A: PREMIUM. The recording has a deep, resonant metallic rhythm that perfectly conveys the immense scale and mechanical precision of heavy industrial gears.
+
+B: OK. It is a clean mechanical sound but feels too lightweight and lacks the characteristic "steel-on-steel" resonance required for a massive pinion.
+
+C: CHEAP. This sounds like a high-pitched electric motor or a small handheld tool, lacking any industrial gravitas or the specific texture of heavy machinery.
+
+BEST: A

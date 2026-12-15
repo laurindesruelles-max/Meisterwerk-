@@ -1,0 +1,8 @@
+gemini-3-flash-preview
+A: **OK** - A standard splash sound that works but lacks the high-fidelity clarity and environmental detail needed for a premium documentary.
+
+B: **PREMIUM** - This recording is exceptionally clean and detailed, capturing the organic complexity and weight of a heavy splash with professional clarity.
+
+C: **CHEAP** - This sound has a hollow, artificial quality that feels like a low-budget stock effect rather than a high-quality outdoor recording.
+
+BEST: B

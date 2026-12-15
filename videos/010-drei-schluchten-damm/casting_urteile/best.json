@@ -1,0 +1,22 @@
+{
+ "a_fluss": "a_wehr_A",
+ "a_wehr": "a_wehr_A",
+ "a_baustelle": "a_baustelle_C",
+ "a_unterwasser": "a_unterwasser_C",
+ "a_halle": "e_turbine_C",
+ "e_lkw": "e_lkw_A",
+ "e_steine": "e_steine_B",
+ "e_pumpe": "e_luft_A",
+ "e_beton": "e_beton_B",
+ "e_eis": "e_eis_A",
+ "e_kran": "e_kran_C",
+ "e_turbine": "e_turbine_A",
+ "e_tor": "e_tor_A",
+ "e_rutsch": "e_rutsch_C",
+ "e_platsch": "e_platsch_B",
+ "e_schiff": "e_schiff_C",
+ "e_zahnrad": "e_zahnrad_A",
+ "e_seil": "e_seil_C",
+ "e_riss": "e_riss_B",
+ "e_luft": "/home/claude/mw/assets/sfx/pneumatic_hiss"
+}

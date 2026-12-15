@@ -1,0 +1,11 @@
+gemini-3-flash-preview
+A: OK
+Reason: While the recording is clean, it lacks the deep low-end rumble and weight expected of a massive hillside landslide, sounding more like a small-scale rockfall.
+
+B: PREMIUM
+Reason: This sample features a rich, cinematic bass response and complex textures that perfectly convey the immense scale and power of earth moving into water.
+
+C: CHEAP
+Reason: The sound is thin and artificial, reminiscent of a foley effect of gravel being poured rather than a natural, large-scale geological event.
+
+BEST: B

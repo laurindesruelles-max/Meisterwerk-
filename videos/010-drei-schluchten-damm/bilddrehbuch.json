@@ -1,0 +1,1914 @@
+[
+ {
+  "satz": "Diese Mauer hält einen der größten Flüsse der Erde auf. Über zwei Kilometer Beton, quer durch den Jangtse.",
+  "sek": 4.54,
+  "zeigt": "Dämmerung: Kameraflug flussaufwärts auf die riesige Betonmauer zu, die quer im Jangtse steht, Wasser schießt aus der Hochwasserentlastung",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "teaser:damm",
+  "kapitel": 0,
+  "block": "h1",
+  "szene": "tal/hook"
+ },
+ {
+  "satz": "Der Drei-Schluchten-Damm in China.",
+  "sek": 5.55,
+  "zeigt": "Metallschild klappt auf: 2.309 m – länge der mauer",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h1",
+  "szene": "plate"
+ },
+ {
+  "satz": "Hinter ihm liegt ein See, rund 600 Kilometer lang. Fast 40 Milliarden Tonnen Wasser. Fast 40 Milliarden Tonnen Wasser.",
+  "sek": 7.15,
+  "zeigt": "Laser brennt „JANGTSE · STAUSEE“ ins Metall, Funken an der Spitze; dazu: Flug über die Mauerkrone hinweg, dahinter liegt der lange Stausee zwischen den Bergen bis zum Horizont; dazu: Metallschild klappt auf: 39,3 MRD. m³ – stauraum bei vollstau",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h2",
+  "szene": "laser"
+ },
+ {
+  "satz": "So viel Masse, dass ein Forscher der NASA ausgerechnet hat: Dieses Wasser würde jeden Tag auf der Erde ein kleines bisschen verlängern.",
+  "sek": 5.19,
+  "zeigt": "Match-Cut: die Erde dreht sich im All, am Jangtse leuchtet ein oranger Punkt, eine Uhr am Rand",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:erde",
+  "kapitel": 0,
+  "block": "h3",
+  "szene": "erde/hook"
+ },
+ {
+  "satz": "So viel Masse, dass ein Forscher der NASA ausgerechnet hat: Dieses Wasser würde jeden Tag auf der Erde ein kleines bisschen verlängern.",
+  "sek": 4.25,
+  "zeigt": "Laser brennt „NASA-RECHNUNG · 2005“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h3",
+  "szene": "laser"
+ },
+ {
+  "satz": "Aber wie sperrt man einen Strom ab, der bei Hochwasser über 70000 Kubikmeter pro Sekunde führt? Wie kühlt man 28 Millionen Kubikmeter Beton, damit er nicht reißt?",
+  "sek": 7.88,
+  "zeigt": "Blaupause BETON KÜHLEN? und SCHIFF 113 m HEBEN?; dazu: Pläne stapeln sich: Strom absperren? Beton kühlen? Schiff 113 m heben?",
+  "animation": "Blaupausen-Stapel (`motion` stack)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:wie",
+  "kapitel": 0,
+  "block": "h4",
+  "szene": "2d"
+ },
+ {
+  "satz": "Und wie hebt man ein Schiff 113 Meter hoch?",
+  "sek": 7.88,
+  "zeigt": "Hochwasser: Wassermassen strömen durch die Schlucht auf die Baustelle zu; dazu: Metallschild klappt auf: BIS 113 m – höhenunterschied für schiffe",
+  "animation": "Physik-Simulation",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h4",
+  "szene": "tal/hookflut"
+ },
+ {
+  "satz": "Wir bauen den Damm nach. Schicht für Schicht. Und an dem Ende klären wir, wie viel länger der Tag wirklich wird.",
+  "sek": 3.22,
+  "zeigt": "Zeitraffer: die Mauer wächst Block für Block quer durch den Fluss, Kräne drehen, der See steigt",
+  "animation": "Baustellen-Zeitraffer",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h5",
+  "szene": "tal/zeitraffer"
+ },
+ {
+  "satz": "Wir bauen den Damm nach. Schicht für Schicht. Und an dem Ende klären wir, wie viel länger der Tag wirklich wird.",
+  "sek": 3.22,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Zeitraffer: die Mauer wächst Block für Block quer durch den Fluss, Kräne drehen, der See steigt",
+  "animation": "Baustellen-Zeitraffer",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h5",
+  "szene": "tal/zeitraffer"
+ },
+ {
+  "satz": "Wir bauen den Damm nach. Schicht für Schicht. Und an dem Ende klären wir, wie viel länger der Tag wirklich wird.",
+  "sek": 4.29,
+  "zeigt": "Laser brennt „SCHICHT FÜR SCHICHT“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 0,
+  "block": "h5",
+  "szene": "laser"
+ },
+ {
+  "satz": "Der Jangtse ist der längste Fluss Asiens. Auf dem Weg zum Meer zwängt er sich durch drei enge Schluchten.",
+  "sek": 3.53,
+  "zeigt": "Echter Clip: Boot auf dem Jangtse; dazu: Match-Cut: Flug durch eine enge Schlucht, steile Felswände, der Fluss unten",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "101",
+  "szene": "217868/px"
+ },
+ {
+  "satz": "Auf dem Weg zum Meer zwängt er sich durch drei enge Schluchten.",
+  "sek": 3.53,
+  "zeigt": "Laser brennt „DIE DREI SCHLUCHTEN“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "101",
+  "szene": "laser"
+ },
+ {
+  "satz": "Die Idee, ihn hier aufzuhalten, ist alt. Schon 1919 schlägt Sun Yat-sen, der Gründer der Republik China, einen Damm in den Schluchten vor.",
+  "sek": 6.3,
+  "zeigt": "Karte: Jangtse, Chongqing, Damm bei Sandouping, Shanghai – Jahr 1919; dazu: Messpunkte Chongqing, Damm bei Sandouping, Shanghai",
+  "animation": "Laser-Karte (`motion` map)",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "102",
+  "szene": "china/mo"
+ },
+ {
+  "satz": "Die Idee, ihn hier aufzuhalten, ist alt. Schon 1919 schlägt Sun Yat-sen, der Gründer der Republik China, einen Damm in den Schluchten vor.",
+  "sek": 4.2,
+  "zeigt": "Laser graviert IDEE 1919 · SUN YAT-SEN",
+  "animation": "Laser-Karte (`motion` map)",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "102",
+  "szene": "2d"
+ },
+ {
+  "satz": "1956 dichtet Mao Zedong von Steinmauern stromaufwärts und einem glatten See in den Schluchten.",
+  "sek": 8.09,
+  "zeigt": "Schild dreht sich: STEINMAUERN STROMAUFWÄRTS; dazu: Typenschild GEDICHT 1956 dreht sich: STEINMAUERN STROMAUFWÄRTS",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "103",
+  "szene": "2d"
+ },
+ {
+  "satz": "Doch erst an dem 3. April 1992 stimmt der Volkskongress ab.",
+  "sek": 4.32,
+  "zeigt": "Balken: Volkskongress 3.4.1992 – Ja 1767, Nein 177, Enthaltung 664; dazu: Glut-Balken Nein 177 wächst daneben",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "104",
+  "szene": "abstimmung/mo"
+ },
+ {
+  "satz": "1767 Ja. Aber fast ein Drittel stimmt nicht zu.",
+  "sek": 4.32,
+  "zeigt": "Grafik bleibt stehen, Glut-Akzent auf dem Ergebnis: Balken: Volkskongress 3.4.1992 – Ja 1767, Nein 177, Enthaltung 664; dazu: Glut-Balken Nein 177 wächst daneben",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "104",
+  "szene": "abstimmung/mo"
+ },
+ {
+  "satz": "Für dieses Parlament ungewöhnlich viel.",
+  "sek": 5.76,
+  "zeigt": "Dritter Balken glüht orange auf: Enthaltungen 664, fast ein Drittel nicht dafür",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "104",
+  "szene": "2d"
+ },
+ {
+  "satz": "Gebaut wird bei Sandouping. Hier liegt der Fluss auf hartem Granit, und eine Insel teilt ihn in zwei Arme.",
+  "sek": 5.62,
+  "zeigt": "Laser brennt „SANDOUPING · HUBEI“ ins Metall, Funken an der Spitze; dazu: Luftbild Sandouping: der Fluss teilt sich an einer langen Insel, darunter graues Granit an den Ufern",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "105",
+  "szene": "laser"
+ },
+ {
+  "satz": "Beides wird entscheidend.",
+  "sek": 3.75,
+  "zeigt": "Linie zum Teil, Etikett „INSEL ZHONGBAODAO“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "105",
+  "szene": "call"
+ },
+ {
+  "satz": "Geplant ist eine Gewichtsstaumauer. Sie hält das Wasser allein durch ihr eigenes Gewicht.",
+  "sek": 3.25,
+  "zeigt": "Laser brennt „GEWICHTSSTAUMAUER“ ins Metall, Funken an der Spitze; dazu: Studio: ein Abschnitt der Mauer, dahinter Wasser, orange Druckpfeile werden zur Tiefe hin länger, ein Gewichtspfeil drückt nach unten",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "106",
+  "szene": "laser"
+ },
+ {
+  "satz": "Unten breit, oben schmal, weil der Wasserdruck mit der Tiefe wächst.",
+  "sek": 3.25,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „GEWICHTSSTAUMAUER“ ins Metall, Funken an der Spitze; dazu: Studio: ein Abschnitt der Mauer, dahinter Wasser, orange Druckpfeile werden zur Tiefe hin länger, ein Gewichtspfeil drückt nach unten",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "106",
+  "szene": "laser"
+ },
+ {
+  "satz": "Sie hält das Wasser allein durch ihr eigenes Gewicht. Unten breit, oben schmal, weil der Wasserdruck mit der Tiefe wächst.",
+  "sek": 4.33,
+  "zeigt": "Linie zum Teil, Etikett „DRUCK WÄCHST MIT DER TIEFE“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "106",
+  "szene": "call"
+ },
+ {
+  "satz": "2,3 Kilometer lang, 181 Meter hoch. Höher als der Kölner Dom. Nur: Wie baut man eine Mauer in einen Fluss, der niemals aufhört zu fließen?",
+  "sek": 4.59,
+  "zeigt": "Metallschild klappt auf: 181 m – höhe · krone auf 185 m über dem meer; dazu: Größenvergleich: neben der 181 m hohen Mauer wächst die Silhouette einer Kathedrale mit zwei Türmen, 157 m",
+  "animation": "Typenschild",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:fluss",
+  "kapitel": 1,
+  "block": "107",
+  "szene": "plate"
+ },
+ {
+  "satz": "2,3 Kilometer lang, 181 Meter hoch. Höher als der Kölner Dom. Nur: Wie baut man eine Mauer in einen Fluss, der niemals aufhört zu fließen?",
+  "sek": 4.59,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Metallschild klappt auf: 181 m – höhe · krone auf 185 m über dem meer; dazu: Größenvergleich: neben der 181 m hohen Mauer wächst die Silhouette einer Kathedrale mit zwei Türmen, 157 m",
+  "animation": "Typenschild",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "107",
+  "szene": "plate"
+ },
+ {
+  "satz": "Höher als der Kölner Dom. Nur: Wie baut man eine Mauer in einen Fluss, der niemals aufhört zu fließen?",
+  "sek": 3.06,
+  "zeigt": "Tief über dem strömenden Fluss, Wasser zieht schnell unter der Kamera durch",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "107",
+  "szene": "tal/fluss"
+ },
+ {
+  "satz": "Höher als der Kölner Dom. Nur: Wie baut man eine Mauer in einen Fluss, der niemals aufhört zu fließen?",
+  "sek": 3.06,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Tief über dem strömenden Fluss, Wasser zieht schnell unter der Kamera durch",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 1,
+  "block": "107",
+  "szene": "tal/fluss"
+ },
+ {
+  "satz": "Die Antwort: Man baut nicht im Fluss. Man schiebt ihn zur Seite.",
+  "sek": 3.4,
+  "zeigt": "Draufsicht: drei Bauphasen leuchten nacheinander auf dem Fluss auf (I, II, III)",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:fluss",
+  "kapitel": 2,
+  "block": "201",
+  "szene": "tal/phasen"
+ },
+ {
+  "satz": "In drei Phasen.",
+  "sek": 2.78,
+  "zeigt": "Laser brennt „3 BAUPHASEN · 1993 – 2009“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "201",
+  "szene": "laser"
+ },
+ {
+  "satz": "Zuerst wird der kleine Arm hinter der Insel trockengelegt. Dort entsteht ein Umleitungskanal.",
+  "sek": 3.25,
+  "zeigt": "Linie zum Teil, Etikett „UMLEITUNGSKANAL“ klappt auf; dazu: Zeitraffer: der kleine Arm hinter der Insel fällt trocken, ein Kanal wird ausgehoben, eine lange Betonmauer wächst",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "202",
+  "szene": "call"
+ },
+ {
+  "satz": "Daneben eine lange Mauer, die den Fluss später teilt.",
+  "sek": 3.25,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „UMLEITUNGSKANAL“ klappt auf; dazu: Zeitraffer: der kleine Arm hinter der Insel fällt trocken, ein Kanal wird ausgehoben, eine lange Betonmauer wächst",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "202",
+  "szene": "call"
+ },
+ {
+  "satz": "Dort entsteht ein Umleitungskanal. Daneben eine lange Mauer, die den Fluss später teilt.",
+  "sek": 3.51,
+  "zeigt": "Linie zum Teil, Etikett „LÄNGSFANGDAMM“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "202",
+  "szene": "call"
+ },
+ {
+  "satz": "Dann kommt einer der heikelsten Tage der ganzen Baustelle. 8.",
+  "sek": 4.47,
+  "zeigt": "Echter Clip: reißender, schlammiger Fluss; dazu: Match-Cut: der Hauptarm mit der letzten Lücke zwischen zwei Schüttdämmen, Lastwagen-Kolonnen, Datum am Bauschild",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen",
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "203",
+  "szene": "348144/px"
+ },
+ {
+  "satz": "November 1997. Der Hauptarm des Jangtse soll geschlossen werden.",
+  "sek": 5.47,
+  "zeigt": "Laser brennt „8. NOVEMBER 1997“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "203",
+  "szene": "laser"
+ },
+ {
+  "satz": "Lastwagen um Lastwagen kippt Fels und Erde in den Strom. Bis zu 60 Meter ist das Wasser hier tief.",
+  "sek": 5.5,
+  "zeigt": "Metallschild klappt auf: BIS 60 m – wassertiefe; dazu: Nah an der Lücke: Lastwagen kippen Felsbrocken, das Wasser schießt immer schneller durch die enger werdende Öffnung",
+  "animation": "Typenschild",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "204",
+  "szene": "plate"
+ },
+ {
+  "satz": "Und je enger die Lücke, desto schneller schießt es hindurch.",
+  "sek": 5.5,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Metallschild klappt auf: BIS 60 m – wassertiefe; dazu: Nah an der Lücke: Lastwagen kippen Felsbrocken, das Wasser schießt immer schneller durch die enger werdende Öffnung",
+  "animation": "Typenschild",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "204",
+  "szene": "plate"
+ },
+ {
+  "satz": "An einem einzigen Tag landen bis zu 194000 Kubikmeter Material im Fluss. Ein Weltrekord.",
+  "sek": 8.4,
+  "zeigt": "194000 Kubikmeter an einem Tag; dazu: Zähler: 194.000 m³ an einem Tag",
+  "animation": "Zahl auf Stahlplatte (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "205",
+  "szene": "2d"
+ },
+ {
+  "satz": "An dem Nachmittag ist die Lücke zu. Der Jangtse fließt jetzt durch den Kanal.",
+  "sek": 3.08,
+  "zeigt": "Die Lücke schließt sich, der Fluss biegt in den Kanal, ober- und unterhalb wachsen Fangdämme",
+  "animation": "Zeitraffer-Aufbau",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "206",
+  "szene": "tal/fang"
+ },
+ {
+  "satz": "In den Monaten danach entstehen Fangdämme.",
+  "sek": 3.08,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Die Lücke schließt sich, der Fluss biegt in den Kanal, ober- und unterhalb wachsen Fangdämme",
+  "animation": "Zeitraffer-Aufbau",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "206",
+  "szene": "tal/fang"
+ },
+ {
+  "satz": "Bis zu 74 Meter hoch.",
+  "sek": 4.1,
+  "zeigt": "Metallschild klappt auf: BIS 74 m – höhe der fangdämme",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "206",
+  "szene": "plate"
+ },
+ {
+  "satz": "Dazwischen wird das Wasser abgepumpt. Das Flussbett liegt trocken.",
+  "sek": 4.2,
+  "zeigt": "Linie zum Teil, Etikett „BAUGRUBE“ klappt auf; dazu: Die Baugrube zwischen den Fangdämmen läuft leer, das nackte Flussbett erscheint",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:beton",
+  "kapitel": 2,
+  "block": "207",
+  "szene": "call"
+ },
+ {
+  "satz": "Jetzt kann der Beton kommen.",
+  "sek": 4.2,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „BAUGRUBE“ klappt auf; dazu: Die Baugrube zwischen den Fangdämmen läuft leer, das nackte Flussbett erscheint",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "207",
+  "szene": "call"
+ },
+ {
+  "satz": "Doch genau der hat ein gefährliches Geheimnis.",
+  "sek": 4.2,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „BAUGRUBE“ klappt auf; dazu: Die Baugrube zwischen den Fangdämmen läuft leer, das nackte Flussbett erscheint",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 2,
+  "block": "207",
+  "szene": "call"
+ },
+ {
+  "satz": "Beton wird beim Aushärten warm. Zement und Wasser reagieren und setzen Wärme frei.",
+  "sek": 5.47,
+  "zeigt": "Studio: ein Betonblock so groß wie ein Haus, eine Figur davor, sein Inneres glüht langsam orange",
+  "animation": "Kraftfluss",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:beton",
+  "kapitel": 3,
+  "block": "301",
+  "szene": "block/heiss"
+ },
+ {
+  "satz": "In einem Block so groß wie ein Haus wird das zum Problem.",
+  "sek": 4.47,
+  "zeigt": "Linie zum Teil, Etikett „HYDRATATIONSWÄRME“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "301",
+  "szene": "call"
+ },
+ {
+  "satz": "Innen wird der Block heiß, außen kühlt er ab. Die Spannung reißt ihn auf.",
+  "sek": 4.71,
+  "zeigt": "Der Block: innen orange, außen blau, ein Riss wächst über die Oberfläche, Wasser sickert hinein",
+  "animation": "Fehler-Szenario",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "302",
+  "szene": "block/riss"
+ },
+ {
+  "satz": "Und durch Risse dringt Wasser.",
+  "sek": 3.85,
+  "zeigt": "Linie zum Teil, Etikett „RISS“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "302",
+  "szene": "call"
+ },
+ {
+  "satz": "Die Lösung klingt verrückt: Man kühlt den Beton, bevor er überhaupt gegossen wird.",
+  "sek": 3.63,
+  "zeigt": "Echter Clip: Eisstücke in Nahaufnahme",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "303",
+  "szene": "7951/px"
+ },
+ {
+  "satz": "Der Kies wird zweimal mit kalter Luft gekühlt. Und statt Wasser kommt Scheibeneis in die Mischung.",
+  "sek": 5.45,
+  "zeigt": "Match-Cut: Kies in einem Silo, kalte Luft strömt blau hindurch, Eisplättchen rieseln in eine Mischtrommel",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "303",
+  "szene": "block/eis"
+ },
+ {
+  "satz": "Der Kies wird zweimal mit kalter Luft gekühlt. Und statt Wasser kommt Scheibeneis in die Mischung.",
+  "sek": 3.03,
+  "zeigt": "Linie zum Teil, Etikett „SCHEIBENEIS“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "303",
+  "szene": "call"
+ },
+ {
+  "satz": "So kommt der Beton selbst im heißen Sommer mit rund 7 Grad aus der Mischanlage. So kalt wie in einem Kühlschrank.",
+  "sek": 6.65,
+  "zeigt": "Metallschild klappt auf: ≈ 7 °C – beton aus der mischanlage; dazu: Der Block wird durchsichtig: Kühlrohre schlängeln sich durch ihn, blaues Wasser fließt, das Orange verschwindet",
+  "animation": "Typenschild",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "304",
+  "szene": "plate"
+ },
+ {
+  "satz": "Im Damm kühlt Wasser in Rohren weiter.",
+  "sek": 4.08,
+  "zeigt": "Linie zum Teil, Etikett „KÜHLROHRE“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "304",
+  "szene": "call"
+ },
+ {
+  "satz": "Geliefert wird er über Förderbänder. 6 Turmkräne mit langen Bandauslegern schütten den Beton direkt in die Blöcke.",
+  "sek": 2.86,
+  "zeigt": "Echter Clip: frischer Beton fließt",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "305",
+  "szene": "148541/px"
+ },
+ {
+  "satz": "Tag und Nacht.",
+  "sek": 2.86,
+  "zeigt": "Match-Cut: Nacht auf der Baustelle, ein Turmkran mit langem Förderband schüttet Beton in einen Block, Flutlicht",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "305",
+  "szene": "kran/nacht"
+ },
+ {
+  "satz": "Tag und Nacht.",
+  "sek": 3.82,
+  "zeigt": "Linie zum Teil, Etikett „FÖRDERBAND“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "305",
+  "szene": "call"
+ },
+ {
+  "satz": "Im Jahr 2000 stellen sie einen Rekord auf: 22000 Kubikmeter Beton an einem einzigen Tag.",
+  "sek": 5.61,
+  "zeigt": "Zähler: 22.000 m³ Beton an einem Tag (Rekord 2000)",
+  "animation": "Zahl auf Stahlplatte (`motion` counter)",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "306",
+  "szene": "rekord/mo"
+ },
+ {
+  "satz": "5,5 Millionen im ganzen Jahr.",
+  "sek": 5.61,
+  "zeigt": "Zeitraffer bei Tag: Blöcke wachsen nebeneinander, Bänder schwenken; dazu: Metallschild klappt auf: 5,48 MIO. m³ – beton im jahr 2000",
+  "animation": "Baustellen-Zeitraffer",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "306",
+  "szene": "kran/tag"
+ },
+ {
+  "satz": "An dem Ende stecken rund 28 Millionen Kubikmeter Beton im Bauwerk.",
+  "sek": 4.57,
+  "zeigt": "Elf Pyramiden fliegen nacheinander ins Bild und schmelzen zu einer Mauer zusammen",
+  "animation": "Größenvergleich",
+  "inhalt": [
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "307",
+  "szene": "block/pyramiden"
+ },
+ {
+  "satz": "So viel Material wie in 11 Cheops-Pyramiden.",
+  "sek": 4.57,
+  "zeigt": "Metallschild klappt auf: ≈ 28 MIO. m³ – beton · ≈ 11 cheops-pyramiden",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "307",
+  "szene": "plate"
+ },
+ {
+  "satz": "An dem 20. Mai 2006 wird der letzte Beton der Mauer gegossen. Die Krone erreicht 185 Meter über dem Meer.",
+  "sek": 7.85,
+  "zeigt": "Laser brennt „20. MAI 2006“ ins Metall, Funken an der Spitze; dazu: Die letzten Blöcke erreichen die Krone, Datum 20.05.2006 auf dem Typenschild, Kamera zieht zurück",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:strom",
+  "kapitel": 3,
+  "block": "308",
+  "szene": "laser"
+ },
+ {
+  "satz": "Doch eine Mauer allein erzeugt noch keinen Strom.",
+  "sek": 7.85,
+  "zeigt": "Metallschild klappt auf: 185 m – krone über dem meer",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 3,
+  "block": "308",
+  "szene": "plate"
+ },
+ {
+  "satz": "Im November 2002 wird der Umleitungskanal geschlossen. Der Fluss muss jetzt durch Öffnungen tief unten in der Mauer.",
+  "sek": 3.83,
+  "zeigt": "Laser brennt „NOV. 2002 · KANAL ZU“ ins Metall, Funken an der Spitze; dazu: Der Kanal wird verschlossen, Wasser schießt durch Öffnungen unten in der Mauer, oben beginnt der See zu steigen",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:strom",
+  "kapitel": 4,
+  "block": "401",
+  "szene": "laser"
+ },
+ {
+  "satz": "Im November 2002 wird der Umleitungskanal geschlossen. Der Fluss muss jetzt durch Öffnungen tief unten in der Mauer.",
+  "sek": 3.83,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „NOV. 2002 · KANAL ZU“ ins Metall, Funken an der Spitze; dazu: Der Kanal wird verschlossen, Wasser schießt durch Öffnungen unten in der Mauer, oben beginnt der See zu steigen",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "401",
+  "szene": "laser"
+ },
+ {
+  "satz": "Im Juni 2003 beginnt der See zu steigen.",
+  "sek": 4.12,
+  "zeigt": "Linie zum Teil, Etikett „JUNI 2003: DER SEE STEIGT“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "401",
+  "szene": "call"
+ },
+ {
+  "satz": "An dem Fuß der Mauer stehen die meisten Turbinen. Das Wasser stürzt durch riesige Rohre hinab und trifft auf ein Laufrad.",
+  "sek": 4.29,
+  "zeigt": "Linie zum Teil, Etikett „DRUCKROHR“ klappt auf; dazu: Das Wasser stürzt durch ein riesiges Rohr in der Mauer hinab (Wasser leuchtet blau); dazu: Ein Laufrad dreht sich im Studio, Figur daneben, Maßlinie 10 m",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "402",
+  "szene": "call"
+ },
+ {
+  "satz": "Rund 10 Meter Durchmesser, rund 450 Tonnen schwer.",
+  "sek": 4.29,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „DRUCKROHR“ klappt auf; dazu: Das Wasser stürzt durch ein riesiges Rohr in der Mauer hinab (Wasser leuchtet blau); dazu: Ein Laufrad dreht sich im Studio, Figur daneben, Maßlinie 10 m",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "vergleich",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "402",
+  "szene": "call"
+ },
+ {
+  "satz": "Rund 10 Meter Durchmesser, rund 450 Tonnen schwer.",
+  "sek": 3.68,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: ≈ 10 m",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "402",
+  "szene": "dim"
+ },
+ {
+  "satz": "Jede dieser Maschinen leistet 700 Megawatt. Und es sind nicht eine, nicht zehn.",
+  "sek": 4.33,
+  "zeigt": "Raster: 32 Maschinen à 700 MW füllen sich",
+  "animation": "Takt-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "403",
+  "szene": "turbinen/mo"
+ },
+ {
+  "satz": "Es sind 32.",
+  "sek": 4.33,
+  "zeigt": "Kamerafahrt durch die lange Maschinenhalle, runde Generatordeckel in einer Reihe bis zum Horizont; dazu: Metallschild klappt auf: 32 × 700 MW – hauptmaschinen",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "403",
+  "szene": "turbine/halle"
+ },
+ {
+  "satz": "Zusammen 22500 Megawatt. Kein Kraftwerk der Welt hat mehr Leistung.",
+  "sek": 4.58,
+  "zeigt": "Balken: Drei-Schluchten 22.500 MW, großer Reaktorblock 1.400 MW",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "404",
+  "szene": "reaktoren/mo"
+ },
+ {
+  "satz": "Auf dem Papier so viel wie 16 große Atomreaktoren.",
+  "sek": 6.87,
+  "zeigt": "Glut-Balken Drei-Schluchten 22500 MW",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "404",
+  "szene": "2d"
+ },
+ {
+  "satz": "Im Jahr 2020 erzeugt der Damm fast 112 Milliarden Kilowattstunden.",
+  "sek": 4.26,
+  "zeigt": "Typenschild ITAIPU 2016 103,1 TWh dreht sich: DREI SCHLUCHTEN 2020 111,8 TWh",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "405",
+  "szene": "itaipu/mo"
+ },
+ {
+  "satz": "Weltrekord. Den alten Rekord hielt Itaipu in Südamerika.",
+  "sek": 6.39,
+  "zeigt": "Schild dreht sich: DREI SCHLUCHTEN 2020: 111,8 TWh",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "405",
+  "szene": "2d"
+ },
+ {
+  "satz": "Weil der Fluss nicht immer gleich viel Wasser führt, liefert er übers Jahr aber nur gut die Hälfte davon. Ehrlich gerechnet ersetzt er eher 10 Reaktoren.",
+  "sek": 8.25,
+  "zeigt": "Metallschild klappt auf: ≈ 57 % – auslastung 2020; dazu: Die Halle von der anderen Seite, einige Generatoren ruhen",
+  "animation": "Typenschild",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "406",
+  "szene": "plate"
+ },
+ {
+  "satz": "Und dieser Strom hat einen Preis, der in keiner Baurechnung steht.",
+  "sek": 4.12,
+  "zeigt": "Ein Dorf am Flussufer in der Dämmerung, Lichter in den Fenstern",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "frage:preis",
+  "kapitel": 4,
+  "block": "406",
+  "szene": "tal/dorf"
+ },
+ {
+  "satz": "Und dieser Strom hat einen Preis, der in keiner Baurechnung steht.",
+  "sek": 4.12,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Ein Dorf am Flussufer in der Dämmerung, Lichter in den Fenstern",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "kapitel": 4,
+  "block": "406",
+  "szene": "tal/dorf"
+ },
+ {
+  "satz": "Denn als der See steigt, verschwindet eine ganze Landschaft.",
+  "sek": 2.77,
+  "zeigt": "Zeitraffer: der Wasserspiegel steigt im Tal, Häuser und Felder verschwinden, eine Höhenmarke zählt mit",
+  "animation": "Zeitraffer-Aufbau",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:preis",
+  "kapitel": 5,
+  "block": "501",
+  "szene": "tal/flut"
+ },
+ {
+  "satz": "13 Städte, 140 Kleinstädte und 1350 Dörfer gehen unter.",
+  "sek": 8.3,
+  "zeigt": "Metallschild klappt auf: 13 · 140 · 1.350 – städte · kleinstädte · dörfer; dazu: Zähler rattert hoch bis 175 m wasserspiegel",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "501",
+  "szene": "plate"
+ },
+ {
+  "satz": "Bis 2009 werden rund 1,3 Millionen Menschen umgesiedelt. Mehr Menschen, als in Köln leben.",
+  "sek": 8.0,
+  "zeigt": "1,27 Mio. Menschen bis 2009; dazu: Zähler: 1,27 Mio. Menschen umgesiedelt bis 2009",
+  "animation": "Zahl auf Stahlplatte (`motion` counter)",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "502",
+  "szene": "2d"
+ },
+ {
+  "satz": "Häuser werden vorher abgerissen oder gesprengt. Tempel werden Stein für Stein abgetragen und weiter oben neu errichtet.",
+  "sek": 4.33,
+  "zeigt": "Ein Tempel zerfällt in nummerierte Steine, die schweben hangaufwärts und setzen sich weiter oben neu zusammen",
+  "animation": "Explosionsansicht",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "503",
+  "szene": "tempel/versetzen"
+ },
+ {
+  "satz": "Häuser werden vorher abgerissen oder gesprengt. Tempel werden Stein für Stein abgetragen und weiter oben neu errichtet.",
+  "sek": 4.33,
+  "zeigt": "Linie zum Teil, Etikett „STEIN FÜR STEIN“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "503",
+  "szene": "call"
+ },
+ {
+  "satz": "Manches bleibt, wo es ist. Bei Fuling halten Inschriften im Fels seit dem Jahr 763 den Wasserstand fest.",
+  "sek": 3.7,
+  "zeigt": "Laser brennt „BAIHELIANG · FULING“ ins Metall, Funken an der Spitze; dazu: Unter Wasser: ein Felsrücken mit Inschriften und Fischreliefs, eine beleuchtete Röhre führt daran entlang",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "504",
+  "szene": "laser"
+ },
+ {
+  "satz": "Manches bleibt, wo es ist. Bei Fuling halten Inschriften im Fels seit dem Jahr 763 den Wasserstand fest.",
+  "sek": 3.7,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „BAIHELIANG · FULING“ ins Metall, Funken an der Spitze; dazu: Unter Wasser: ein Felsrücken mit Inschriften und Fischreliefs, eine beleuchtete Röhre führt daran entlang",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "504",
+  "szene": "laser"
+ },
+ {
+  "satz": "Heute liegt dort ein Museum. 40 Meter unter Wasser.",
+  "sek": 6.05,
+  "zeigt": "Metallschild klappt auf: SEIT 763 – wasserstands-inschriften; dazu: Metallschild klappt auf: ≈ 40 m – unter wasser",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "504",
+  "szene": "plate"
+ },
+ {
+  "satz": "Und der steigende See weicht die Hänge auf.",
+  "sek": 3.1,
+  "zeigt": "Ein Hang löst sich und rutscht in einen Nebenfluss, Wasser schwappt hoch",
+  "animation": "Fehler-Szenario",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "505",
+  "szene": "tal/rutsch"
+ },
+ {
+  "satz": "Im Juli 2003 rutschen bei Qianjiangping über 20 Millionen Kubikmeter Hang in einen Nebenfluss.",
+  "sek": 7.23,
+  "zeigt": "Laser brennt „QIANJIANGPING · JULI 2003“ ins Metall, Funken an der Spitze; dazu: Metallschild klappt auf: > 20 MIO. m³ – rutschmasse",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "505",
+  "szene": "laser"
+ },
+ {
+  "satz": "Auch das Geld steigt. Geplant waren 180 Milliarden Yuan.",
+  "sek": 4.65,
+  "zeigt": "Balken: geplant 180 Mrd. Yuan, bis Ende 2011 207,9 Mrd. Yuan",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "506",
+  "szene": "kosten/mo"
+ },
+ {
+  "satz": "Bis Ende 2011 sind es laut Rechnungshof fast 208 Milliarden.",
+  "sek": 5.68,
+  "zeigt": "Glut-Balken bis Ende 2011 207,9 Mrd. Yuan",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "506",
+  "szene": "2d"
+ },
+ {
+  "satz": "Und dann ist da noch der Verkehr.",
+  "sek": 3.21,
+  "zeigt": "Echter Clip: Frachtschiff auf einem Fluss",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:schiffe",
+  "kapitel": 5,
+  "block": "507",
+  "szene": "216619/px"
+ },
+ {
+  "satz": "Wie kommen die Schiffe auf die andere Seite?",
+  "sek": 4.81,
+  "zeigt": "Match-Cut: ein Frachtschiff fährt auf die Mauer zu",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 5,
+  "block": "507",
+  "szene": "tal/schiff"
+ },
+ {
+  "satz": "Der Jangtse ist eine Hauptschlagader für Fracht. Und zwischen Unterwasser und Stausee liegen bis zu 113 Meter Höhenunterschied.",
+  "sek": 4.41,
+  "zeigt": "Metallschild klappt auf: BIS 113 m – unterwasser ↔ stausee; dazu: Seitenblick: unten der Fluss, oben der See, eine Maßlinie zeigt 113 m Höhenunterschied",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "601",
+  "szene": "plate"
+ },
+ {
+  "satz": "Der Jangtse ist eine Hauptschlagader für Fracht. Und zwischen Unterwasser und Stausee liegen bis zu 113 Meter Höhenunterschied.",
+  "sek": 4.41,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Metallschild klappt auf: BIS 113 m – unterwasser ↔ stausee; dazu: Seitenblick: unten der Fluss, oben der See, eine Maßlinie zeigt 113 m Höhenunterschied",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "601",
+  "szene": "plate"
+ },
+ {
+  "satz": "Die erste Lösung ist eine Treppe. Eine Schleuse mit 5 Stufen, zweimal nebeneinander. Gehauen bis zu 170 Meter tief in den Granit.",
+  "sek": 4.97,
+  "zeigt": "Laser brennt „5 STUFEN · 2 SPUREN“ ins Metall, Funken an der Spitze; dazu: Flug über die doppelte Schleusentreppe mit fünf Stufen, tief in den Fels gehauen; dazu: Metallschild klappt auf: BIS 170 m – tief in den granit",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:schiffe",
+  "kapitel": 6,
+  "block": "602",
+  "szene": "laser"
+ },
+ {
+  "satz": "Eine Schleuse mit 5 Stufen, zweimal nebeneinander. Gehauen bis zu 170 Meter tief in den Granit.",
+  "sek": 4.97,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „5 STUFEN · 2 SPUREN“ ins Metall, Funken an der Spitze; dazu: Flug über die doppelte Schleusentreppe mit fünf Stufen, tief in den Fels gehauen; dazu: Metallschild klappt auf: BIS 170 m – tief in den granit",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "602",
+  "szene": "laser"
+ },
+ {
+  "satz": "Jede Kammer ist 280 Meter lang. 24 Tore, jedes rund 867 Tonnen schwer.",
+  "sek": 4.25,
+  "zeigt": "Metallschild klappt auf: 280 m – kammerlänge; dazu: In einer Kammer: das Wasser sinkt, dann schwenken die riesigen Stemmtore auf, ein Schiff fährt eine Stufe hinab; dazu: Metallschild klappt auf: 24 × 867 t – schleusentore",
+  "animation": "Typenschild",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "603",
+  "szene": "plate"
+ },
+ {
+  "satz": "24 Tore, jedes rund 867 Tonnen schwer.",
+  "sek": 4.25,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Metallschild klappt auf: 280 m – kammerlänge; dazu: In einer Kammer: das Wasser sinkt, dann schwenken die riesigen Stemmtore auf, ein Schiff fährt eine Stufe hinab; dazu: Metallschild klappt auf: 24 × 867 t – schleusentore",
+  "animation": "Typenschild",
+  "inhalt": [
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "603",
+  "szene": "plate"
+ },
+ {
+  "satz": "Ein Schiff braucht für die 5 Stufen rund 3 Stunden, oft mehr. Zu lange für schnelle Schiffe.",
+  "sek": 4.97,
+  "zeigt": "Ablauf: 5 Stufen – rund 3 Stunden",
+  "animation": "Fertigungsablauf 2D (`motion` flow)",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "604",
+  "szene": "schleusen/mo"
+ },
+ {
+  "satz": "Also bekommt der Damm zusätzlich einen Fahrstuhl.",
+  "sek": 4.97,
+  "zeigt": "Neben der Mauer: ein hoher Turm aus Beton, Figur und Schiff zum Größenvergleich",
+  "animation": "Größenvergleich",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:fahrstuhl",
+  "kapitel": 6,
+  "block": "604",
+  "szene": "hebewerk/turm"
+ },
+ {
+  "satz": "Mitgeplant wird dieses Schiffshebewerk von zwei Ingenieurbüros aus Deutschland.",
+  "sek": 5.09,
+  "zeigt": "Laser brennt „PLANUNG: KREBS+KIEFER · LAHMEYER“ ins Metall, Funken an der Spitze; dazu: Ein Schiff fährt in den wassergefüllten Trog zwischen den Türmen; dazu: Metallschild klappt auf: 120 m – trog · 18 m breit · 3,5 m tief",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:fahrstuhl",
+  "kapitel": 6,
+  "block": "605",
+  "szene": "laser"
+ },
+ {
+  "satz": "Das Schiff fährt in einen Trog voller Wasser. 120 Meter lang.",
+  "sek": 5.09,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „PLANUNG: KREBS+KIEFER · LAHMEYER“ ins Metall, Funken an der Spitze; dazu: Ein Schiff fährt in den wassergefüllten Trog zwischen den Türmen; dazu: Metallschild klappt auf: 120 m – trog · 18 m breit · 3,5 m tief",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "605",
+  "szene": "laser"
+ },
+ {
+  "satz": "Mit Wasser und Schiff wiegt der Trog rund 15500 Tonnen. Und trotzdem ist der Antrieb erstaunlich klein.",
+  "sek": 4.8,
+  "zeigt": "Typenschild TROG dreht sich: 15.500 t; dazu: Schild dreht sich: 15.500 t",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "606",
+  "szene": "trog/mo"
+ },
+ {
+  "satz": "Warum?",
+  "sek": 4.8,
+  "zeigt": "Schema: der Trog hängt an Seilen, auf der anderen Seite schwere Gegengewichte, eine Waage pendelt sich ein",
+  "animation": "Kraftfluss",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:antrieb",
+  "kapitel": 6,
+  "block": "606",
+  "szene": "hebewerk/waage"
+ },
+ {
+  "satz": "Weil auf der anderen Seite genauso viel hängt.",
+  "sek": 2.47,
+  "zeigt": "Die Turmwand wird durchsichtig: Gegengewichte an vielen Seilen über Rollen, sie sinken, während der Trog steigt",
+  "animation": "Explosionsansicht",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:antrieb",
+  "kapitel": 6,
+  "block": "607",
+  "szene": "hebewerk/gewichte"
+ },
+ {
+  "satz": "Schwere Gegengewichte, an 256 Stahlseilen. Die Motoren müssen nur den kleinen Rest bewegen.",
+  "sek": 4.93,
+  "zeigt": "Metallschild klappt auf: 256 SEILE – gegengewichte ≈ 15.500 t; dazu: Metallschild klappt auf: ≈ 400 t – tragen die antriebe nur noch",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "607",
+  "szene": "plate"
+ },
+ {
+  "satz": "Rund 400 Tonnen.",
+  "sek": 4.93,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Metallschild klappt auf: 256 SEILE – gegengewichte ≈ 15.500 t; dazu: Metallschild klappt auf: ≈ 400 t – tragen die antriebe nur noch",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "607",
+  "szene": "plate"
+ },
+ {
+  "satz": "Vier Zahnräder klettern an Zahnstangen in den Türmen hinauf.",
+  "sek": 3.14,
+  "zeigt": "Makro: ein Zahnrad klettert an einer Zahnstange",
+  "animation": "Makro-Zoom",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "608",
+  "szene": "hebewerk/zahn"
+ },
+ {
+  "satz": "Der eigentliche Hub dauert nur rund 8 Minuten. Seit 2016 fährt er. Das größte Schiffshebewerk der Welt.",
+  "sek": 4.72,
+  "zeigt": "Linie zum Teil, Etikett „RITZEL · ZAHNSTANGE“ klappt auf; dazu: Der Trog mit dem Schiff steigt in den Türmen nach oben, eine Taktuhr zählt 8 Minuten; dazu: Zähler rattert hoch bis 8 MIN hub; dazu: Laser brennt „SEIT 2016“ ins Metall, Funken an der Spitze",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:wie",
+  "kapitel": 6,
+  "block": "608",
+  "szene": "call"
+ },
+ {
+  "satz": "Das größte Schiffshebewerk der Welt.",
+  "sek": 4.72,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Linie zum Teil, Etikett „RITZEL · ZAHNSTANGE“ klappt auf; dazu: Der Trog mit dem Schiff steigt in den Türmen nach oben, eine Taktuhr zählt 8 Minuten; dazu: Zähler rattert hoch bis 8 MIN hub; dazu: Laser brennt „SEIT 2016“ ins Metall, Funken an der Spitze",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung",
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "608",
+  "szene": "call"
+ },
+ {
+  "satz": "Damit ist der Damm komplett. Bleibt die Frage vom Anfang:",
+  "sek": 3.77,
+  "zeigt": "Großer Rundflug um den fertigen Damm mit Schleuse, Hebewerk und Kraftwerken",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:haelt",
+  "kapitel": 6,
+  "block": "609",
+  "szene": "tal/komplett"
+ },
+ {
+  "satz": "Hält er, was er verspricht?",
+  "sek": 3.77,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Großer Rundflug um den fertigen Damm mit Schleuse, Hebewerk und Kraftwerken",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "609",
+  "szene": "tal/komplett"
+ },
+ {
+  "satz": "Und bremst er wirklich die Erde?",
+  "sek": 3.77,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Großer Rundflug um den fertigen Damm mit Schleuse, Hebewerk und Kraftwerken",
+  "animation": "Fahrt durch die Fertigung",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 6,
+  "block": "609",
+  "szene": "tal/komplett"
+ },
+ {
+  "satz": "Im Oktober 2010 erreicht der See zum ersten Mal sein Stauziel. 175 Meter über dem Meer. Gut die Hälfte seines Volumens ist als Puffer für Hochwasser gedacht.",
+  "sek": 6.13,
+  "zeigt": "Typenschild STAUZIEL dreht sich: 175 M – OKT. 2010; dazu: Schild dreht sich: 175 m; dazu: Der See am Stauziel, eine Pegellatte an der Mauer zeigt 175 m; dazu: Metallschild klappt auf: 22,15 MRD. m³ – hochwasser-schutzraum",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "701",
+  "szene": "stauziel/mo"
+ },
+ {
+  "satz": "Gut die Hälfte seines Volumens ist als Puffer für Hochwasser gedacht.",
+  "sek": 6.13,
+  "zeigt": "Grafik bleibt stehen, Glut-Akzent auf dem Ergebnis: Typenschild STAUZIEL dreht sich: 175 M – OKT. 2010; dazu: Schild dreht sich: 175 m; dazu: Der See am Stauziel, eine Pegellatte an der Mauer zeigt 175 m; dazu: Metallschild klappt auf: 22,15 MRD. m³ – hochwasser-schutzraum",
+  "animation": "Typenschild dreht sich (`motion` flip)",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "701",
+  "szene": "stauziel/mo"
+ },
+ {
+  "satz": "Im August 2020 kommt die bisher größte Welle. Fünfund70000 Kubikmeter pro Sekunde strömen in den See. Der Damm hält einen Teil zurück.",
+  "sek": 5.7,
+  "zeigt": "Laser brennt „AUGUST 2020“ ins Metall, Funken an der Spitze; dazu: Echter Clip: Wasser schießt aus einer Hochwasserentlastung; dazu: Match-Cut: die Mauer bei Hochwasser, aus vielen Öffnungen schießen weiße Strahlen",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "702",
+  "szene": "laser"
+ },
+ {
+  "satz": "Der Damm hält einen Teil zurück.",
+  "sek": 5.69,
+  "zeigt": "Metallschild klappt auf: 75.000 m³/s – zufluss (spitze)",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "702",
+  "szene": "plate"
+ },
+ {
+  "satz": "Nach offiziellen Angaben wird die Hochwasserwelle flussabwärts um ein Drittel kleiner.",
+  "sek": 5.76,
+  "zeigt": "Metallschild klappt auf: − 34 % – hochwasser flussabwärts (offiziell); dazu: Draufsicht flussabwärts: die Welle wird kleiner (Kurve sinkt), Regenwolken unterhalb des Damms",
+  "animation": "Typenschild",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:haelt",
+  "kapitel": 7,
+  "block": "703",
+  "szene": "plate"
+ },
+ {
+  "satz": "Kritiker halten dagegen: Gegen Starkregen unterhalb des Damms hilft er nicht.",
+  "sek": 5.76,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Metallschild klappt auf: − 34 % – hochwasser flussabwärts (offiziell); dazu: Draufsicht flussabwärts: die Welle wird kleiner (Kurve sinkt), Regenwolken unterhalb des Damms",
+  "animation": "Typenschild",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "703",
+  "szene": "plate"
+ },
+ {
+  "satz": "Und die Erde? 2005 rechnet Benjamin Fong Chao von der NASA aus, was rund 40 Kubikkilometer aufgestautes Wasser bewirken.",
+  "sek": 3.18,
+  "zeigt": "Echter Clip: die Erde dreht sich im All; dazu: Match-Cut: die Erde dreht sich, über China hebt sich ein oranger Wasserberg",
+  "animation": "Echte Fertigung im Werkstatt-Monitor",
+  "inhalt": [
+   "erklaerung",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "704",
+  "szene": "8947/px"
+ },
+ {
+  "satz": "Und die Erde? 2005 rechnet Benjamin Fong Chao von der NASA aus, was rund 40 Kubikkilometer aufgestautes Wasser bewirken.",
+  "sek": 6.76,
+  "zeigt": "Laser brennt „B. F. CHAO · NASA · 2005“ ins Metall, Funken an der Spitze; dazu: Metallschild klappt auf: ≈ 40 km³ – wasser (nasa-annahme)",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "704",
+  "szene": "laser"
+ },
+ {
+  "satz": "Wie bei einer Eiskunstläuferin, die die Arme ausstreckt: Liegt Masse weiter von der Achse entfernt, dreht sich die Erde ein winziges bisschen langsamer.",
+  "sek": 5.38,
+  "zeigt": "Studio: eine Figur dreht sich auf einer Scheibe, streckt die Arme aus und wird langsamer",
+  "animation": "Physik-Simulation",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "705",
+  "szene": "erde/laeuferin"
+ },
+ {
+  "satz": "Wie bei einer Eiskunstläuferin, die die Arme ausstreckt: Liegt Masse weiter von der Achse entfernt, dreht sich die Erde ein winziges bisschen langsamer.",
+  "sek": 4.4,
+  "zeigt": "Linie zum Teil, Etikett „ARME AUSSEN → LANGSAMER“ klappt auf",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "705",
+  "szene": "call"
+ },
+ {
+  "satz": "Das Ergebnis: Der Tag würde um 0,06 Mikrosekunden länger. Und der Erdpol würde um rund 2 Zentimeter wandern.",
+  "sek": 5.71,
+  "zeigt": "Metallschild klappt auf: + 0,06 µs – längerer tag (rechnung); dazu: Makro an der Erdachse: der Pol wandert um ein winziges Stück, eine Maßlinie zeigt 2 cm",
+  "animation": "Typenschild",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:erde",
+  "kapitel": 7,
+  "block": "706",
+  "szene": "plate"
+ },
+ {
+  "satz": "Der Tag würde um 0,06 Mikrosekunden länger. Und der Erdpol würde um rund 2 Zentimeter wandern.",
+  "sek": 3.81,
+  "zeigt": "Technische Maßlinie zeichnet sich ans Teil: ≈ 2 cm POL (RECHNUNG)",
+  "animation": "Bemaßung",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "706",
+  "szene": "dim"
+ },
+ {
+  "satz": "Ein Effekt, den keine Uhr im Alltag bemerkt. Das Erdbeben vor Sumatra 2004 hat den Tag laut derselben NASA-Mitteilung über 40-mal stärker verändert.",
+  "sek": 4.61,
+  "zeigt": "Balken: Tageslänge-Effekt in Mikrosekunden – Stausee plus 0,06, Sumatra-Beben 2004 minus 2,68",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "707",
+  "szene": "tag/mo"
+ },
+ {
+  "satz": "Ein Effekt, den keine Uhr im Alltag bemerkt. Das Erdbeben vor Sumatra 2004 hat den Tag laut derselben NASA-Mitteilung über 40-mal stärker verändert.",
+  "sek": 6.92,
+  "zeigt": "Glut-Balken Sumatra-Beben minus 2,68 Mikrosekunden",
+  "animation": "Balken-Vergleich 2D (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "707",
+  "szene": "2d"
+ },
+ {
+  "satz": "Rechnerisch bremst der Drei-Schluchten-Damm die Erde also tatsächlich.",
+  "sek": 4.97,
+  "zeigt": "Rahmen: Dämmerung, der fertige Damm mit Lichtern, der See dahinter, Kamera zieht weit zurück",
+  "animation": "Match-Cut",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "708",
+  "szene": "tal/ende"
+ },
+ {
+  "satz": "Messen kann man das nicht. Seine echte Wucht steckt woanders:",
+  "sek": 3.87,
+  "zeigt": "Laser brennt „DREI-SCHLUCHTEN-DAMM“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "708",
+  "szene": "laser"
+ },
+ {
+  "satz": "in Strom für Millionen, in 1,3 Millionen neuen Adressen und in einem Fluss, der nach Plan fließt.",
+  "sek": 3.87,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „DREI-SCHLUCHTEN-DAMM“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "708",
+  "szene": "laser"
+ },
+ {
+  "satz": "in Strom für Millionen, in 1,3 Millionen neuen Adressen und in einem Fluss, der nach Plan fließt.",
+  "sek": 3.87,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Laser brennt „DREI-SCHLUCHTEN-DAMM“ ins Metall, Funken an der Spitze",
+  "animation": "Laser-Gravur",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "kapitel": 7,
+  "block": "708",
+  "szene": "laser"
+ },
+ {
+  "satz": "Welches Megaprojekt sollen wir als Nächstes auseinandernehmen? Schreib es in die Kommentare.",
+  "sek": 5.37,
+  "zeigt": "Endkarte: Kommentar-Feld schreibt sich",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "block": "e1",
+  "szene": "endkarte/a"
+ },
+ {
+  "satz": "Abonniere Meisterwerk und aktiviere die Glocke, damit du kein Video verpasst.",
+  "sek": 4.12,
+  "zeigt": "Abonnieren-Knopf und wackelnde Glocke",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "block": "e2",
+  "szene": "endkarte/b"
+ },
+ {
+  "satz": "Abonniere Meisterwerk und aktiviere die Glocke, damit du kein Video verpasst.",
+  "sek": 4.12,
+  "zeigt": "Kamera fährt näher heran, Detail im Bild: Abonnieren-Knopf und wackelnde Glocke",
+  "animation": "Callout",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "kapitel": 8,
+  "block": "e2",
+  "szene": "endkarte/b"
+ }
+]

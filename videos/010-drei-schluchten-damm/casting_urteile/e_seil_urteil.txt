@@ -1,0 +1,8 @@
+gemini-3-flash-preview
+A: PREMIUM - Deep, resonant mechanical textures provide a sense of massive scale and precision appropriate for high-end industrial engineering.
+
+B: OK - Realistic but sounds somewhat thin and rattling, lacking the immense weight and tension expected for this specific role.
+
+C: CHEAP - The hollow, repetitive clanging sounds more like light metal containers than heavy-duty industrial cables and counterweights.
+
+BEST: A

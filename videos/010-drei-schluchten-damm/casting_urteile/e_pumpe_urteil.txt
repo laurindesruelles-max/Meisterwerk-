@@ -1,0 +1,8 @@
+gemini-3-flash-preview
+A: PREMIUM. This candidate offers a clean, steady industrial hum with realistic mechanical textures that feel appropriately heavy and well-integrated.
+
+B: OK. The sound is a bit too rattly and thin, feeling more like a small workshop motor or a vacuum than a massive industrial construction pump.
+
+C: PREMIUM. This recording captures the powerful, rhythmic "thumping" and suction of a high-capacity pump with excellent clarity and scale, perfect for high-end cinematography.
+
+BEST: C

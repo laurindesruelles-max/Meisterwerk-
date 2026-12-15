@@ -1,0 +1,2 @@
+file '/home/claude/mw-work/010/casting/e_beton_0.wav'
+file '/home/claude/mw-work/010/casting/e_beton_1.wav'

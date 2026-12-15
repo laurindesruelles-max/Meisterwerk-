@@ -1,0 +1,3 @@
+file '/home/claude/mw-work/010/casting/a_unterwasser_0.wav'
+file '/home/claude/mw-work/010/casting/a_unterwasser_1.wav'
+file '/home/claude/mw-work/010/casting/a_unterwasser_2.wav'
